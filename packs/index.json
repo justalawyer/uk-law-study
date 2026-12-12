@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "deals",
+    "file": "deals.json",
+    "title": "Tech, IP and data in deals",
+    "subtitle": "The technology, IP and data work on M&A, private equity and venture capital deals under English law",
+    "version": "2026.12.13",
+    "asAt": "2026-12-13",
+    "count": 59
+  }
+]
