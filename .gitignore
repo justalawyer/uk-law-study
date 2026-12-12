@@ -1,0 +1,9 @@
+# Private packs must never be committed to this public repository.
+# Keep them in a folder named "private" beside the app, or anywhere outside
+# this folder, and add them on the device with "Add pack files".
+private/
+*.private.json
+
+# Operating system and editor clutter.
+.DS_Store
+Thumbs.db
