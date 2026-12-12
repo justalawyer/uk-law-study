@@ -102,15 +102,15 @@ expectError('set names a topic that is not in this pack', (p) => { p.sets[0].inc
 expectError('duplicate set id', (p) => { p.sets.push(JSON.parse(JSON.stringify(p.sets[0]))); }, 'more than one set');
 
 // 5. Text rules.
-expectError('em dash in an answer', (p) => { p.items[CARD].a = 'No — never.'; }, 'em dash or en dash');
-expectError('en dash in a citation', (p) => { p.items[CARD].sources[0].cite = 'UCTA 1977, ss 2–3'; }, 'em dash or en dash');
+expectError('em dash in an answer', (p) => { p.items[CARD].a = 'No \u2014 never.'; }, 'em dash or en dash');
+expectError('en dash in a citation', (p) => { p.items[CARD].sources[0].cite = 'UCTA 1977, ss 2\u20133'; }, 'em dash or en dash');
 expectError('HTML tag in text', (p) => { p.items[CARD].a = 'No. <b>Never</b>.'; }, 'contains HTML');
 expectError('HTML entity in text', (p) => { p.items[CARD].a = 'Terms &amp; conditions.'; }, 'contains HTML');
 expectError('markdown link in text', (p) => { p.items[CARD].a = 'See [the Act](https://www.legislation.gov.uk/).'; }, 'contains a link');
 expectError('bare web address in text', (p) => { p.items[CARD].tip = 'Read https://www.legislation.gov.uk/ first.'; }, 'contains a link');
 expectError('table in text', (p) => { p.items[NOTE].points[0] = '| a | b |\n| --- | --- |\n| 1 | 2 |'; }, 'contains a table');
 expectWarning('contraction', (p) => { p.items[CARD].a = 'No, it can\'t.'; }, 'contraction');
-expectWarning('curly apostrophe contraction', (p) => { p.items[CARD].a = 'No, it’s not possible.'; }, 'contraction');
+expectWarning('curly apostrophe contraction', (p) => { p.items[CARD].a = 'No, it\u2019s not possible.'; }, 'contraction');
 expectWarning('card answer over 70 words', (p) => { p.items[CARD].a = Array(71).fill('word').join(' '); }, 'limit 70');
 expectWarning('mcq explanation over 60 words', (p) => { p.items[MCQ].explain = Array(61).fill('word').join(' '); }, 'limit 60');
 expectWarning('scenario point over 30 words', (p) => { p.items[SCENARIO].points[0] = Array(31).fill('word').join(' '); }, 'limit 30');

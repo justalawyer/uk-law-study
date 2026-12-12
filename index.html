@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!--
+  index.html: the one page of the app.
+
+  It holds the frame only: the top bar, the space where each screen is drawn,
+  the bar of main actions, and the bottom navigation. The screens themselves
+  are drawn by the scripts listed at the end of this file.
+
+  Every address here is relative, so the app works from any folder on any
+  static host. Nothing is loaded from another site: the policy below makes
+  the browser refuse if anything ever tried.
+-->
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>UK Tech Law Study</title>
+  <meta name="description" content="A study aid for English technology law. Works offline. Everything stays on this device.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f8f5ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Law Study">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" id="skip" href="#/today">Skip to content</a>
+
+  <div id="update-bar" class="update-bar" hidden>
+    <span>Update available.</span>
+    <button type="button" class="button" id="update-reload">Reload</button>
+  </div>
+
+  <header class="top">
+    <a id="top-back" class="top-back" href="#/today" aria-label="Back" hidden>
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+    </a>
+    <h1 id="screen-title">UK Tech Law Study</h1>
+    <div id="top-action" class="top-action"></div>
+  </header>
+  <div id="ribbon" class="ribbon" hidden><span></span></div>
+
+  <main id="main" tabindex="-1">
+    <p class="quiet">Opening.</p>
+  </main>
+
+  <div id="actions" class="actions" hidden><div class="actions-inner"></div></div>
+
+  <nav id="nav" class="nav" aria-label="Main">
+    <a href="#/today" data-nav="today">
+      <span class="nav-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.75" y="5.25" width="16.5" height="15" rx="2.25"/><path d="M3.75 10h16.5M8 3.25v4M16 3.25v4"/><path d="M12 14.9v.2" stroke-width="2.6"/></svg></span>
+      <span>Today</span>
+    </a>
+    <a href="#/library" data-nav="library">
+      <span class="nav-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.75c-2.2-1.5-5-1.9-8.25-1.25v12.75c3.25-.65 6.05-.25 8.25 1.25 2.2-1.5 5-1.9 8.25-1.25V5.5C17 4.85 14.2 5.25 12 6.75z"/><path d="M12 6.75V19.5"/></svg></span>
+      <span>Library</span>
+    </a>
+    <a href="#/interview" data-nav="interview">
+      <span class="nav-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.5 5.25h13A1.75 1.75 0 0 1 20.25 7v8a1.75 1.75 0 0 1-1.75 1.75h-5.75L8.5 20.25v-3.5h-3A1.75 1.75 0 0 1 3.75 15V7A1.75 1.75 0 0 1 5.5 5.25z"/><path d="M8 9.5h8M8 12.75h5"/></svg></span>
+      <span>Interview</span>
+    </a>
+    <a href="#/progress" data-nav="progress">
+      <span class="nav-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="13" width="3.5" height="6.5" rx="0.75"/><rect x="10.25" y="8.75" width="3.5" height="10.75" rx="0.75"/><rect x="16" y="4.5" width="3.5" height="15" rx="0.75"/></svg></span>
+      <span>Progress</span>
+    </a>
+    <a href="#/settings" data-nav="settings">
+      <span class="nav-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7.5h8.25M16.75 7.5H20M4 16.5h3.25M11.75 16.5H20"/><circle cx="14.5" cy="7.5" r="2.25"/><circle cx="9.5" cy="16.5" r="2.25"/></svg></span>
+      <span>Settings</span>
+    </a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <p class="noscript">This app needs JavaScript to run. It sends nothing anywhere.</p>
+  </noscript>
+
+  <!-- The scripts, in the order they depend on each other. Each file says at its top what it is for. -->
+  <script src="js/validate.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/schedule.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/packs.js"></script>
+  <script src="js/review.js"></script>
+  <script src="js/views-study.js"></script>
+  <script src="js/views-manage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

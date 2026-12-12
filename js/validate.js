@@ -52,14 +52,14 @@
   var NOT_PROSE = ['id', 'type', 'topic', 'kind', 'status', 'on', 'asAt', 'version', 'audience', 'pack', 'url', 'tags', 'topics'];
 
   var ID_PATTERN = /^[a-z0-9-]+$/;
-  var DASHES = /[‒–—―]/;
+  var DASHES = /[\u2012\u2013\u2014\u2015]/;   // figure dash, en dash, em dash, horizontal bar
   var HTML_TAG = /<\/?[A-Za-z][A-Za-z0-9-]*(?:\s[^<>]*)?\/?>/;
   var HTML_ENTITY = /&(?:#\d+|#x[0-9a-fA-F]+|amp|lt|gt|quot|apos|nbsp|ndash|mdash|hellip|copy|reg|trade|lsquo|rsquo|ldquo|rdquo|pound|euro|sect);/;
   var MARKDOWN_LINK = /\[[^\]]*\]\([^)]*\)/;
   var BARE_URL = /(?:https?:\/\/|\bwww\.)\S+/i;
   var TABLE_ROW = /(?:^|\n)[ \t]*\|.*\|[ \t]*(?:\n|$)/;
   var TABLE_RULE = /(?:^|\n)[ \t]*\|?[ \t]*:?-{3,}:?[ \t]*\|/;
-  var CONTRACTION = /\b(?:[A-Za-z]+n['’]t|[A-Za-z]+['’](?:ve|ll|re|m|d)|(?:it|that|there|here|what|who|where|how|when|he|she|let)['’]s)\b/i;
+  var CONTRACTION = /\b(?:[A-Za-z]+n['\u2019]t|[A-Za-z]+['\u2019](?:ve|ll|re|m|d)|(?:it|that|there|here|what|who|where|how|when|he|she|let)['\u2019]s)\b/i;
 
   /* ---------- small helpers ---------- */
 
