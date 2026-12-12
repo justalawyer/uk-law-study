@@ -205,8 +205,9 @@
 
   function showMcq(entry, place) {
     var item = entry.item;
-    // The options are shown in a fresh order each time, so the position cannot be memorised.
-    var order = Study.schedule.shuffle(item.options.map(function (option, index) { return index; }));
+    // The options are shown in the order the pack gives them, because a pack may
+    // refer to an option by its place ("both of the above").
+    var order = item.options.map(function (option, index) { return index; });
     var buttons = order.map(function (original, shown) {
       var letter = 'ABCDE'.charAt(shown);
       var node = el('button', { type: 'button', class: 'option', on: { click: function () { choose(original); } } }, [

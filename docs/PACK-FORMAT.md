@@ -49,7 +49,7 @@ Each type adds its own fields.
 | Type | Extra fields | How the app uses it |
 | --- | --- | --- |
 | `card` | `a`, the answer | Shows `q`, then `a` on a tap. The learner grades the recall. |
-| `mcq` | `options` (3 to 5), `answer` (the position of the right option, counting from 0), `explain` | Shows the options. Right counts as Good and wrong as Again. |
+| `mcq` | `options` (3 to 5), `answer` (the position of the right option, counting from 0), `explain` | Shows the options in the order given. Right counts as Good and wrong as Again. |
 | `scenario` | `points` (3 to 8 issues a good answer spots), optional `a` (a model answer) | Shows the points as a checklist to tick, then the model answer. |
 | `interview` | `points` (2 to 8), optional `testing` (what the question is testing), optional `a` (an outline answer) | Shown in the Interview view only, with room for the learner's own notes. |
 | `note` | `points` (1 to 8), optional `a` | Reading material in the Library. A note is not quizzed. |

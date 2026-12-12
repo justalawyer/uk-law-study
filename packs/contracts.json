@@ -1,0 +1,2577 @@
+{
+  "format": 1,
+  "id": "contracts",
+  "title": "English tech contracts",
+  "subtitle": "English contract law as a technology lawyer uses it: SaaS, software, cloud and IT services",
+  "audience": "public",
+  "version": "2026.12.13",
+  "asAt": "2026-12-13",
+  "topics": [
+    {
+      "id": "formation",
+      "title": "Formation",
+      "summary": "When an English contract is formed, on whose terms, and how written terms, signatures and variation clauses work in technology deals."
+    },
+    {
+      "id": "interpretation",
+      "title": "Interpretation and implied terms",
+      "summary": "How English courts read commercial contracts, when they imply terms, and what entire agreement, good faith and endeavours wording actually does."
+    },
+    {
+      "id": "misrep",
+      "title": "Misrepresentation and non-reliance",
+      "summary": "Remedies for pre-contract misstatements under the Misrepresentation Act 1967 and how far entire agreement and non-reliance clauses can shut them out."
+    },
+    {
+      "id": "liability",
+      "title": "Excluding and limiting liability",
+      "summary": "How the Unfair Contract Terms Act 1977 and the courts' rules of construction control exclusion clauses, loss of profit exclusions and liability caps in technology contracts."
+    },
+    {
+      "id": "remedies",
+      "title": "Remedies",
+      "summary": "Damages, remoteness, wasted expenditure, negotiating damages, liquidated damages, service credits and the penalty rule in technology contracts."
+    },
+    {
+      "id": "termination",
+      "title": "Termination, force majeure and exit",
+      "summary": "Termination at common law and under express clauses, loss of bargain damages, insolvency termination, force majeure and exit arrangements."
+    },
+    {
+      "id": "third-parties",
+      "title": "Third parties, assignment and novation",
+      "summary": "Who other than the parties can enforce a technology contract, and how contracts and their benefits move to a buyer or group company."
+    },
+    {
+      "id": "consumer",
+      "title": "Consumer contracts",
+      "summary": "The Consumer Rights Act 2015 for digital content, services and unfair terms, and which consumer provisions of the Digital Markets, Competition and Consumers Act 2024 are in force."
+    },
+    {
+      "id": "saas-software",
+      "title": "Software licences and SaaS",
+      "summary": "An on-premise licence is a copyright licence with statutory lawful-user rights; SaaS is a service, and each side negotiates service levels, liability, suspension, changes and exit."
+    },
+    {
+      "id": "it-cases",
+      "title": "The IT contract cases",
+      "summary": "The leading English judgments on failed IT projects and outsourcing, what each decided, and how they change the drafting of caps, exclusions, termination and licence terms."
+    },
+    {
+      "id": "ai-data-clauses",
+      "title": "AI and data clauses",
+      "summary": "Mandatory UK GDPR processor terms, security schedules, a supplier's use of customer data to train AI, and who owns or may use AI outputs as English law stands at 13 December 2026."
+    },
+    {
+      "id": "disputes",
+      "title": "Governing law, jurisdiction and limitation",
+      "summary": "Which law governs a technology contract, how English arbitration and foreign judgments work after the 2025 changes, and how long a contract claim stays alive."
+    }
+  ],
+  "items": [
+    {
+      "id": "formation-brief",
+      "type": "note",
+      "topic": "formation",
+      "level": 1,
+      "q": "Formation: the brief",
+      "points": [
+        "**Objective test.** Whether there is a contract, and on what terms, depends on what was communicated by words or conduct, judged objectively, not on subjective states of mind: RTS Flexible Systems Ltd v Molkerei Alois Muller GmbH [2010] UKSC 14 (Supreme Court) at [45].",
+        "Parties need only agree the terms they regard, or the law requires, as essential. Terms of economic significance can be left open if agreeing them was not a precondition to being bound: RTS at [45].",
+        "**Work before signature.** Starting work while a contract is 'subject to contract' does not always or even usually give a contract on the agreed terms, but conduct can show that the parties waived the 'subject to contract' condition: RTS at [47], [55] and [86].",
+        "**Battle of the forms.** Offer and acceptance analysis applies: where each side sends its own terms and performance follows, the contract is usually on the last terms sent. Displacing that is rare: Tekdata v Amphenol [2009] EWCA Civ 1209 at [1], [11] and [25].",
+        "**Onerous or unusual terms** in standard terms are not incorporated unless fairly and reasonably brought to the other party's attention (the Interfoto principle): Goodlife Foods Ltd v Hall Fire Protection Ltd [2018] EWCA Civ 1371 (Court of Appeal) at [29] and [31].",
+        "A limitation or exclusion clause is not onerous or unusual just because of what it is; caps at the contract price and exclusions of indirect loss have not been so regarded. Incorporation and UCTA reasonableness are separate questions: Goodlife at [35] and [36].",
+        "**No oral modification clauses** are effective: Rock Advertising [2018] UKSC 24 (Supreme Court) at [10]. Estoppel is the only safeguard, and it needs unequivocal words or conduct beyond the informal promise itself: at [16].",
+        "**Email signatures.** A name in an email footer, even one added automatically, was held a sufficient signature for a land contract under the Law of Property (Miscellaneous Provisions) Act 1989, s 2: Neocleous v Rees [2019] EWHC 2462 (Ch) at [57]."
+      ],
+      "sources": [
+        {
+          "cite": "RTS Flexible Systems Ltd v Molkerei Alois Muller GmbH & Co KG [2010] UKSC 14 (Supreme Court) at [45], [47], [55] and [86]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2010/14",
+          "kind": "primary"
+        },
+        {
+          "cite": "Tekdata Interconnections Ltd v Amphenol Ltd [2009] EWCA Civ 1209 (Court of Appeal) at [1], [11] and [25]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2009/1209",
+          "kind": "primary"
+        },
+        {
+          "cite": "Goodlife Foods Ltd v Hall Fire Protection Ltd [2018] EWCA Civ 1371 (Court of Appeal) at [29], [31], [35] and [36], setting out Interfoto Picture Library Ltd v Stiletto Visual Programmes Ltd [1989] 1 QB 433",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371",
+          "kind": "primary"
+        },
+        {
+          "cite": "Rock Advertising Ltd v MWB Business Exchange Centres Ltd [2018] UKSC 24 (Supreme Court) at [10] and [16]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/24",
+          "kind": "primary"
+        },
+        {
+          "cite": "Neocleous v Rees [2019] EWHC 2462 (Ch) (High Court) at [57]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2019/2462",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "formation-nom-clause",
+      "type": "card",
+      "topic": "formation",
+      "level": 1,
+      "q": "A SaaS agreement says it can be varied only in writing signed by both parties. The account managers agree a price change on a call. Is the change binding?",
+      "a": "Generally no. A **no oral modification** clause is effective, and the law gives effect to a term requiring formalities for a variation: Rock Advertising [2018] UKSC 24 at [10]. The safeguard is estoppel, which needs words or conduct unequivocally representing that the variation is valid despite its informality, and more than the informal promise itself: at [16].",
+      "tip": "If the business wants informal changes to stick, record them in a short signed variation letter.",
+      "sources": [
+        {
+          "cite": "Rock Advertising Ltd v MWB Business Exchange Centres Ltd [2018] UKSC 24 (Supreme Court) at [10] and [16]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/24",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "formation-battle-of-forms",
+      "type": "mcq",
+      "topic": "formation",
+      "level": 2,
+      "q": "A customer sends a purchase order for hardware on its own terms. The supplier replies with an order acknowledgement on its own standard terms and then delivers. Nothing else is said. On whose terms is the contract, as a rule?",
+      "options": [
+        "The customer's, because the purchase order was the first document and the offer",
+        "The supplier's, because the acknowledgement was a counter-offer accepted by the conduct that followed",
+        "Neither: the conflicting terms cancel out and only terms implied by law apply",
+        "Whichever set of terms is more reasonable, judged by the court"
+      ],
+      "answer": 1,
+      "explain": "The traditional offer and acceptance analysis applies: an order on the buyer's terms, followed by an acknowledgement on the seller's terms, followed by delivery, will (other things being equal) give a contract on the seller's terms. Displacing that needs a clear common intention and is rare: Tekdata [2009] EWCA Civ 1209 at [1], [11] and [25].",
+      "sources": [
+        {
+          "cite": "Tekdata Interconnections Ltd v Amphenol Ltd [2009] EWCA Civ 1209 (Court of Appeal) at [1], [11] and [25]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2009/1209",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "interpretation-brief",
+      "type": "note",
+      "topic": "interpretation",
+      "level": 1,
+      "q": "Interpretation and implied terms: the brief",
+      "points": [
+        "**Objective and contextual.** The court seeks the meaning the contract would convey to a reasonable person with the background knowledge reasonably available to the parties when they contracted: Providence Building Services Ltd v Hexagon Housing Association Ltd [2026] UKSC 1 (Supreme Court) at [21].",
+        "**Words first.** The words used are of primary importance; do not give business common sense too much weight against them, and do not rewrite a bad bargain: Providence at [22], summarising Arnold v Britton [2015] UKSC 36.",
+        "Interpretation is a unitary, iterative exercise. Text and context are both tools; a sophisticated, professionally drafted contract may be read more textually: Wood v Capita Insurance Services Ltd [2017] UKSC 24 (Supreme Court) at [11] to [13].",
+        "**Excluded evidence.** Declarations of subjective intention and previous negotiations cannot be used to decide what the words mean: Providence at [21]. Negotiations may still support rectification or estoppel: Merthyr (South Wales) Ltd v Merthyr Tydfil CBC [2019] EWCA Civ 526 at [48].",
+        "**Implied terms in fact** must be necessary for business efficacy or so obvious that they go without saying; fairness or likely agreement is not enough: Marks and Spencer plc v BNP Paribas [2015] UKSC 72 (Supreme Court) at [18] and [21].",
+        "**Entire agreement clauses** exclude collateral warranties but not terms implied from the written agreement itself, and do not exclude misrepresentation liability unless clearly worded: AXA Sun Life Services plc v Campbell Martin Ltd [2011] EWCA Civ 133 (Court of Appeal) at [34], [41] and [94].",
+        "**Good faith.** An express good faith clause has a core meaning of honesty; other content depends on context: Re Compound Photonics [2022] EWCA Civ 1371 at [149] and [151]. Contractual discretions must be exercised rationally and in good faith: Braganza [2015] UKSC 17 at [30].",
+        "**Endeavours.** Reasonable endeavours probably needs one reasonable course, best endeavours all reasonable courses: Rhodia [2007] EWHC 292 (Comm) at [33]. Whether a party may protect its own commercial interests depends on the contract: Jet2.com v Blackpool Airport [2012] EWCA Civ 417 at [32]."
+      ],
+      "sources": [
+        {
+          "cite": "Providence Building Services Ltd v Hexagon Housing Association Ltd [2026] UKSC 1 (Supreme Court) at [21] and [22]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2026/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Wood v Capita Insurance Services Ltd [2017] UKSC 24 (Supreme Court) at [11] to [13]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2017/24",
+          "kind": "primary"
+        },
+        {
+          "cite": "Merthyr (South Wales) Ltd v Merthyr Tydfil County Borough Council [2019] EWCA Civ 526 (Court of Appeal) at [48], setting out Chartbrook Ltd v Persimmon Homes Ltd [2009] UKHL 38 at [42]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2019/526",
+          "kind": "primary"
+        },
+        {
+          "cite": "Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72 (Supreme Court) at [18] and [21]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/72",
+          "kind": "primary"
+        },
+        {
+          "cite": "AXA Sun Life Services plc v Campbell Martin Ltd [2011] EWCA Civ 133 (Court of Appeal) at [34], [41] and [94]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2011/133",
+          "kind": "primary"
+        },
+        {
+          "cite": "Re Compound Photonics Group Ltd; Faulkner v Vollin Holdings Ltd [2022] EWCA Civ 1371 (Court of Appeal) at [149] and [151]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/1371",
+          "kind": "primary"
+        },
+        {
+          "cite": "Braganza v BP Shipping Ltd [2015] UKSC 17 (Supreme Court) at [30]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/17",
+          "kind": "primary"
+        },
+        {
+          "cite": "Rhodia International Holdings Ltd v Huntsman International LLC [2007] EWHC 292 (Comm) (High Court) at [33]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2007/292",
+          "kind": "primary"
+        },
+        {
+          "cite": "Jet2.com Ltd v Blackpool Airport Ltd [2012] EWCA Civ 417 (Court of Appeal) at [32]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/417",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "interpretation-negotiations-excluded",
+      "type": "card",
+      "topic": "interpretation",
+      "level": 1,
+      "q": "Can an English court look at the parties' pre-contract negotiations to work out what a disputed clause means?",
+      "a": "No. Declarations of subjective intention and, for reasons of practical policy, previous negotiations cannot be used to determine what the contractual language means: Providence Building Services v Hexagon [2026] UKSC 1 at [21]. The exclusionary rule does not stop negotiations being used for other purposes, such as proving known background facts or supporting rectification or estoppel: Merthyr v Merthyr Tydfil CBC [2019] EWCA Civ 526 at [48].",
+      "nz": "New Zealand is wider. Evidence of prior negotiations is admissible if it tends to prove a communicated, mutual understanding relevant to objective meaning, and subsequent conduct is treated the same way: Bathurst Resources Ltd v L & M Coal Holdings Ltd [2021] NZSC 85 at [75], [76] and [89].",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "Providence Building Services Ltd v Hexagon Housing Association Ltd [2026] UKSC 1 (Supreme Court) at [21]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2026/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Merthyr (South Wales) Ltd v Merthyr Tydfil County Borough Council [2019] EWCA Civ 526 (Court of Appeal) at [48], setting out Chartbrook Ltd v Persimmon Homes Ltd [2009] UKHL 38 at [42]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2019/526",
+          "kind": "primary"
+        },
+        {
+          "cite": "Bathurst Resources Ltd v L & M Coal Holdings Ltd [2021] NZSC 85 (Supreme Court of New Zealand) at [75], [76] and [89]",
+          "url": "https://www.courtsofnz.govt.nz/assets/cases/2021/2021-NZSC-85.pdf",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "interpretation-implied-terms-test",
+      "type": "card",
+      "topic": "interpretation",
+      "level": 1,
+      "q": "What is the test for implying a term in fact into a detailed commercial contract?",
+      "a": "It must be necessary for business efficacy or so obvious that it goes without saying (these can be alternatives), capable of clear expression and consistent with the express terms. Fairness, or that the parties would have agreed it if asked, is not enough. Necessity means the contract would lack commercial or practical coherence without it: Marks and Spencer v BNP Paribas [2015] UKSC 72 at [18] and [21].",
+      "sources": [
+        {
+          "cite": "Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72 (Supreme Court) at [18] and [21]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/72",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "interpretation-endeavours",
+      "type": "card",
+      "topic": "interpretation",
+      "level": 2,
+      "q": "How do 'reasonable endeavours', 'all reasonable endeavours' and 'best endeavours' differ in English law?",
+      "a": "Reasonable endeavours probably requires a party to take one reasonable course, best endeavours all the reasonable courses it can, and all reasonable endeavours may well equate with best endeavours: Rhodia v Huntsman [2007] EWHC 292 (Comm) at [33]. Whether a party bound to best endeavours may consider its own financial interests depends on the nature and terms of the contract: Jet2.com v Blackpool Airport [2012] EWCA Civ 417 at [32].",
+      "tip": "Define the endeavours standard in the contract, including any cap on cost or any right to put one's own commercial interests first.",
+      "sources": [
+        {
+          "cite": "Rhodia International Holdings Ltd v Huntsman International LLC [2007] EWHC 292 (Comm) (High Court) at [33]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2007/292",
+          "kind": "primary"
+        },
+        {
+          "cite": "Jet2.com Ltd v Blackpool Airport Ltd [2012] EWCA Civ 417 (Court of Appeal) at [31] and [32]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/417",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "interpretation-entire-agreement-effect",
+      "type": "mcq",
+      "topic": "interpretation",
+      "level": 2,
+      "q": "A software licence has a standard entire agreement clause saying it supersedes all prior 'agreements, understandings and representations'. It says nothing about reliance or misrepresentation. What does the clause, without more, achieve?",
+      "options": [
+        "It excludes liability for all pre-contract misrepresentations except fraud",
+        "It excludes every implied term, including those implied to give the written contract business efficacy",
+        "It excludes collateral warranties, but not liability for misrepresentation or terms implied from the written agreement itself",
+        "Nothing, because entire agreement clauses are unenforceable between businesses"
+      ],
+      "answer": 2,
+      "explain": "A clause in this form excluded collateral warranties but not terms intrinsic to the written agreement, and did not exclude misrepresentation liability. Excluding that must be clearly stated, for example by a no-reliance statement or an express exclusion: AXA Sun Life v Campbell Martin [2011] EWCA Civ 133 at [34], [41], [94] and [97].",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "AXA Sun Life Services plc v Campbell Martin Ltd [2011] EWCA Civ 133 (Court of Appeal) at [34], [41], [94] and [97]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2011/133",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "interpretation-saas-migration-scenario",
+      "type": "scenario",
+      "topic": "interpretation",
+      "level": 3,
+      "q": "A customer signed a negotiated SaaS master agreement. The supplier must use 'reasonable endeavours' to migrate legacy data by go-live. Clause 30 is an entire agreement clause superseding prior 'agreements and representations'. Migration is late. The customer says the sales team promised in a demonstration that migration would take two weeks and asks what its position is.",
+      "points": [
+        "The obligation is read objectively; what the sales team said in negotiations cannot be used to fix what 'reasonable endeavours' or the timetable means: Providence [2026] UKSC 1 at [21].",
+        "A professionally drafted contract is read with weight on its text, and a bad bargain will not be rewritten: Providence at [22]; Wood v Capita [2017] UKSC 24 at [13].",
+        "Reasonable endeavours probably required only one reasonable course of action, not every reasonable step: Rhodia [2007] EWHC 292 (Comm) at [33].",
+        "Any promise of two weeks as a separate contractual term (a collateral warranty) is likely excluded by clause 30: AXA [2011] EWCA Civ 133 at [34] and [97].",
+        "The statement could still found a misrepresentation claim, since clause 30 does not clearly exclude misrepresentation: AXA at [94] and [95].",
+        "If both sides truly agreed a timetable that the document fails to record, negotiations are admissible for rectification: Merthyr [2019] EWCA Civ 526 at [48].",
+        "A term implying a two-week deadline is unlikely: implication needs necessity or obviousness, not fairness: Marks and Spencer [2015] UKSC 72 at [21]."
+      ],
+      "a": "The contract claim is weak. The court reads 'reasonable endeavours' objectively, without the sales discussions, and that standard probably required only one reasonable course of action. A two-week promise, as a collateral term, is likely displaced by the entire agreement clause, and implying a deadline fails the necessity test. The better route may be misrepresentation: an entire agreement clause that does not clearly exclude misrepresentation leaves that claim open, so the customer should test whether the statement was one of fact, whether it relied on it, and what loss followed. Rectification is possible only if a prior common intention can be shown.",
+      "sources": [
+        {
+          "cite": "Providence Building Services Ltd v Hexagon Housing Association Ltd [2026] UKSC 1 (Supreme Court) at [21] and [22]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2026/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Wood v Capita Insurance Services Ltd [2017] UKSC 24 (Supreme Court) at [13]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2017/24",
+          "kind": "primary"
+        },
+        {
+          "cite": "Rhodia International Holdings Ltd v Huntsman International LLC [2007] EWHC 292 (Comm) (High Court) at [33]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2007/292",
+          "kind": "primary"
+        },
+        {
+          "cite": "AXA Sun Life Services plc v Campbell Martin Ltd [2011] EWCA Civ 133 (Court of Appeal) at [34], [94], [95] and [97]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2011/133",
+          "kind": "primary"
+        },
+        {
+          "cite": "Merthyr (South Wales) Ltd v Merthyr Tydfil County Borough Council [2019] EWCA Civ 526 (Court of Appeal) at [48]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2019/526",
+          "kind": "primary"
+        },
+        {
+          "cite": "Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72 (Supreme Court) at [21]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/72",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "misrep-brief",
+      "type": "note",
+      "topic": "misrep",
+      "level": 1,
+      "q": "Misrepresentation and non-reliance: the brief",
+      "points": [
+        "**Rescission.** A party induced by misrepresentation can still rescind even though the misrepresentation has become a term or the contract has been performed: Misrepresentation Act 1967, s 1.",
+        "**Damages under s 2(1).** The representor is liable as if the misrepresentation were fraudulent unless it proves it had reasonable ground to believe, and did believe, the facts were true up to the time of contract: s 2(1). The burden is on the representor.",
+        "**Damages in lieu.** For a non-fraudulent misrepresentation, the court or arbitrator may declare the contract subsisting and award damages instead of rescission if equitable: s 2(2).",
+        "**Exclusion is controlled.** A term excluding or restricting liability or remedies for pre-contract misrepresentation has no effect unless the party relying on it proves it meets the UCTA s 11(1) reasonableness test: s 3(1). Consumer contracts are excluded: s 3(2).",
+        "**Entire agreement is not enough.** Wording that the contract supersedes prior representations does not by itself exclude misrepresentation; that needs clear words, such as a no-reliance statement or an express exclusion: AXA Sun Life [2011] EWCA Civ 133 at [94] and [95].",
+        "**Contractual estoppel.** Parties can bind themselves to a state of affairs in which no representations were made or relied on, with no proof of reliance beyond entering the contract: First Tower Trustees v CDS [2018] EWCA Civ 1396 at [47], citing Springwell at [143].",
+        "**But s 3 still applies.** A non-reliance clause that would exclude liability for a misrepresentation actually made and relied on is subject to the reasonableness test: First Tower at [50], [51] and [66].",
+        "Section 3 applies whatever the identity or size of the parties; there is no implied carve-out for commercial parties: First Tower at [103] and [104]."
+      ],
+      "sources": [
+        {
+          "cite": "Misrepresentation Act 1967, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Misrepresentation Act 1967, s 2(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Misrepresentation Act 1967, s 3(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "AXA Sun Life Services plc v Campbell Martin Ltd [2011] EWCA Civ 133 (Court of Appeal) at [94] and [95]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2011/133",
+          "kind": "primary"
+        },
+        {
+          "cite": "First Tower Trustees Ltd v CDS (Superstores International) Ltd [2018] EWCA Civ 1396 (Court of Appeal) at [47], [50], [51], [66], [103] and [104], citing Springwell Navigation Corp v JP Morgan Chase Bank [2010] EWCA Civ 1221 at [143]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1396",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "misrep-non-reliance-s3",
+      "type": "card",
+      "topic": "misrep",
+      "level": 2,
+      "tags": [
+        "nz-contrast",
+        "deal-support"
+      ],
+      "q": "Does a non-reliance clause in a negotiated contract between two businesses escape the reasonableness test in the Misrepresentation Act 1967, s 3?",
+      "a": "No. A non-reliance clause can create a contractual estoppel, but where it would exclude liability for a misrepresentation that was in fact made and relied on, it is a term within s 3 and must satisfy the UCTA reasonableness test: First Tower Trustees v CDS [2018] EWCA Civ 1396 at [50], [51] and [66]. Section 3 applies whatever the identity of the contracting parties: at [103] and [104].",
+      "nz": "New Zealand reaches a similar place by statute: a clause purporting to stop a court inquiring whether a representation was made or relied on is not conclusive unless the court considers it fair and reasonable, having regard to matters such as bargaining strength and legal advice: Contract and Commercial Law Act 2017 (NZ), s 50.",
+      "tip": "Draft a non-reliance clause on the footing that it will have to pass the reasonableness test.",
+      "sources": [
+        {
+          "cite": "First Tower Trustees Ltd v CDS (Superstores International) Ltd [2018] EWCA Civ 1396 (Court of Appeal) at [50], [51], [66], [103] and [104]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1396",
+          "kind": "primary"
+        },
+        {
+          "cite": "Misrepresentation Act 1967, s 3(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 50",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844123",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "misrep-s2-1-burden",
+      "type": "mcq",
+      "topic": "misrep",
+      "level": 2,
+      "tags": [
+        "nz-contrast"
+      ],
+      "q": "Before signing, a supplier's sales lead states that its platform holds ISO 27001 certification. It does not. The customer sues under the Misrepresentation Act 1967, s 2(1). Which statement is right?",
+      "options": [
+        "The customer must prove the supplier was negligent in making the statement",
+        "The customer must prove the statement was made fraudulently",
+        "Damages are assessed as if the statement were a term of the contract that has been broken",
+        "The supplier is liable as if it had been fraudulent unless it proves it had reasonable ground to believe, and did believe, the statement was true up to the time of contract"
+      ],
+      "answer": 3,
+      "explain": "Section 2(1) makes the representor liable as if the misrepresentation had been made fraudulently, unless it proves it had reasonable ground to believe and did believe up to the time the contract was made that the facts represented were true. The burden of disproving fault is on the representor: Misrepresentation Act 1967, s 2(1).",
+      "nz": "The option that treats the statement as a broken term describes the New Zealand rule, not the English one: a party induced by a misrepresentation, innocent or fraudulent, gets damages as if the representation were a term of the contract that has been breached: Contract and Commercial Law Act 2017 (NZ), s 35(1)(a).",
+      "sources": [
+        {
+          "cite": "Misrepresentation Act 1967, s 2(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 35(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844098",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-brief",
+      "type": "note",
+      "topic": "liability",
+      "level": 1,
+      "q": "Excluding and limiting liability: the brief",
+      "points": [
+        "Liability for death or personal injury resulting from negligence cannot be excluded or restricted by any contract term: UCTA 1977, s 2(1). Other negligence liability can be excluded or restricted only if the term is reasonable: s 2(2).",
+        "Where one party deals on the other's **written standard terms of business**, the other cannot exclude or restrict liability for its own breach, or claim to render substantially different or no performance, unless the term is reasonable: s 3(2).",
+        "Reasonableness is judged at the time the contract was made, and the party relying on the term must prove it: s 11(1) and (5). For a cap, resources and the availability of insurance are relevant: s 11(4).",
+        "Sections 2 and 3 do not extend to a contract so far as it relates to the creation or transfer of an IP right or interest, or its termination: Sch 1 para 1(c). Licence grant terms therefore need separate analysis.",
+        "International reach is limited: s 26 removes UCTA limits for cross-border contracts for goods, and ss 2 to 7 do not apply where English law governs only because the parties chose it and would otherwise be foreign law: s 27(1).",
+        "Construction comes first. Clear words are needed before a contract takes away valuable rights, and the more valuable the right, the clearer the words: Triple Point v PTT [2021] UKSC 29 at [106].",
+        "\"Indirect or consequential loss\" usually means second limb Hadley v Baxendale loss, so ordinary loss of profit is not caught: 2 Entertain v Sony [2020] EWHC 972 (TCC) at [231] to [232]. Wasted expenditure is not loss of profit: Soteria [2022] EWCA Civ 440.",
+        "Whether a cap is one aggregate cap or several, and how it interacts with set-off and interest, turns on the wording: Drax v Wipro [2023] EWHC 1342 (TCC) at [79]; Topalsson v Rolls-Royce [2024] EWCA Civ 1330 at [40] and [67]."
+      ],
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, Sch 1 para 1(c)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/schedule/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 26",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/26",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 27(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/27",
+          "kind": "primary"
+        },
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [52], [100] and [106]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        },
+        {
+          "cite": "2 Entertain Video Ltd v Sony DADC Europe Ltd [2020] EWHC 972 (TCC) (Technology and Construction Court) at [225], [231], [232], [235] and [238]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2020/972",
+          "kind": "primary"
+        },
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [57], [58], [60] and [69]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        },
+        {
+          "cite": "Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC) (Technology and Construction Court) at [47], [48] and [79]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342",
+          "kind": "primary"
+        },
+        {
+          "cite": "Topalsson GmbH v Rolls-Royce Motor Cars Ltd [2024] EWCA Civ 1330 (Court of Appeal) at [40], [67] and [68]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1330",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-ucta-s26-international",
+      "type": "card",
+      "topic": "liability",
+      "level": 2,
+      "q": "Does s 26 of the Unfair Contract Terms Act 1977 take a cross-border SaaS subscription outside UCTA's controls?",
+      "a": "Not on its own terms. Section 26 removes UCTA's limits only for a contract of sale of goods, or one under which possession or ownership of goods passes, made by parties with places of business in different States: s 26(3). One of the s 26(4) links must also be met, such as goods carried across borders. A pure subscription with no goods passing does not match that description.",
+      "tip": "For cross-border services, look at s 27(1) on choice of law rather than s 26.",
+      "sources": [
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 26",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/26",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-ucta-s27-choice-of-law",
+      "type": "card",
+      "topic": "liability",
+      "level": 2,
+      "q": "A US supplier and a German customer choose English law for a software services agreement. Apart from that choice, German law would govern. Do UCTA ss 2 and 3 apply?",
+      "a": "No. Where English law applies only because the parties chose it, and would otherwise be the law of a country outside the UK, ss 2 to 7 and 16 to 21 do not operate as part of the applicable law: UCTA 1977, s 27(1). The converse rule in s 27(2) stops a foreign choice of law imposed mainly to evade the Act.",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 27(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/27",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-indirect-loss-not-profit",
+      "type": "card",
+      "topic": "liability",
+      "level": 1,
+      "q": "Does an exclusion of \"indirect or consequential loss\" exclude a customer's ordinary loss of profit caused by a supplier's breach?",
+      "a": "Usually not. English courts read \"indirect or consequential\" as loss within the second limb of Hadley v Baxendale, so loss arising naturally from the breach (first limb) is still recoverable: 2 Entertain Video v Sony DADC [2020] EWHC 972 (TCC) at [225] and [231] to [232]. Context can displace that reading (at [235] and [238]), so name loss of profit expressly if it is meant to be excluded.",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "2 Entertain Video Ltd v Sony DADC Europe Ltd [2020] EWHC 972 (TCC) (Technology and Construction Court) at [225], [231], [232], [235] and [238]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2020/972",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-anticipated-profits-ee",
+      "type": "card",
+      "topic": "liability",
+      "level": 2,
+      "q": "Does an exclusion of liability for \"anticipated profits\" catch a claim for the profit the claimant would have earned under the contract itself?",
+      "a": "It can. In EE v Virgin Mobile [2025] EWCA Civ 70 the majority held that there is no rule of law confining such an exclusion to losses other than expectation loss, and that \"anticipated profits\" meant profits expected but lost through the breach: at [72] and [102]. The claim for profit on charges lost through breach of exclusivity was excluded: at [103]. Phillips LJ dissented.",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "EE Ltd v Virgin Mobile Telecoms Ltd [2025] EWCA Civ 70 (Court of Appeal) at [72], [102] and [103]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/70",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-cap-set-off",
+      "type": "card",
+      "topic": "liability",
+      "level": 2,
+      "q": "A customer's damages exceed a mutual cap, and it also owes the supplier unpaid charges. Is the cap applied before or after set-off?",
+      "a": "On the clause in Topalsson v Rolls-Royce [2024] EWCA Civ 1330, each party's liability was separately subject to the cap, so the cap was applied to the customer's claim before the supplier's charges were set off: at [40]. Contractual interest that the parties had agreed was the sole remedy for late payment fell outside the cap: at [67]. The answer always turns on the wording.",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Topalsson GmbH v Rolls-Royce Motor Cars Ltd [2024] EWCA Civ 1330 (Court of Appeal) at [40], [67] and [68]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1330",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-mcq-wasted-expenditure",
+      "type": "mcq",
+      "topic": "liability",
+      "level": 1,
+      "q": "An IT services contract excludes liability for \"loss of profit, revenue, savings (including anticipated savings)\". The supplier repudiates. The customer claims the £100 million it spent on the failed project. What is the position?",
+      "options": [
+        "The claim is excluded, because wasted expenditure is just another way of measuring lost profit and savings",
+        "The claim is not excluded by those words, because wasted expenditure is a different head of loss and clear words would be needed to exclude it",
+        "The claim is excluded unless the customer proves that the project would have been profitable",
+        "The claim is not excluded, because UCTA 1977 forbids any exclusion of liability for repudiation"
+      ],
+      "answer": 1,
+      "explain": "In Soteria v IBM [2022] EWCA Civ 440 the words \"loss of profit, revenue, savings\" did not cover wasted expenditure, which was simply not mentioned: at [57] to [58]. The more valuable the right, the clearer the exclusion must be: at [60]. Wasted expenditure is ascertainable, not speculative: at [69].",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [57], [58], [60] and [69]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-scenario-saas-terms",
+      "type": "scenario",
+      "topic": "liability",
+      "level": 2,
+      "q": "A UK SaaS supplier contracts with UK business customers on its online terms, which it uses unchanged for almost all customers. The terms exclude all liability for loss of data and loss of profit and cap all other liability at fees paid in the previous 12 months. A customer loses its data after a negligent update. What should be worked through?",
+      "points": [
+        "Habitually used, unchanged terms mean dealing on written standard terms, so s 3 applies; substantial negotiated variations point the other way: Shebah [2017] EWCA Civ 845 at [20] to [25].",
+        "Negligence causing loss other than death or personal injury can be excluded only if reasonable: UCTA 1977, s 2(2). Any carve-out for death or personal injury must stay: s 2(1).",
+        "The supplier must prove reasonableness, judged when the contract was made: s 11(1) and (5). For the cap, its resources and insurance matter: s 11(4).",
+        "Equal bargaining power on price is not equal power on terms the supplier would not negotiate: Last Bus [2023] EWCA Civ 1297 at [49] to [50].",
+        "Construction first: clear words are needed to remove valuable rights, and \"negligence\" includes breach of a contractual duty of care: Triple Point [2021] UKSC 29 at [52] and [106].",
+        "Data and profit exclusions reach only as far as their words; wasted expenditure is not loss of profit: Soteria [2022] EWCA Civ 440 at [57] to [58]."
+      ],
+      "a": "The supplier deals on its written standard terms, so both the negligence and breach of contract exclusions must pass the reasonableness test, with the burden on the supplier. A cap tied to fees may well be upheld between businesses, especially if insurance and alternatives were available, but a blanket data exclusion in non-negotiable terms is more exposed. The court will first read the exclusions strictly against the loss claimed, then test reasonableness as at contract date.",
+      "nz": "New Zealand's nearest control is narrower. A term can be declared unfair under the Fair Trading Act 1986 (NZ) only in a standard form consumer or trade contract and, except for grocery supply contracts, only on the Commerce Commission's application: s 46I.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "African Export-Import Bank v Shebah Exploration and Production Co Ltd [2017] EWCA Civ 845 (Court of Appeal) at [20], [21] and [25]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2017/845",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Last Bus Ltd v Dawsongroup Bus and Coach Ltd [2023] EWCA Civ 1297 (Court of Appeal) at [46] to [50]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/1297",
+          "kind": "primary"
+        },
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [52], [100] and [106]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        },
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [57], [58], [60] and [69]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        },
+        {
+          "cite": "Fair Trading Act 1986 (NZ), s 46I",
+          "url": "https://www.legislation.govt.nz/act/public/1986/121/en/latest/DLM6410738",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-interview-saas-lol",
+      "type": "interview",
+      "topic": "liability",
+      "level": 2,
+      "q": "How would you draft and defend a limitation of liability clause for a SaaS supplier under English law?",
+      "testing": "Whether you know the UCTA framework, the rules of construction for exclusion clauses and the current case law on caps and heads of loss.",
+      "points": [
+        "Carve out what cannot be limited: death or personal injury from negligence (UCTA 1977, s 2(1)) and fraud in inducing the contract (Innovate [2024] EWHC 35 (TCC) at [100]).",
+        "Negligence exclusions must be reasonable (s 2(2)), as must breach exclusions on standard terms (s 3); the supplier proves it (s 11(5)); caps: resources and insurance (s 11(4)).",
+        "Commercial parties of equal bargaining power are usually held to negotiated allocations: Goodlife [2018] EWCA Civ 1371 at [63], setting out Watford v Sanderson.",
+        "Name excluded heads expressly: \"indirect or consequential\" alone misses ordinary loss of profit (2 Entertain at [231] to [232]), and wasted expenditure needs its own words (Soteria at [57]).",
+        "State whether the cap is aggregate or per claim and how it treats set-off and interest: Drax v Wipro at [79]; Topalsson at [40] and [67].",
+        "Use clear words throughout: valuable rights are not taken away without them, and \"negligence\" carries its ordinary meaning: Triple Point at [52] and [106]."
+      ],
+      "a": "Start with the statutory floor, then draft for construction: express heads of loss, a clearly aggregate cap linked to fees, mutuality, and sensible carve-outs. Defend it by pointing to negotiation, insurance and price, which the courts treat as relevant to reasonableness: s 11(4); Goodlife at [63] to [65].",
+      "sources": [
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Innovate Pharmaceuticals Ltd v University of Portsmouth Higher Education Corporation [2024] EWHC 35 (TCC) (Technology and Construction Court) at [100] and [104]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2024/35",
+          "kind": "primary"
+        },
+        {
+          "cite": "Goodlife Foods Ltd v Hall Fire Protection Ltd [2018] EWCA Civ 1371 (Court of Appeal) at [63] to [65], setting out Watford Electronics Ltd v Sanderson CFL Ltd [2001] EWCA Civ 317",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371",
+          "kind": "primary"
+        },
+        {
+          "cite": "2 Entertain Video Ltd v Sony DADC Europe Ltd [2020] EWHC 972 (TCC) (Technology and Construction Court) at [225], [231], [232], [235] and [238]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2020/972",
+          "kind": "primary"
+        },
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [57], [58], [60] and [69]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        },
+        {
+          "cite": "Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC) (Technology and Construction Court) at [47], [48] and [79]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342",
+          "kind": "primary"
+        },
+        {
+          "cite": "Topalsson GmbH v Rolls-Royce Motor Cars Ltd [2024] EWCA Civ 1330 (Court of Appeal) at [40], [67] and [68]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1330",
+          "kind": "primary"
+        },
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [52], [100] and [106]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "remedies-brief",
+      "type": "note",
+      "topic": "remedies",
+      "level": 1,
+      "q": "Remedies: the brief",
+      "points": [
+        "Contract damages compensate for loss: they are normally the difference between performance and non-performance for the claimant, and the claimant must prove a loss: Morris-Garner v One Step [2018] UKSC 20 at [95(6)] and [95(7)].",
+        "Remoteness asks whether the type of loss was reasonably contemplated, when the contract was made, as a result of breach; Hadley v Baxendale's two limbs remain the starting point: Global Water [2020] UKPC 18 at [21] and [28].",
+        "After repudiation a claimant may claim wasted expenditure instead of lost profit, including pre-contract spend reasonably contemplated as likely to be wasted: Soteria v IBM [2022] EWCA Civ 440 at [40].",
+        "Negotiating damages are available where the right breached is in substance a valuable asset, for example under an IP or confidentiality agreement: Morris-Garner at [92] and [95(10)].",
+        "A clause is a penalty only if it is a secondary obligation imposing a detriment out of all proportion to the innocent party's legitimate interest in performance: Makdessi [2015] UKSC 67 at [32]. The rule does not touch primary obligations: at [13].",
+        "Liquidated damages for delay ordinarily run up to, but not beyond, termination unless the clause clearly says otherwise: Triple Point [2021] UKSC 29 at [35] and [86].",
+        "Service credits reduce the charges when performance falls below agreed levels. In the government's Model Services Contract they are capped and are the sole financial remedy for a KPI failure unless a service threshold is breached: MSC guidance (2025)."
+      ],
+      "sources": [
+        {
+          "cite": "Morris-Garner v One Step (Support) Ltd [2018] UKSC 20 (Supreme Court) at [92] and [95]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/20",
+          "kind": "primary"
+        },
+        {
+          "cite": "Attorney General of the Virgin Islands v Global Water Associates Ltd [2020] UKPC 18 (Privy Council) at [21], [28] and [29]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ukpc/2020/18",
+          "kind": "primary"
+        },
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [40] and [69]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        },
+        {
+          "cite": "Cavendish Square Holding BV v Makdessi; ParkingEye Ltd v Beavis [2015] UKSC 67 (Supreme Court) at [13], [32] and [35]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/67",
+          "kind": "primary"
+        },
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [35] and [86]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        },
+        {
+          "cite": "Cabinet Office and Government Legal Department, Model Services Contract: Guidance for Authorities, version 2.2(A) (September 2025), section 3.2.1 and section 3.4, the passage on Service Credits following Figure 1",
+          "url": "https://assets.publishing.service.gov.uk/media/68af2474960e2d135b4c8eb2/Buyer_Guidance_-_MSC_v2.2A_2025.pdf",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "remedies-penalty-test",
+      "type": "card",
+      "topic": "remedies",
+      "level": 1,
+      "q": "What is the test for whether a clause in an English contract is an unenforceable penalty?",
+      "a": "Whether the clause is a secondary obligation imposing a detriment on the contract-breaker out of all proportion to any legitimate interest of the innocent party in performance of the primary obligation: Makdessi [2015] UKSC 67 at [32]. That interest may go beyond compensation. Between properly advised parties of comparable bargaining power, there is a strong initial presumption that they are the best judges of what is legitimate: at [35].",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Cavendish Square Holding BV v Makdessi; ParkingEye Ltd v Beavis [2015] UKSC 67 (Supreme Court) at [13], [32] and [35]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/67",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "remedies-ld-termination",
+      "type": "card",
+      "topic": "remedies",
+      "level": 2,
+      "q": "A software supplier is late, and the customer terminates before the work is ever completed. Can the customer claim liquidated damages for the delay?",
+      "a": "Yes, up to termination. Unless the clause clearly provides otherwise, a liquidated damages clause ordinarily applies to delay up to, but not beyond, the date of termination: Triple Point [2021] UKSC 29 at [86]. Accrued liquidated damages are not lost because the work was never accepted; loss after termination is claimed as general damages: at [35].",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [35] and [86]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "remedies-mcq-negotiating-damages",
+      "type": "mcq",
+      "topic": "remedies",
+      "level": 3,
+      "q": "A licensee breaches a confidentiality and field-of-use restriction in a software licence. The licensor cannot prove lost sales. Which statement best reflects the law on negotiating damages?",
+      "options": [
+        "They are never available for breach of contract, only for torts against property",
+        "They are available whenever the defendant has profited from any breach of contract",
+        "They are a discretionary remedy the court may award whenever damages would otherwise be nominal",
+        "They may be awarded where the loss is appropriately measured by the economic value of the right breached, treated as an asset"
+      ],
+      "answer": 3,
+      "explain": "Negotiating damages are available where the right breached is in substance a valuable asset, such as under an IP or confidentiality agreement: Morris-Garner [2018] UKSC 20 at [92] and [95(10)]. Account of profits is exceptional (at [95(11)]), and contract damages are not discretionary (at [95(12)]).",
+      "sources": [
+        {
+          "cite": "Morris-Garner v One Step (Support) Ltd [2018] UKSC 20 (Supreme Court) at [92] and [95]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/20",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "remedies-scenario-service-credits",
+      "type": "scenario",
+      "topic": "remedies",
+      "level": 2,
+      "q": "A managed cloud services contract has service levels with service credits of up to 15% of monthly charges, stated to be the customer's sole financial remedy for service level failures. Availability collapses for three months and the customer moves to a new provider at great cost. What should the customer's adviser consider?",
+      "points": [
+        "Read the sole remedy wording closely: clear words are needed to remove valuable common law rights, so check which failures it covers: Triple Point [2021] UKSC 29 at [106].",
+        "In the government model, service credits are the sole financial remedy for a KPI failure, but other remedies arise once a service threshold is breached: MSC guidance (2025).",
+        "If a service credit is attacked as a penalty, the test is a detriment out of all proportion to a legitimate interest: Makdessi [2015] UKSC 67 at [32].",
+        "If the failure is repudiatory, the customer can claim lost profit or, alternatively, wasted expenditure: Soteria [2022] EWCA Civ 440 at [40].",
+        "Migration costs must not be too remote: was that type of loss reasonably contemplated, when contracting, as a result of breach? Global Water [2020] UKPC 18 at [28]."
+      ],
+      "a": "The key question is whether the service credit regime is the exclusive remedy for this failure or only for minor service level shortfalls. Read narrowly, it leaves general damages for repudiatory or sustained failure, including migration costs if within contemplation and wasted expenditure. Penalty arguments are unlikely to help either side. Check any cap and loss exclusions that apply to the damages claim.",
+      "sources": [
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [106]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        },
+        {
+          "cite": "Cabinet Office and Government Legal Department, Model Services Contract: Guidance for Authorities, version 2.2(A) (September 2025), section 3.2.1 and section 3.4, the passage on Service Credits following Figure 1",
+          "url": "https://assets.publishing.service.gov.uk/media/68af2474960e2d135b4c8eb2/Buyer_Guidance_-_MSC_v2.2A_2025.pdf",
+          "kind": "official"
+        },
+        {
+          "cite": "Cavendish Square Holding BV v Makdessi; ParkingEye Ltd v Beavis [2015] UKSC 67 (Supreme Court) at [13], [32] and [35]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/67",
+          "kind": "primary"
+        },
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [40] and [69]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        },
+        {
+          "cite": "Attorney General of the Virgin Islands v Global Water Associates Ltd [2020] UKPC 18 (Privy Council) at [21], [28] and [29]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ukpc/2020/18",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "termination-brief",
+      "type": "note",
+      "topic": "termination",
+      "level": 1,
+      "q": "Termination, force majeure and exit: the brief",
+      "points": [
+        "At common law a party may terminate for breach of a condition, for a breach of an innominate term that deprives it of substantially the whole benefit of the contract, or for renunciation: Great Asia Maritime v Orion [2026] UKSC 23 at [21].",
+        "Terminating under an express clause for a breach that is not repudiatory does not by itself carry loss of bargain damages; recovery is confined to accrued breaches: Great Asia at [57], setting out Financings v Baldock, assumed good law but open to reconsideration at [55].",
+        "An express compensation clause can give loss of bargain damages after contractual termination, and words are needed to exclude them: Great Asia at [70] and [98].",
+        "A supplier's clause allowing termination because the customer enters an insolvency procedure ceases to have effect, and the supplier cannot demand payment of arrears as a condition of supply: Insolvency Act 1986, s 233B(3) and (7).",
+        "Force majeure is a matter of the clause. A reasonable endeavours proviso does not require accepting an offer of non-contractual performance, absent clear words: RTI v MUR Shipping [2024] UKSC 18 at [102].",
+        "Frustration is a narrow default doctrine that ends the contract automatically; force majeure clauses can cover wider events with flexible consequences such as suspension: RTI v MUR at [92].",
+        "The government model requires an exit plan within 3 months of the effective date, updated at least annually, and termination services on exit: MSC guidance (2025), section 7.1."
+      ],
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Great Asia Maritime Ltd v Orion Shipping and Trading LLC [2026] UKSC 23 (Supreme Court) at [21], [55], [57], [70] and [98]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2026/23",
+          "kind": "primary"
+        },
+        {
+          "cite": "Insolvency Act 1986, s 233B",
+          "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/233B",
+          "kind": "primary"
+        },
+        {
+          "cite": "RTI Ltd v MUR Shipping BV [2024] UKSC 18 (Supreme Court) at [92] and [102]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2024/18",
+          "kind": "primary"
+        },
+        {
+          "cite": "Cabinet Office and Government Legal Department, Model Services Contract: Guidance for Authorities, version 2.2(A) (September 2025), section 7.1 (Ending the Contract: Introduction)",
+          "url": "https://assets.publishing.service.gov.uk/media/68af2474960e2d135b4c8eb2/Buyer_Guidance_-_MSC_v2.2A_2025.pdf",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "termination-insolvency-s233b",
+      "type": "card",
+      "topic": "termination",
+      "level": 1,
+      "q": "A SaaS contract lets the supplier terminate if the customer enters administration. The customer enters administration. Can the supplier rely on the clause?",
+      "a": "No. A provision of a contract to supply goods or services to a company ceases to have effect when the company enters a relevant insolvency procedure, so far as it lets the supplier terminate because of it: Insolvency Act 1986, s 233B(3). The supplier may terminate only with the administrator's consent or court permission for hardship (s 233B(5)) and cannot demand arrears as a condition of supply (s 233B(7)).",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Insolvency Act 1986, s 233B",
+          "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/233B",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "termination-loss-of-bargain",
+      "type": "card",
+      "topic": "termination",
+      "level": 2,
+      "q": "A customer terminates under an express clause for a breach that is not repudiatory. Can it recover damages for the loss of the rest of the bargain?",
+      "a": "Not under a bare termination clause: recovery is then confined to accrued breaches: Great Asia Maritime v Orion [2026] UKSC 23 at [57], setting out Financings v Baldock, which the court assumed to be good law but left open for reconsideration: at [55]. But where the parties add an express compensation clause, it can cover loss of bargain, and it is for words to exclude it: at [70] and [98].",
+      "nz": "In New Zealand, cancellation for breach is governed by the statutory test in the Contract and Commercial Law Act 2017, s 37, and cancellation does not prevent recovery of damages for the breach: s 49(1).",
+      "tags": [
+        "nz-contrast",
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Great Asia Maritime Ltd v Orion Shipping and Trading LLC [2026] UKSC 23 (Supreme Court) at [21], [55], [57], [70] and [98]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2026/23",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 37",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844104",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 49(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844121",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "termination-scenario-outsourcing-exit",
+      "type": "scenario",
+      "topic": "termination",
+      "level": 2,
+      "q": "An IT outsourcing customer wants to end a 5-year contract after repeated outages. The contract allows termination for \"material breach\" and has a force majeure clause with a reasonable endeavours proviso. The supplier blames a cyber attack on its subcontractor and offers a workaround on different terms. What should be considered?",
+      "points": [
+        "Is there a common law right? Only a breach of condition, a sufficiently serious breach of an innominate term, or renunciation: Great Asia [2026] UKSC 23 at [21].",
+        "If terminating only under the material breach clause, loss of bargain damages need a repudiatory breach or an express compensation clause: Great Asia at [57] and [70].",
+        "Force majeure turns on wording; a party is free not to accept non-contractual performance, and reasonable endeavours do not require it: RTI v MUR [2024] UKSC 18 at [42], [102].",
+        "Frustration is unlikely: it is a narrow doctrine with drastic automatic termination: RTI v MUR at [92].",
+        "Plan exit before serving notice: in practice the exit plan and termination assistance govern data return and migration: MSC guidance (2025), sections 7.1 and 7.2."
+      ],
+      "a": "Establish first whether the outages amount to a repudiatory breach, because that decides whether loss of bargain damages follow. If relying only on the material breach clause, check for a compensation provision. Test the force majeure defence against its wording; the supplier cannot insist that the customer accept a different performance. Then trigger the exit plan so services continue during migration.",
+      "nz": "New Zealand's statutory test is lower: cancellation is allowed if the breach substantially reduces the benefit of the contract to the cancelling party, or the term was agreed to be essential: Contract and Commercial Law Act 2017, s 37(2).",
+      "tags": [
+        "nz-contrast",
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Great Asia Maritime Ltd v Orion Shipping and Trading LLC [2026] UKSC 23 (Supreme Court) at [21], [57], [70] and [98]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2026/23",
+          "kind": "primary"
+        },
+        {
+          "cite": "RTI Ltd v MUR Shipping BV [2024] UKSC 18 (Supreme Court) at [42], [92] and [102]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2024/18",
+          "kind": "primary"
+        },
+        {
+          "cite": "Cabinet Office and Government Legal Department, Model Services Contract: Guidance for Authorities, version 2.2(A) (September 2025), section 7.1 (Ending the Contract: Introduction) and section 7.2 (Transfer of Assets)",
+          "url": "https://assets.publishing.service.gov.uk/media/68af2474960e2d135b4c8eb2/Buyer_Guidance_-_MSC_v2.2A_2025.pdf",
+          "kind": "official"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 37",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844104",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "third-parties-brief",
+      "type": "note",
+      "topic": "third-parties",
+      "level": 1,
+      "q": "Third parties, assignment and novation: the brief",
+      "points": [
+        "**Third party rights.** A non-party may enforce a term if the contract expressly says so, or if the term purports to benefit it, unless on proper construction the parties did not intend that: Contracts (Rights of Third Parties) Act 1999, s 1(1) and (2).",
+        "The third party must be expressly identified by name, as a member of a class (for example the customer's group companies) or by description, and need not exist yet: s 1(3). It enforces subject to the other terms of the contract: s 1(4).",
+        "A third party can rely on an exclusion or limitation clause, such as one protecting a supplier's subcontractors: s 1(6).",
+        "Once the third party has communicated assent, or the promisor knows of or should foresee its reliance, the parties cannot vary or rescind to affect its right without consent, unless the contract provides otherwise: s 2(1) and (3).",
+        "The promisor keeps defences and set-offs arising from the contract that it would have had against the promisee: s 3(2).",
+        "**Legal assignment** of a debt or other legal thing in action needs an absolute assignment in writing signed by the assignor and express written notice to the debtor; it is subject to equities: Law of Property Act 1925, s 136(1).",
+        "**Novation** replaces the contract with a new one and needs the consent of all parties, express or inferred from conduct. Unlike assignment, it transfers obligations as well as rights: Musst Holdings v Astra Asset Management [2023] EWCA Civ 128 at [55] to [59].",
+        "**Receivables.** In contracts made on or after 31 December 2018, a term banning or restricting assignment of a receivable has no effect, unless the supplier is a large enterprise or special purpose vehicle and subject to other exceptions: SI 2018/1254, regs 1(2), 2(1) and 3(1)."
+      ],
+      "sources": [
+        {
+          "cite": "Contracts (Rights of Third Parties) Act 1999, s 1(1) to (4) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1999/31/section/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contracts (Rights of Third Parties) Act 1999, s 2(1) and (3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1999/31/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contracts (Rights of Third Parties) Act 1999, s 3(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1999/31/section/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Law of Property Act 1925, s 136(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/136",
+          "kind": "primary"
+        },
+        {
+          "cite": "Musst Holdings Ltd v Astra Asset Management UK Ltd [2023] EWCA Civ 128 (Court of Appeal) at [55] to [59]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/128",
+          "kind": "primary"
+        },
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), reg 1(2)",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), reg 2(1)",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), reg 3(1)",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/3",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "third-parties-crtpa-variation",
+      "type": "card",
+      "topic": "third-parties",
+      "level": 2,
+      "tags": [
+        "nz-contrast"
+      ],
+      "q": "A cloud services agreement gives the customer's group companies an enforceable right to service credits. Can the two parties later amend that right away without the group companies' consent?",
+      "a": "Not always. Under the Contracts (Rights of Third Parties) Act 1999, s 2(1), consent is needed once the third party has communicated its assent to the promisor, the promisor knows it has relied on the term, or reliance was reasonably foreseeable and has occurred. The contract can displace this by an express term allowing variation without consent: s 2(3)(a).",
+      "nz": "In New Zealand, consent is needed only once the beneficiary's position has been materially altered by reliance, or it has obtained judgment or an arbitral award on the promise: Contract and Commercial Law Act 2017 (NZ), s 14(1). Communicating assent alone does not lock in the right.",
+      "tip": "Where third party rights are granted, add an express right for the parties to vary or terminate without third party consent.",
+      "sources": [
+        {
+          "cite": "Contracts (Rights of Third Parties) Act 1999, s 2(1) and (3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1999/31/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 14(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844066",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "third-parties-novation-vs-assignment",
+      "type": "mcq",
+      "topic": "third-parties",
+      "level": 2,
+      "tags": [
+        "deal-support"
+      ],
+      "q": "On an asset sale, a software supplier wants the buyer to take over a customer licence agreement, including the supplier's support obligations, and to be released itself. What is needed?",
+      "options": [
+        "A written assignment by the supplier to the buyer, with written notice to the customer",
+        "A novation, which needs the consent of the customer, the supplier and the buyer",
+        "Nothing beyond the asset purchase agreement, because contracts pass automatically with the business",
+        "A deed of assignment, because obligations can be assigned by deed but not by simple writing"
+      ],
+      "answer": 1,
+      "explain": "Assignment passes rights, not obligations. To substitute a new party for the burden as well as the benefit, and release the original party, the contract must be novated, which needs the consent of all parties, express or inferred from conduct: Musst Holdings v Astra [2023] EWCA Civ 128 at [55], [56] and [59]; Law of Property Act 1925, s 136(1).",
+      "sources": [
+        {
+          "cite": "Musst Holdings Ltd v Astra Asset Management UK Ltd [2023] EWCA Civ 128 (Court of Appeal) at [55], [56] and [59]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/128",
+          "kind": "primary"
+        },
+        {
+          "cite": "Law of Property Act 1925, s 136(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/136",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "consumer-brief",
+      "type": "note",
+      "topic": "consumer",
+      "level": 1,
+      "q": "Consumer contracts: the brief",
+      "asAt": "2026-12-13",
+      "points": [
+        "A consumer is an individual acting wholly or mainly outside their trade, business, craft or profession, and a trader who says otherwise must prove it: Consumer Rights Act 2015, s 2(3) and (4).",
+        "Goods are tangible moveable items; digital content is data produced and supplied in digital form: s 2(8) and (9). The digital content rules apply where it is supplied for a price, or free with paid items and not generally available free: s 33(1) and (2).",
+        "Digital content must be of satisfactory quality (s 34), and that liability cannot be excluded or restricted: s 47(1). A trader whose content damages a consumer's device through lack of reasonable care must repair or compensate: s 46.",
+        "Services must be performed with reasonable care and skill (s 49), and a term excluding that liability is not binding: s 57(1).",
+        "An unfair term is not binding: s 62(1) and (4). The main subject matter and the price escape review only if the term is transparent and prominent: s 64(1) and (2).",
+        "Since 6 April 2025 the DMCCA consumer enforcement regime (Part 3) and unfair trading rules (Part 4 Chapter 1, except private redress rights in ss 232, 234 and 235(3)) are in force, and the 2008 unfair trading regulations are revoked: SI 2025/272, reg 2.",
+        "The CMA can now find infringements itself and impose penalties of up to £300,000 or, if higher, 10% of turnover: DMCCA 2024, s 182(6). The total price must include unavoidable fees: s 230(2)(b) and (4).",
+        "The subscription contracts regime (Part 4 Chapter 2) is not yet in force: s 254 is shown as prospective. Regulations made under it on 3 December 2026 come into force on 1 January 2027: SI 2026/1275, reg 1(2)."
+      ],
+      "tags": [
+        "live"
+      ],
+      "sources": [
+        {
+          "cite": "Consumer Rights Act 2015, s 2(3), (4), (8) and (9)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 33(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 34",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/34",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 46",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/46",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 47",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/47",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 49",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/49",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 57(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/57",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 62(1) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/62",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 64(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/64",
+          "kind": "primary"
+        },
+        {
+          "cite": "Digital Markets, Competition and Consumers Act 2024 (Commencement No. 2) Regulations 2025 (SI 2025/272), reg 2(2) and (3)",
+          "url": "https://www.legislation.gov.uk/uksi/2025/272/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Protection from Unfair Trading Regulations 2008 (SI 2008/1277), reg 3, annotation F1 (revoked by DMCCA 2024, s 251(1), on 6 April 2025)",
+          "url": "https://www.legislation.gov.uk/uksi/2008/1277/regulation/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Digital Markets, Competition and Consumers Act 2024, s 182(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/182",
+          "kind": "primary"
+        },
+        {
+          "cite": "Digital Markets, Competition and Consumers Act 2024, s 230(2)(b) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/230",
+          "kind": "primary"
+        },
+        {
+          "cite": "Digital Markets, Competition and Consumers Act 2024, s 254 (shown as prospective, with no commencement date, in the revised text up to date to 11 December 2026)",
+          "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/254",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (SI 2026/1275), reg 1(2) and Explanatory Note",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1275/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "consumer-app-digital-content",
+      "type": "card",
+      "topic": "consumer",
+      "level": 1,
+      "q": "A trader sells a paid mobile app to consumers in England. Is the app \"goods\" under the Consumer Rights Act 2015, and can the trader exclude the quality term?",
+      "a": "No to both. Goods are tangible moveable items, while digital content is data produced and supplied in digital form: s 2(8) and (9). A paid app falls under the digital content chapter (s 33(1)), which implies a term that it is of satisfactory quality (s 34). A term excluding or restricting that liability is not binding on the consumer: s 47(1).",
+      "nz": "New Zealand treats software differently: under the Consumer Guarantees Act 1993 (NZ), \"goods\" expressly includes computer software, so the goods guarantees apply to it: s 2(1).",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "Consumer Rights Act 2015, s 2(3), (4), (8) and (9)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 33(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 34",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/34",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Rights Act 2015, s 47",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/47",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Guarantees Act 1993 (NZ), s 2(1), definition of \"goods\"",
+          "url": "https://www.legislation.govt.nz/act/public/1993/91/en/latest/#DLM311058",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "consumer-mcq-dmcca-status",
+      "type": "mcq",
+      "topic": "consumer",
+      "level": 1,
+      "asAt": "2026-12-13",
+      "q": "As at 13 December 2026, which statement about the consumer provisions of the Digital Markets, Competition and Consumers Act 2024 is correct?",
+      "options": [
+        "The Consumer Protection from Unfair Trading Regulations 2008 remain the main source of unfair commercial practices law",
+        "The subscription contracts rules have been in force since 6 April 2025",
+        "The unfair trading rules and the CMA's direct enforcement powers have been in force since 6 April 2025, but the subscription contracts regime is not yet in force",
+        "The CMA can act against consumer law breaches only by applying to court, as under the Enterprise Act 2002"
+      ],
+      "answer": 2,
+      "explain": "SI 2025/272, reg 2 brought Part 3 and most of Part 4 Chapter 1 into force on 6 April 2025, revoking the 2008 Regulations. The CMA can impose penalties itself: s 182(6). Section 254 is still prospective; regulations under Chapter 2 come into force on 1 January 2027 (SI 2026/1275), and the Government says the regime starts in January 2027.",
+      "tags": [
+        "live"
+      ],
+      "sources": [
+        {
+          "cite": "Digital Markets, Competition and Consumers Act 2024 (Commencement No. 2) Regulations 2025 (SI 2025/272), reg 2(2) and (3)",
+          "url": "https://www.legislation.gov.uk/uksi/2025/272/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Protection from Unfair Trading Regulations 2008 (SI 2008/1277), reg 3, annotation F1 (revoked by DMCCA 2024, s 251(1), on 6 April 2025)",
+          "url": "https://www.legislation.gov.uk/uksi/2008/1277/regulation/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Digital Markets, Competition and Consumers Act 2024, s 182(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/182",
+          "kind": "primary"
+        },
+        {
+          "cite": "Digital Markets, Competition and Consumers Act 2024, s 254 (shown as prospective, with no commencement date, in the revised text up to date to 11 December 2026)",
+          "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/254",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Subscription Contracts (Cancellation and Information) Regulations 2026 (SI 2026/1275), reg 1(2) and Explanatory Note",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1275/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Prime Minister's Office, \"PM starts roll out of everyday fixes on the cost of living\" (press release, 9 August 2026), paragraph on subscription traps",
+          "url": "https://www.gov.uk/government/news/pm-starts-roll-out-of-everyday-fixes-on-the-cost-of-living-ending-rip-off-discounts-and-subscription-traps",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "saas-software-brief",
+      "type": "note",
+      "topic": "saas-software",
+      "level": 1,
+      "q": "Software licences and SaaS: the brief",
+      "points": [
+        "**On-premise licence**: running software copies it, because copying includes storing in any medium by electronic means and transient copies: Copyright, Designs and Patents Act 1988, s 17(2), (6). The licence is the permission to do that.",
+        "**Lawful-user rights**: back-up copies (s 50A), decompilation for interoperability (s 50B) and observing and testing (s 50BA) cannot be excluded by contract: s 296A(1). Copying to correct errors (s 50C) can be restricted by the licence: s 50C(1)(b).",
+        "**Licence scope is enforced**: courts read express use restrictions as written, subject to those statutory rights: IBM v LzLabs [2025] EWHC 532 (TCC) at [213], [271].",
+        "**SaaS is a service**: in a business contract the supplier must use reasonable care and skill: Supply of Goods and Services Act 1982, s 13; consumer contracts fall under the Consumer Rights Act 2015 instead: s 12(1).",
+        "**Is software goods?** Software supplied electronically was not goods for the Commercial Agents Regulations (Software Incubator [2018] EWCA Civ 518 at [68]); the Court of Justice later ruled it can be a \"sale of goods\" under the agency Directive: C-410/19, para 51.",
+        "**What SaaS customers negotiate**: firm availability commitments and service credits, limits on unilateral changes, liability for data loss, super caps, and remedy periods before suspension: Pinsent Masons, Out-Law analysis (2022).",
+        "**Exit must be express**: a court refused mandatory injunctions to keep a multi-tenant platform running and hand over materials, where the contract rights were doubtful: BLL v STI [2026] EWHC 1678 (TCC) at [76] to [78], [94]."
+      ],
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 17(2) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/17",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 50A",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/50A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 50B",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/50B",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 50C(1)(b) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/50C",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 296A(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/296A",
+          "kind": "primary"
+        },
+        {
+          "cite": "IBM United Kingdom Ltd v LzLabs GmbH [2025] EWHC 532 (TCC) (Technology and Construction Court) at [213] and [271]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2025/532",
+          "kind": "primary"
+        },
+        {
+          "cite": "Supply of Goods and Services Act 1982, s 13",
+          "url": "https://www.legislation.gov.uk/ukpga/1982/29/section/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "Supply of Goods and Services Act 1982, s 12(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1982/29/section/12",
+          "kind": "primary"
+        },
+        {
+          "cite": "Computer Associates UK Ltd v The Software Incubator Ltd [2018] EWCA Civ 518 (Court of Appeal) at [31] to [32] and [68]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/518",
+          "kind": "primary"
+        },
+        {
+          "cite": "The Software Incubator Ltd v Computer Associates (UK) Ltd, Case C-410/19, judgment of 16 September 2021 (Court of Justice), paras 43 and 51",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0410",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"Cloud contracts in financial services: issues beyond regulation\" (Out-Law analysis, 30 September 2022), sections \"Service provider obligations and service levels\", \"Liability\" and \"Termination and suspension\"",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/cloud-contracts-in-financial-services-issues-beyond-regulation",
+          "kind": "secondary"
+        },
+        {
+          "cite": "BLL v STI [2026] EWHC 1678 (TCC) (Technology and Construction Court) at [1], [3], [59], [76] to [78], [87] and [94]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2026/1678",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "deal-support"
+      ]
+    },
+    {
+      "id": "saas-software-lawful-user-rights",
+      "type": "card",
+      "topic": "saas-software",
+      "level": 2,
+      "q": "Which lawful-user rights in computer programs cannot be excluded by a licence, and which can?",
+      "a": "A term is void so far as it prohibits or restricts a necessary back-up copy, decompiling that meets the s 50B(2) conditions, or observing, studying and testing under s 50BA: Copyright, Designs and Patents Act 1988, s 296A(1); see also ss 50A(3) and 50B(4). Copying or adapting to correct errors under s 50C is permitted only if no term of the licence prohibits it: s 50C(1)(b), (2).",
+      "tip": "Decompiling is allowed only to achieve interoperability, so a licence ban on reverse engineering still bites on most other purposes: s 50B(2) and (3).",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 296A(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/296A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 50A",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/50A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 50B",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/50B",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 50C(1)(b) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/50C",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "saas-software-software-goods",
+      "type": "card",
+      "topic": "saas-software",
+      "level": 2,
+      "q": "Is software supplied electronically \"goods\" under English law?",
+      "a": "It depends on context. The Court of Appeal held electronically supplied software was not goods under the Commercial Agents Regulations, citing the obiter view in St Albans v ICL: Computer Associates UK Ltd v The Software Incubator Ltd [2018] EWCA Civ 518 at [31], [68]. The Court of Justice later ruled such supply with a perpetual licence can be a \"sale of goods\": Case C-410/19, para 51.",
+      "nz": "New Zealand settles the point by statute: \"goods\" includes computer software for sale of goods (Contract and Commercial Law Act 2017 (NZ), s 119(1)) and, to avoid doubt, for consumer guarantees (Consumer Guarantees Act 1993 (NZ), s 2(1)).",
+      "tip": "Do not rely on implied terms about goods for software: draft express warranties of conformity with the specification.",
+      "tags": [
+        "nz-contrast",
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Computer Associates UK Ltd v The Software Incubator Ltd [2018] EWCA Civ 518 (Court of Appeal) at [31] to [32] and [68]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/518",
+          "kind": "primary"
+        },
+        {
+          "cite": "The Software Incubator Ltd v Computer Associates (UK) Ltd, Case C-410/19, judgment of 16 September 2021 (Court of Justice), paras 43 and 51",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0410",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 119(1), definition of \"goods\"",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844247",
+          "kind": "primary"
+        },
+        {
+          "cite": "Consumer Guarantees Act 1993 (NZ), s 2(1), definition of \"goods\"",
+          "url": "https://www.legislation.govt.nz/act/public/1993/91/en/latest/DLM311058",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "saas-software-negotiation-scenario",
+      "type": "scenario",
+      "topic": "saas-software",
+      "level": 2,
+      "q": "A mid-sized customer is buying a supplier's standard SaaS platform to run its customer ordering. The supplier's terms let it change the service at will, measure availability as a \"target\", exclude all liability for loss of data, cap liability at annual charges, allow suspension for any breach and say nothing about exit. Acting for the customer, what do you raise?",
+      "points": [
+        "Seek a commitment not to change the service in a way that degrades it, or a right to terminate if it does: Pinsent Masons, Out-Law analysis (2022).",
+        "Replace availability \"targets\" with a firm commitment, define \"available\", limit maintenance windows and fix the credit calculation: Pinsent Masons (2022).",
+        "Data loss should not be wholly excluded where hosting data is the core service; check who backs up and how often: Pinsent Masons (2022).",
+        "Ask for super caps for data protection, confidentiality and third party IP claims; unlimited data protection liability is rarely agreed: Pinsent Masons (2022).",
+        "Narrow suspension: remedy periods, reasonable alternatives and prompt reinstatement: Pinsent Masons (2022).",
+        "Secure express exit rights: notice, transition help and data return in usable form; relying on vague terms failed in BLL v STI [2026] EWHC 1678 (TCC) at [76] to [78].",
+        "Escrow may be pointless for a multi-tenant platform; the supplier said its code could not run standalone: BLL v STI at [59]."
+      ],
+      "a": "Prioritise what matters given limited leverage on standard SaaS terms. Limit unilateral change to changes that do not degrade the service. Turn availability into a measurable commitment with service credits and a worked example. Do not accept a blanket exclusion of data loss where the supplier hosts the data, and seek super caps for data protection, confidentiality and IP. Narrow suspension. Above all, write in exit: a notice period long enough to migrate, transition assistance and return of data in a usable format, because a court will not readily grant mandatory relief on doubtful terms (BLL v STI).",
+      "sources": [
+        {
+          "cite": "Pinsent Masons, \"Cloud contracts in financial services: issues beyond regulation\" (Out-Law analysis, 30 September 2022), sections \"Service provider obligations and service levels\", \"Liability\" and \"Termination and suspension\"",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/cloud-contracts-in-financial-services-issues-beyond-regulation",
+          "kind": "secondary"
+        },
+        {
+          "cite": "BLL v STI [2026] EWHC 1678 (TCC) (Technology and Construction Court) at [1], [3], [59], [76] to [78], [87] and [94]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2026/1678",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "saas-software-interview-onprem-to-saas",
+      "type": "interview",
+      "topic": "saas-software",
+      "level": 1,
+      "q": "A client is moving from an on-premise licence to the supplier's SaaS product. What changes legally, and what would you negotiate?",
+      "testing": "Whether you understand the shift from a copyright licence to a services contract and the practical risks that follow.",
+      "points": [
+        "On-premise: a copyright licence to copy and use the software (CDPA 1988, s 17(2)); statutory back-up, decompiling and testing rights cannot be excluded (s 296A).",
+        "SaaS: a service; the supplier hosts, so reasonable care and skill is implied in a business contract (Supply of Goods and Services Act 1982, s 13).",
+        "Control moves to the supplier: negotiate service levels, credits and limits on unilateral change (Pinsent Masons, 2022).",
+        "The supplier now holds the client's data: processor terms under UK GDPR art 28(3) and security under art 32.",
+        "Liability: data loss, super caps for data protection and confidentiality (Pinsent Masons, 2022).",
+        "Exit becomes critical: notice, transition help and data return must be express (BLL v STI [2026] EWHC 1678 (TCC) at [78])."
+      ],
+      "a": "Explain the legal shift, then walk through service levels, data protection terms, liability and exit.",
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 17(2) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/17",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 296A(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/296A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Supply of Goods and Services Act 1982, s 13",
+          "url": "https://www.legislation.gov.uk/ukpga/1982/29/section/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"Cloud contracts in financial services: issues beyond regulation\" (Out-Law analysis, 30 September 2022), sections \"Service provider obligations and service levels\", \"Liability\" and \"Termination and suspension\"",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/cloud-contracts-in-financial-services-issues-beyond-regulation",
+          "kind": "secondary"
+        },
+        {
+          "cite": "UK GDPR, art 28(2), (3)(a) to (h), (4) and (10)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 32(1) and (4)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/32",
+          "kind": "primary"
+        },
+        {
+          "cite": "BLL v STI [2026] EWHC 1678 (TCC) (Technology and Construction Court) at [1], [3], [59], [76] to [78], [87] and [94]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2026/1678",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "it-cases-brief",
+      "type": "note",
+      "topic": "it-cases",
+      "level": 1,
+      "q": "The IT contract cases: the brief",
+      "points": [
+        "**Freedom of contract between equals**: experienced businesses of equal bargaining power are the best judges of commercial fairness: Watford Electronics v Sanderson [2001] EWCA Civ 317 at [55], set out in Goodlife Foods v Hall Fire Protection [2018] EWCA Civ 1371 at [63].",
+        "**Indirect loss** in an exclusion clause means loss within the second limb of Hadley v Baxendale; losses within the first limb are direct and recoverable: GB Gas Holdings v Accenture [2010] EWCA Civ 912 at [66] to [67].",
+        "**Fraud beats the cap**: a supplier whose bid team made fraudulent representations about delivery time was liable in deceit, outside its £30 million cap: BSkyB v HP Enterprise Services [2010] EWHC 86 (TCC) at [415], [509], [1062].",
+        "**Liquidated damages and negligence carve-outs**: delay damages accrue up to termination, and a carve-out for \"negligence\" covers negligent breach of contract: Triple Point v PTT [2021] UKSC 29 at [35], [63], [121].",
+        "**Heads of loss are read literally**: excluding \"loss of profit, revenue, savings\" did not exclude wasted expenditure (Soteria v IBM [2022] EWCA Civ 440 at [57]), but excluding \"anticipated profits\" caught lost charges (EE v Virgin Mobile [2025] EWCA Civ 70 at [102], majority).",
+        "**Cap mechanics**: \"total liability\" measured by charges before \"the claim\" arose was one aggregate cap (Drax v Wipro [2023] EWHC 1342 (TCC) at [79], [96]); a cap applies to each party's liability before set-off (Topalsson v Rolls-Royce [2024] EWCA Civ 1330 at [40]).",
+        "**Licence scope is enforced**: reverse engineering in breach of a mainframe licence, read subject to statutory lawful-user rights, justified termination: IBM v LzLabs [2025] EWHC 532 (TCC) at [271], [985]; permission to appeal refused, [2025] EWCA Civ 842 at [1], [10]."
+      ],
+      "sources": [
+        {
+          "cite": "Goodlife Foods Ltd v Hall Fire Protection Ltd [2018] EWCA Civ 1371 (Court of Appeal) at [63], setting out Watford Electronics Ltd v Sanderson CFL Ltd [2001] EWCA Civ 317 at [55]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371",
+          "kind": "primary"
+        },
+        {
+          "cite": "GB Gas Holdings Ltd v Accenture (UK) Ltd [2010] EWCA Civ 912 (Court of Appeal) at [66] to [67]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2010/912",
+          "kind": "primary"
+        },
+        {
+          "cite": "BSkyB Ltd v HP Enterprise Services UK Ltd [2010] EWHC 86 (TCC) (Technology and Construction Court) at [386] to [387], [415], [509], [948] and [1062]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2010/86",
+          "kind": "primary"
+        },
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [35] to [38], [63], [72] and [121]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        },
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [2] to [3], [19] to [20], [57] to [58] and [180]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        },
+        {
+          "cite": "EE Ltd v Virgin Mobile Telecoms Ltd [2025] EWCA Civ 70 (Court of Appeal) at [1] to [2], [102] to [103] and [108] (dissent)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/70",
+          "kind": "primary"
+        },
+        {
+          "cite": "Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC) (Technology and Construction Court) at [10], [29], [56], [79] and [96]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342",
+          "kind": "primary"
+        },
+        {
+          "cite": "Topalsson GmbH v Rolls-Royce Motor Cars Ltd [2024] EWCA Civ 1330 (Court of Appeal) at [2] to [4], [30] to [31] and [40]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1330",
+          "kind": "primary"
+        },
+        {
+          "cite": "IBM United Kingdom Ltd v LzLabs GmbH [2025] EWHC 532 (TCC) (Technology and Construction Court) at [213], [271] and [983] to [987]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2025/532",
+          "kind": "primary"
+        },
+        {
+          "cite": "LzLabs GmbH v IBM UK Ltd [2025] EWCA Civ 842 (Court of Appeal, reasons for refusing permission to appeal) at [1], [5], [9] and [10]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/842",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "deal-support"
+      ]
+    },
+    {
+      "id": "it-cases-bskyb-fraud-cap",
+      "type": "card",
+      "topic": "it-cases",
+      "level": 1,
+      "q": "In BSkyB v HP Enterprise Services, why did the liability cap not protect the supplier, and what is the drafting lesson?",
+      "a": "The supplier's bid team made fraudulent representations about how quickly it could deliver a CRM system, inducing selection and the contract, so the supplier was liable in deceit: BSkyB Ltd v HP Enterprise Services UK Ltd [2010] EWHC 86 (TCC) at [948], [1062]. The £30 million cap did not apply to fraud: [415], [509]. The entire agreement clause, lacking non-reliance wording, did not exclude non-fraudulent misrepresentation either: [386] to [387].",
+      "nz": "In New Zealand a clause that stops the court inquiring whether a pre-contract statement was made or relied on binds only if the court considers it fair and reasonable, having regard to value, bargaining strength and legal advice: Contract and Commercial Law Act 2017 (NZ), s 50(2) and (3). In BSkyB the English question was one of construction.",
+      "tip": "Pre-contract sales statements are a real risk: an entire agreement clause needs express non-reliance wording to do more than exclude collateral terms.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "BSkyB Ltd v HP Enterprise Services UK Ltd [2010] EWHC 86 (TCC) (Technology and Construction Court) at [386] to [387], [415], [509], [948] and [1062]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2010/86",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 50(2) and (3)",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844123",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "it-cases-triple-point",
+      "type": "card",
+      "topic": "it-cases",
+      "level": 1,
+      "q": "What did the Supreme Court decide in Triple Point v PTT about delay liquidated damages and a cap carve-out for negligence?",
+      "a": "Delay liquidated damages accrue up to termination and are not lost when the work is never accepted; after termination general damages apply: Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 at [35] to [38]. The liquidated damages counted towards the cap: [72]. But a carve-out for \"negligence\" took negligent breach of the contractual duty of care outside the cap: [63], [121].",
+      "tip": "If a carve-out is meant to cover only the tort of negligence, or gross negligence, say exactly that.",
+      "sources": [
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [35] to [38], [63], [72] and [121]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "deal-support"
+      ]
+    },
+    {
+      "id": "it-cases-soteria-wasted-expenditure",
+      "type": "card",
+      "topic": "it-cases",
+      "level": 1,
+      "q": "In Soteria Insurance v IBM, did an exclusion of \"loss of profit, revenue, savings\" bar a claim for wasted expenditure after wrongful termination?",
+      "a": "No. The supplier terminated over an unpaid £2.9 million milestone invoice that the customer had disputed, which was a wrongful repudiation: Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 at [2] to [3], [20], [180]. Wasted expenditure is not among the listed heads, so the claim survived: [57] to [58]. The customer recovered £80,574,168, the amount of the agreed cap: [19], [180].",
+      "tip": "If wasted expenditure is to be excluded, list it expressly, and think about whether the exclusion should apply to a refusal to perform.",
+      "sources": [
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [2] to [3], [19] to [20], [57] to [58] and [180]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "it-cases-drax-single-cap",
+      "type": "card",
+      "topic": "it-cases",
+      "level": 2,
+      "q": "In Drax Energy Solutions v Wipro, did a cap of 150% of charges paid in the twelve months before \"the claim\" arose create one cap or a cap for each claim?",
+      "a": "One aggregate cap. The words \"total liability\" and the absence of words such as \"for each claim\" pointed to a single cap, despite the reference to \"the claim\": Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC) at [56], [79], [96]. The claim was about £31 million; the cap pleaded was about £11.5 million: [10], [29].",
+      "tip": "State whether a cap is aggregate or per claim, and which twelve months count when claims arise in different years.",
+      "sources": [
+        {
+          "cite": "Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC) (Technology and Construction Court) at [10], [29], [56], [79] and [96]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "it-cases-topalsson-cap-set-off",
+      "type": "card",
+      "topic": "it-cases",
+      "level": 2,
+      "q": "In Topalsson v Rolls-Royce Motor Cars, does a mutual liability cap apply before or after set-off?",
+      "a": "Before. The customer validly terminated a delayed software project; its losses of about €7.96 million exceeded the €5 million cap, and €794,759 was due to the supplier: Topalsson GmbH v Rolls-Royce Motor Cars Ltd [2024] EWCA Civ 1330 at [2] to [3]. The cap applied to each party's liability separately, then set-off, leaving about €4.2 million: [4], [40]. Otherwise set-off could sidestep the cap: [30] to [31].",
+      "tip": "Say expressly how the cap interacts with set-off, retained charges and interest.",
+      "sources": [
+        {
+          "cite": "Topalsson GmbH v Rolls-Royce Motor Cars Ltd [2024] EWCA Civ 1330 (Court of Appeal) at [2] to [4], [30] to [31] and [40]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1330",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "it-cases-ibm-lzlabs",
+      "type": "card",
+      "topic": "it-cases",
+      "level": 2,
+      "q": "What did IBM v LzLabs decide about a licensee that reverse engineered licensed mainframe software?",
+      "a": "An IBM licensee took the licensed programs apart to help build a competing platform: [2025] EWCA Civ 842 at [5]. The restrictions were express and clear, read subject to statutory lawful-user rights: IBM United Kingdom Ltd v LzLabs GmbH [2025] EWHC 532 (TCC) at [213], [271]. Breach, procurement by the parent and owner, and valid termination followed; permission to appeal was refused: EWCA at [1], [9] to [10].",
+      "tip": "Contract terms cannot restrict back-up copying, decompiling within s 50B(2) or observing and testing: Copyright, Designs and Patents Act 1988, s 296A(1).",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "IBM United Kingdom Ltd v LzLabs GmbH [2025] EWHC 532 (TCC) (Technology and Construction Court) at [213] and [271]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2025/532",
+          "kind": "primary"
+        },
+        {
+          "cite": "LzLabs GmbH v IBM UK Ltd [2025] EWCA Civ 842 (Court of Appeal, reasons for refusing permission to appeal) at [1], [5], [9] and [10]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2025/842",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 296A(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/296A",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "it-cases-erp-failure-scenario",
+      "type": "scenario",
+      "topic": "it-cases",
+      "level": 2,
+      "q": "An ERP implementation runs late. The customer disputes and withholds a milestone invoice. The supplier terminates for non-payment. The contract caps supplier liability at 150% of charges paid in the twelve months before the claim arose, excludes \"loss of profit, revenue and savings\", carves \"fraud and negligence\" out of the cap, and has delay liquidated damages. The customer claims its wasted costs. What issues arise?",
+      "points": [
+        "Was termination valid? If the invoice was properly disputed, terminating for non-payment may itself be a wrongful repudiation: Soteria v IBM [2022] EWCA Civ 440 at [2] to [3], [20].",
+        "Wasted expenditure is not \"loss of profit, revenue or savings\", so the wasted costs claim survives the exclusion: Soteria at [57] to [58].",
+        "Delay liquidated damages accrued before termination remain payable; general damages apply after it: Triple Point v PTT [2021] UKSC 29 at [35].",
+        "\"Negligence\" in the carve-out probably covers negligent performance, taking much of the claim outside the cap: Triple Point at [63], [121].",
+        "Despite \"the claim\" in the formula, the cap is probably one aggregate cap: Drax v Wipro [2023] EWHC 1342 (TCC) at [79], [96].",
+        "If both sides have claims, apply the cap to each liability before set-off: Topalsson v Rolls-Royce [2024] EWCA Civ 1330 at [40].",
+        "Check the bid: fraudulent pre-contract representations are outside any cap: BSkyB v HP Enterprise Services [2010] EWHC 86 (TCC) at [415]."
+      ],
+      "a": "Start with termination: if the customer validly disputed the invoice, the supplier's termination is likely a wrongful repudiation (Soteria). The customer can then elect to claim wasted expenditure, which an exclusion of profit, revenue and savings does not catch. Accrued delay liquidated damages survive termination (Triple Point). Much of the claim may escape the cap if it rests on negligent performance, because \"negligence\" carries its ordinary meaning (Triple Point). Expect the supplier to argue for one aggregate cap (Drax), and apply any cap to each side's liability before set-off (Topalsson).",
+      "sources": [
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [2] to [3], [19] to [20], [57] to [58] and [180]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        },
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [35] to [38], [63], [72] and [121]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        },
+        {
+          "cite": "Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC) (Technology and Construction Court) at [10], [29], [56], [79] and [96]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342",
+          "kind": "primary"
+        },
+        {
+          "cite": "Topalsson GmbH v Rolls-Royce Motor Cars Ltd [2024] EWCA Civ 1330 (Court of Appeal) at [2] to [4], [30] to [31] and [40]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1330",
+          "kind": "primary"
+        },
+        {
+          "cite": "BSkyB Ltd v HP Enterprise Services UK Ltd [2010] EWHC 86 (TCC) (Technology and Construction Court) at [386] to [387], [415], [509], [948] and [1062]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2010/86",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "it-cases-interview-limitation-clause",
+      "type": "interview",
+      "topic": "it-cases",
+      "level": 2,
+      "q": "Which IT contract case has most changed how you would draft a limitation clause, and why?",
+      "testing": "Whether you know the leading cases and can turn a holding into concrete drafting.",
+      "points": [
+        "Triple Point [2021] UKSC 29 at [63]: \"negligence\" in a carve-out covers negligent breach of contract, which can empty a cap for a services contract.",
+        "So define carve-outs precisely: the tort only, gross negligence (and define it), or wilful default.",
+        "Soteria [2022] EWCA Civ 440 at [57]: heads of excluded loss are read literally, so list wasted expenditure if it is meant to be excluded.",
+        "Drax [2023] EWHC 1342 (TCC) at [96]: say whether the cap is aggregate or per claim, and fix the reference period.",
+        "Topalsson [2024] EWCA Civ 1330 at [40]: state the order of cap, set-off and interest.",
+        "Accept that fraud is never capped: BSkyB [2010] EWHC 86 (TCC) at [415]."
+      ],
+      "a": "Choose Triple Point, explain the carve-out holding, then show how it led to tighter drafting of carve-outs, excluded heads and cap mechanics, citing Soteria, Drax and Topalsson.",
+      "sources": [
+        {
+          "cite": "Triple Point Technology Inc v PTT Public Co Ltd [2021] UKSC 29 (Supreme Court) at [35] to [38], [63], [72] and [121]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/29",
+          "kind": "primary"
+        },
+        {
+          "cite": "Soteria Insurance Ltd v IBM United Kingdom Ltd [2022] EWCA Civ 440 (Court of Appeal) at [2] to [3], [19] to [20], [57] to [58] and [180]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/440",
+          "kind": "primary"
+        },
+        {
+          "cite": "Drax Energy Solutions Ltd v Wipro Ltd [2023] EWHC 1342 (TCC) (Technology and Construction Court) at [10], [29], [56], [79] and [96]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2023/1342",
+          "kind": "primary"
+        },
+        {
+          "cite": "Topalsson GmbH v Rolls-Royce Motor Cars Ltd [2024] EWCA Civ 1330 (Court of Appeal) at [2] to [4], [30] to [31] and [40]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1330",
+          "kind": "primary"
+        },
+        {
+          "cite": "BSkyB Ltd v HP Enterprise Services UK Ltd [2010] EWHC 86 (TCC) (Technology and Construction Court) at [386] to [387], [415], [509], [948] and [1062]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2010/86",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ai-data-clauses-brief",
+      "type": "note",
+      "topic": "ai-data-clauses",
+      "level": 1,
+      "q": "AI and data clauses: the brief",
+      "points": [
+        "**Processor contract**: art 28(3) requires terms on documented instructions, confidentiality, art 32 security, sub-processor conditions, assistance with rights and arts 32 to 36, deletion or return at the end, and audit: UK GDPR, art 28(3)(a) to (h).",
+        "**Sub-processors** need the controller's prior specific or general written authorisation, with notice of changes and a chance to object, and must accept the same obligations: art 28(2), (4).",
+        "**Security**: measures appropriate to the risk, including as appropriate encryption, resilience, restoration and regular testing: art 32(1). Cyber Essentials is a base, not a ceiling: ICO, \"A guide to data security\".",
+        "**Training on customer data**: a processor that, in breach, determines purposes and means is a controller for that processing (art 28(10)); the regulator says a developer improving its own models with client data is a controller for that processing: ICO consultation response.",
+        "**Computer-generated works**: where there is no human author, the author is the person who made the arrangements for creation: CDPA 1988, ss 9(3) and 178. The government proposes removing this protection: Report on Copyright and AI (18 March 2026), Section A.",
+        "**Training and copyright**: the government no longer prefers a text and data mining exception with opt-out and will gather more evidence: Report on Copyright and AI (2026), Section A. The current law continues meanwhile.",
+        "**Getty v Stability AI**: importing or distributing model weights was not secondary infringement, as an \"article\" must be tangible and the weights held no copy: [2026] EWCA Civ 1599 at [110], [167].",
+        "**No general AI Act**: none appears among UK Acts on legislation.gov.uk; the regulator must prepare a code of practice on AI and automated decision-making: SI 2026/425, reg 2(1)."
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 28(2), (3)(a) to (h), (4) and (10)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 32(1) and (4)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/32",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"A guide to data security\" (guidance), sections \"What technical measures do we need to consider?\" and \"What do we do when a processor is involved?\"",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/a-guide-to-data-security/",
+          "kind": "official"
+        },
+        {
+          "cite": "ICO, \"Information Commissioner's Office response to the consultation series on generative AI\", section \"Allocating controllership across the generative AI supply chain\", \"Our response\"",
+          "url": "https://ico.org.uk/about-the-ico/what-we-do/our-work-on-artificial-intelligence/response-to-the-consultation-series-on-generative-ai/allocating-controllership-across-the-generative-ai-supply-chain/",
+          "kind": "official"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 9(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 178, definition of \"computer-generated\"",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/178",
+          "kind": "primary"
+        },
+        {
+          "cite": "DSIT, DCMS and IPO, \"Report on Copyright and Artificial Intelligence\" (18 March 2026), Section A (report under Data (Use and Access) Act 2025, ss 135 and 136)",
+          "url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence",
+          "kind": "official"
+        },
+        {
+          "cite": "Getty Images (US) Inc v Stability AI Ltd [2026] EWCA Civ 1599 (Court of Appeal) at [1] to [2], [6], [11], [110], [167] and [182] to [184]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+          "kind": "primary"
+        },
+        {
+          "cite": "legislation.gov.uk, list of UK Public General Acts 2026, and title search for \"artificial intelligence\"",
+          "url": "https://www.legislation.gov.uk/ukpga/2026",
+          "kind": "official"
+        },
+        {
+          "cite": "Data Protection Act 2018 (Code of Practice on Artificial Intelligence and Automated Decision-Making) Regulations 2026 (SI 2026/425), reg 2(1) and Explanatory Note",
+          "url": "https://www.legislation.gov.uk/uksi/2026/425/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "live",
+        "deal-support"
+      ],
+      "asAt": "2026-12-13"
+    },
+    {
+      "id": "ai-data-clauses-training-controller",
+      "type": "card",
+      "topic": "ai-data-clauses",
+      "level": 1,
+      "q": "A SaaS supplier acting as processor wants to use customer personal data to train its own AI model. What is its data protection role for that training?",
+      "a": "Controller for that processing. A processor that infringes the UK GDPR by determining the purposes and means of processing is treated as a controller for it: art 28(10). The regulator rejects the argument that a developer stays a processor when it improves its own models with a client's data because the client benefits: ICO consultation response on generative AI, \"Allocating controllership\".",
+      "nz": "New Zealand reaches a similar result differently: information held by an agency on behalf of another is treated as held by the principal only, but also by the agent if it uses or discloses the information for its own purposes: Privacy Act 2020 (NZ), s 11(2) and (3). Section 11 itself prescribes no contract terms, unlike UK GDPR art 28(3).",
+      "tip": "Customers usually prohibit training on their data, or permit it only on anonymised or aggregated data with an opt-out.",
+      "tags": [
+        "nz-contrast",
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 28(2), (3)(a) to (h), (4) and (10)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Information Commissioner's Office response to the consultation series on generative AI\", section \"Allocating controllership across the generative AI supply chain\", \"Our response\"",
+          "url": "https://ico.org.uk/about-the-ico/what-we-do/our-work-on-artificial-intelligence/response-to-the-consultation-series-on-generative-ai/allocating-controllership-across-the-generative-ai-supply-chain/",
+          "kind": "official"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 11(1) to (3)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23318",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ai-data-clauses-getty-model-weights",
+      "type": "card",
+      "topic": "ai-data-clauses",
+      "level": 3,
+      "q": "What did the Court of Appeal decide in Getty Images v Stability AI about distributing AI model weights in the UK?",
+      "a": "Distributing the model was not secondary infringement. An \"article\" in CDPA 1988, ss 22 and 23 means a tangible object, and downloaded model weights are not: Getty Images (US) Inc v Stability AI Ltd [2026] EWCA Civ 1599 at [110]. An infringing copy must contain a copy of a substantial part of the work, which the weights did not: [2], [167]. The training claim had been abandoned: [11].",
+      "tip": "The decision is narrow and recent: whether training in the UK infringes was not decided, so keep training warranties and indemnities in AI contracts.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Getty Images (US) Inc v Stability AI Ltd [2026] EWCA Civ 1599 (Court of Appeal) at [1] to [2], [6], [11], [110], [167] and [182] to [184]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ai-data-clauses-ai-saas-dpa-scenario",
+      "type": "scenario",
+      "topic": "ai-data-clauses",
+      "level": 2,
+      "q": "A customer is buying an AI-enabled SaaS tool that will process its employees' and clients' personal data. The supplier's data processing addendum allows it to add sub-processors without notice, to use \"service data\" to improve its models, and to keep data for 12 months after termination. The security schedule refers only to \"industry standard measures\". What do you raise?",
+      "points": [
+        "Sub-processors need prior specific or general written authorisation, notice of changes and a chance to object: UK GDPR, art 28(2), (3)(d).",
+        "Flow down the same obligations to sub-processors; the supplier stays liable for them: art 28(4).",
+        "Using personal data to improve its own models makes the supplier a controller for that processing: art 28(10); ICO consultation response. Prohibit it, or limit and disclose it.",
+        "At the end the controller chooses deletion or return, with copies deleted unless law requires storage: art 28(3)(g). Twelve months' retention needs justification.",
+        "Replace \"industry standard\" with art 32 measures: encryption, resilience, restoration and testing, with audit rights: arts 28(3)(c), (h), 32(1).",
+        "Cyber Essentials is a base set of controls only; higher risk processing may need more: ICO, \"A guide to data security\"."
+      ],
+      "a": "The addendum falls short of art 28. Insist on authorisation and objection rights for sub-processors, with flow-down. Treat \"improving models\" as the supplier acting as controller for its own purposes, so either prohibit it or confine it to anonymised data with clear disclosure. Give the customer the choice of deletion or return at the end. Turn the security schedule into specific art 32 measures with audit rights and breach assistance.",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 28(2), (3)(a) to (h), (4) and (10)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 32(1) and (4)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/32",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Information Commissioner's Office response to the consultation series on generative AI\", section \"Allocating controllership across the generative AI supply chain\", \"Our response\"",
+          "url": "https://ico.org.uk/about-the-ico/what-we-do/our-work-on-artificial-intelligence/response-to-the-consultation-series-on-generative-ai/allocating-controllership-across-the-generative-ai-supply-chain/",
+          "kind": "official"
+        },
+        {
+          "cite": "ICO, \"A guide to data security\" (guidance), sections \"What technical measures do we need to consider?\" and \"What do we do when a processor is involved?\"",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/a-guide-to-data-security/",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "deal-support"
+      ]
+    },
+    {
+      "id": "ai-data-clauses-interview-outputs-training",
+      "type": "interview",
+      "topic": "ai-data-clauses",
+      "level": 3,
+      "q": "Acting for a customer of a generative AI service, how would you deal with ownership of outputs and the supplier's use of customer data?",
+      "testing": "Whether you know the current English position on AI outputs and training, and the contract tools that fill the gaps.",
+      "points": [
+        "Wholly computer-generated works: the author is the person who made the arrangements: CDPA 1988, s 9(3), s 178. Usually the user, but uncertain.",
+        "The government proposes removing that protection: Report on Copyright and AI (18 March 2026), Section A. So assign whatever rights exist by contract.",
+        "Training law is unsettled: no opt-out exception is now preferred: Report (2026), Section A. Seek warranties and an IP indemnity for outputs.",
+        "Getty v Stability AI [2026] EWCA Civ 1599 at [110], [167]: model weights holding no copies were not infringing copies.",
+        "Supplier training on customer personal data makes it a controller for that processing: UK GDPR art 28(10); ICO consultation response.",
+        "No general UK AI Act; watch the regulator's AI code of practice: SI 2026/425, reg 2(1)."
+      ],
+      "a": "Separate ownership (contract fills statutory uncertainty) from use of customer data (confidentiality and data protection), and flag that the law is moving.",
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 9(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 178, definition of \"computer-generated\"",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/178",
+          "kind": "primary"
+        },
+        {
+          "cite": "DSIT, DCMS and IPO, \"Report on Copyright and Artificial Intelligence\" (18 March 2026), Section A (report under Data (Use and Access) Act 2025, ss 135 and 136)",
+          "url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence",
+          "kind": "official"
+        },
+        {
+          "cite": "Getty Images (US) Inc v Stability AI Ltd [2026] EWCA Civ 1599 (Court of Appeal) at [1] to [2], [6], [11], [110], [167] and [182] to [184]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 28(2), (3)(a) to (h), (4) and (10)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Information Commissioner's Office response to the consultation series on generative AI\", section \"Allocating controllership across the generative AI supply chain\", \"Our response\"",
+          "url": "https://ico.org.uk/about-the-ico/what-we-do/our-work-on-artificial-intelligence/response-to-the-consultation-series-on-generative-ai/allocating-controllership-across-the-generative-ai-supply-chain/",
+          "kind": "official"
+        },
+        {
+          "cite": "Data Protection Act 2018 (Code of Practice on Artificial Intelligence and Automated Decision-Making) Regulations 2026 (SI 2026/425), reg 2(1) and Explanatory Note",
+          "url": "https://www.legislation.gov.uk/uksi/2026/425/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13"
+    },
+    {
+      "id": "disputes-brief",
+      "type": "note",
+      "topic": "disputes",
+      "level": 1,
+      "q": "Governing law, jurisdiction and limitation: the brief",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "points": [
+        "**Choice of law.** A contract is governed by the law the parties choose, expressly or as clearly demonstrated, for all or part of the contract: assimilated Rome I Regulation (EC) No 593/2008, art 3(1).",
+        "**No choice.** A services contract is governed by the law of the service provider's habitual residence; otherwise, the law of the habitual residence of the party effecting characteristic performance: Rome I, art 4(1)(b) and (2).",
+        "**Law of the arbitration agreement.** From 1 August 2025: the law the parties expressly choose for it, failing which the law of the seat. A main contract governing law clause is not that choice: Arbitration Act 1996, s 6A, inserted by the Arbitration Act 2025.",
+        "The 2025 amendments do not apply to arbitral proceedings commenced before the amending section came into force, but otherwise apply to arbitration agreements whenever made: Arbitration Act 2025, s 17(4); SI 2025/905, reg 2.",
+        "**Summary awards.** Unless the parties agree otherwise, a tribunal may make an award on a summary basis where a party has no real prospect of success on a claim or issue: Arbitration Act 1996, s 39A(1).",
+        "**Foreign judgments.** The 2019 Hague Judgments Convention entered into force for the UK on 1 July 2025, with implementing regulations in force the same day: SI 2024/713, reg 1(2) and its commencement note; government statement of 2 July 2025.",
+        "**Limitation.** Six years from accrual for simple contract; twelve years for an action on a specialty, such as one to enforce a covenant in a deed: Limitation Act 1980, ss 5 and 8(1); Wilkinson v West Bromwich BS [2004] EWCA Civ 1063 at [14].",
+        "**Postponement.** For fraud, deliberate concealment or mistake, time runs from actual or reasonably discoverable knowledge: s 32(1). Concealment must be intentional, and 'deliberate' does not include reckless: Canada Square Operations Ltd v Potter [2023] UKSC 41 at [109] and [153]."
+      ],
+      "sources": [
+        {
+          "cite": "Regulation (EC) No 593/2008 (Rome I), art 3(1)",
+          "url": "https://www.legislation.gov.uk/eur/2008/593/article/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EC) No 593/2008 (Rome I), art 4(1)(b) and (2)",
+          "url": "https://www.legislation.gov.uk/eur/2008/593/article/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "Arbitration Act 1996, s 6A, inserted by Arbitration Act 2025, s 1(2), in force 1 August 2025",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/23/section/6A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Arbitration Act 2025, s 17(4)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/4/section/17",
+          "kind": "primary"
+        },
+        {
+          "cite": "Arbitration Act 2025 (Commencement) Regulations 2025 (SI 2025/905), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2025/905/regulation/2/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Arbitration Act 1996, s 39A(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/23/section/39A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Recognition and Enforcement of Judgments (2019 Hague Convention etc.) Regulations 2024 (SI 2024/713), reg 1(2)",
+          "url": "https://www.legislation.gov.uk/uksi/2024/713/regulation/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "GOV.UK, \"Statement on the entry into force of the 2019 Hague Convention\"",
+          "url": "https://www.gov.uk/government/speeches/statement-on-the-entry-into-force-of-the-2019-hague-convention",
+          "kind": "official"
+        },
+        {
+          "cite": "Limitation Act 1980, s 5",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/5",
+          "kind": "primary"
+        },
+        {
+          "cite": "Limitation Act 1980, s 8(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/8",
+          "kind": "primary"
+        },
+        {
+          "cite": "Wilkinson v West Bromwich Building Society [2004] EWCA Civ 1063 (Court of Appeal) at [14]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/1063",
+          "kind": "primary"
+        },
+        {
+          "cite": "Limitation Act 1980, s 32(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/32",
+          "kind": "primary"
+        },
+        {
+          "cite": "Canada Square Operations Ltd v Potter [2023] UKSC 41 (Supreme Court) at [109] and [153]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2023/41",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "disputes-arbitration-agreement-law",
+      "type": "card",
+      "topic": "disputes",
+      "level": 2,
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "q": "A SaaS agreement is governed by New York law and provides for LCIA arbitration seated in London. Nothing else is said about the arbitration clause. Which law governs the arbitration agreement?",
+      "a": "English law, as the law of the seat. Since 1 August 2025, the law of an arbitration agreement is the law the parties expressly agree applies to it, failing which the law of the seat. Choosing a law for the main contract is not express agreement for this purpose: Arbitration Act 1996, s 6A(1) and (2), inserted by the Arbitration Act 2025.",
+      "tip": "If a different law is wanted for the arbitration clause, say so expressly in the clause itself.",
+      "sources": [
+        {
+          "cite": "Arbitration Act 1996, s 6A(1) and (2), inserted by Arbitration Act 2025, s 1(2), in force 1 August 2025",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/23/section/6A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Arbitration Act 2025 (Commencement) Regulations 2025 (SI 2025/905), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2025/905/regulation/2/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "disputes-limitation-deed",
+      "type": "card",
+      "topic": "disputes",
+      "level": 1,
+      "tags": [
+        "nz-contrast",
+        "deal-support"
+      ],
+      "q": "What limitation periods apply in England to a claim for breach of a contract signed as a simple contract, and of one executed as a deed?",
+      "a": "An action founded on simple contract cannot be brought more than six years after the cause of action accrued: Limitation Act 1980, s 5. An action on a specialty, such as one to enforce a covenant in a deed, has twelve years from accrual: s 8(1); Wilkinson v West Bromwich BS [2004] EWCA Civ 1063 at [14]. Executing an agreement or guarantee as a deed therefore doubles the period.",
+      "nz": "New Zealand runs a six-year primary period from the act or omission on which a money claim is based, a three-year late knowledge period, and a 15-year longstop: Limitation Act 2010 (NZ), s 11. Section 11 draws no distinction between deeds and simple contracts.",
+      "sources": [
+        {
+          "cite": "Limitation Act 1980, s 5",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/5",
+          "kind": "primary"
+        },
+        {
+          "cite": "Limitation Act 1980, s 8(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/8",
+          "kind": "primary"
+        },
+        {
+          "cite": "Wilkinson v West Bromwich Building Society [2004] EWCA Civ 1063 (Court of Appeal) at [14]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/1063",
+          "kind": "primary"
+        },
+        {
+          "cite": "Limitation Act 2010 (NZ), s 11",
+          "url": "https://www.legislation.govt.nz/act/public/2010/110/en/latest/DLM2033200",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "disputes-s32-deliberate",
+      "type": "mcq",
+      "topic": "disputes",
+      "level": 3,
+      "q": "A supplier knowingly ships software with a defect, aware only of a risk that this may breach the contract. The customer finds out eight years later. Under the Limitation Act 1980, s 32(2), what must the customer show to postpone the limitation period?",
+      "options": [
+        "That the supplier knew it was committing a breach of duty, or intended to commit it",
+        "That the supplier was reckless as to whether it was in breach of duty",
+        "Only that the breach was unlikely to be discovered for some time",
+        "That the supplier owed it a fiduciary duty of disclosure"
+      ],
+      "answer": 0,
+      "explain": "Under s 32(2), 'deliberate' commission of a breach of duty does not include recklessness. The claimant must show the defendant knew it was committing a breach of duty, or intended to commit it: Canada Square Operations Ltd v Potter [2023] UKSC 41 at [153] and [155]; Limitation Act 1980, s 32(2).",
+      "sources": [
+        {
+          "cite": "Canada Square Operations Ltd v Potter [2023] UKSC 41 (Supreme Court) at [153] and [155]",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2023/41",
+          "kind": "primary"
+        },
+        {
+          "cite": "Limitation Act 1980, s 32(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/32",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    }
+  ],
+  "sets": [
+    {
+      "id": "commercial-tech",
+      "title": "Commercial technology contracts",
+      "note": "The whole contracts pack, plus the data protection topics a commercial technology lawyer meets most: processors, breach, transfers and AI.",
+      "include": [
+        {
+          "pack": "contracts"
+        },
+        {
+          "pack": "data-protection",
+          "topics": [
+            "processors",
+            "breach",
+            "transfers",
+            "ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liability-and-cases",
+      "title": "Liability and the IT cases",
+      "note": "Excluding and limiting liability, remedies and the IT contract cases.",
+      "include": [
+        {
+          "pack": "contracts",
+          "topics": [
+            "liability",
+            "remedies",
+            "it-cases"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nz-contrasts",
+      "title": "New Zealand contrasts",
+      "note": "Every item in the three public packs that carries a New Zealand comparison.",
+      "include": [
+        {
+          "pack": "deals",
+          "tags": [
+            "nz-contrast"
+          ]
+        },
+        {
+          "pack": "contracts",
+          "tags": [
+            "nz-contrast"
+          ]
+        },
+        {
+          "pack": "data-protection",
+          "tags": [
+            "nz-contrast"
+          ]
+        }
+      ]
+    }
+  ]
+}
