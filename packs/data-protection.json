@@ -1,0 +1,2825 @@
+{
+  "format": 1,
+  "id": "data-protection",
+  "title": "UK data protection",
+  "subtitle": "The UK GDPR, the Data Protection Act 2018 and PECR after the Data (Use and Access) Act 2025",
+  "audience": "public",
+  "version": "2026.12.13",
+  "asAt": "2026-12-13",
+  "topics": [
+    {
+      "id": "framework",
+      "title": "The framework",
+      "summary": "The UK GDPR and the Data Protection Act 2018, their reach, the Data (Use and Access) Act 2025 and how much of it is in force, and the new Information Commission."
+    },
+    {
+      "id": "lawful-bases",
+      "title": "Principles and lawful bases",
+      "summary": "The data protection principles, purpose limitation after the 2025 Act, the lawful bases including recognised legitimate interests, special category data and children."
+    },
+    {
+      "id": "rights",
+      "title": "Individual rights",
+      "summary": "Transparency, subject access after the 2025 Act, erasure, the new automated decision-making rules in arts 22A to 22D, and complaints to controllers and to the Information Commission."
+    },
+    {
+      "id": "accountability",
+      "title": "Accountability and security",
+      "summary": "The controller's duty to demonstrate compliance: records, data protection by design, impact assessments, data protection officers, security, breach notification and the data protection fee."
+    },
+    {
+      "id": "processors",
+      "title": "Controllers and processors",
+      "summary": "Who is a controller, processor or joint controller under the UK GDPR, the terms art 28 requires in a processing contract, and how liability and fines fall on each."
+    },
+    {
+      "id": "breach",
+      "title": "Personal data breaches",
+      "summary": "When a personal data breach must be reported to the Information Commission and told to individuals, the processor's role, and the parallel PECR regime."
+    },
+    {
+      "id": "transfers",
+      "title": "International transfers",
+      "summary": "The UK transfer rules as rebuilt by the Data (Use and Access) Act 2025 from 5 February 2026, the IDTA and Addendum, the UK-US data bridge and the EU's adequacy decision for the UK."
+    },
+    {
+      "id": "pecr",
+      "title": "PECR: marketing and cookies",
+      "summary": "How the Privacy and Electronic Communications Regulations 2003 control electronic marketing and cookies, as amended from 5 February 2026."
+    },
+    {
+      "id": "enforcement",
+      "title": "Enforcement and claims",
+      "summary": "The regulator's investigation and penalty powers, recent penalties, and compensation claims by individuals under art 82."
+    },
+    {
+      "id": "ai",
+      "title": "AI and automated decisions",
+      "summary": "How UK data protection law applies to training AI models and to automated decisions made by AI systems."
+    },
+    {
+      "id": "eu",
+      "title": "EU law compared",
+      "summary": "Where the EU GDPR and ePrivacy rules now differ from UK law after the 2025 Act, and the state of EU reform as at December 2026."
+    },
+    {
+      "id": "nz",
+      "title": "The Privacy Act 2020 compared",
+      "summary": "Where the New Zealand Privacy Act 2020 and the UK GDPR part company: reach, lawful bases, agents and processors, breach notification and penalties."
+    }
+  ],
+  "items": [
+    {
+      "id": "framework-brief",
+      "type": "note",
+      "topic": "framework",
+      "level": 1,
+      "q": "The framework: the brief",
+      "points": [
+        "Most processing of personal data is governed by the **UK GDPR**. The Data Protection Act 2018 supplements it (Part 2) and has separate regimes for law enforcement (Part 3) and the intelligence services (Part 4): DPA 2018, s 1.",
+        "The UK GDPR applies to automated or structured processing of personal data, but not to purely personal or household activity, law enforcement processing by competent authorities, or Part 4 processing: UK GDPR, art 2(1) and (2).",
+        "**Territorial reach**: processing in the context of a UK establishment, wherever it happens, and processing by a non-UK controller or processor that offers goods or services to people in the UK or monitors their behaviour in the UK: art 3(1) and (2).",
+        "A non-UK controller or processor caught by art 3(2) must designate in writing a UK representative, unless the processing is occasional, low risk and not large-scale special category or criminal data, or it is a public authority: art 27(1) and (2).",
+        "The **Data (Use and Access) Act 2025** was commenced in stages. Main UK GDPR changes: 5 February 2026; controller complaint handling: 19 June 2026; new regulator: 30 September 2026: SI 2026/82, regs 2 and 3; SI 2026/1015, reg 2.",
+        "On 30 September 2026 the office of Information Commissioner was abolished and its functions passed to a body corporate, the **Information Commission**. References to the Commissioner in enactments and documents now mean the Commission: Data (Use and Access) Act 2025, ss 117 to 119.",
+        "The Commission's principal objective is to secure appropriate protection for personal data, having regard to all interests, and to promote public trust in processing: DPA 2018, s 120A. It must also weigh innovation, competition and children's protection: s 120B.",
+        "A later enactment (passed or made on or after 20 August 2025) that requires or authorises processing does not override the main data protection legislation unless it says so expressly: DPA 2018, s 183A(1), (2) and (4)."
+      ],
+      "tags": [
+        "live",
+        "cippe"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Data Protection Act 2018, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 2",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 3",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 27",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/27",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), regs 2 and 3",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 9 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/1015), regs 2 and 3",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1015/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, Part 6, ss 117 to 119",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/part/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 120A",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/120A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 120B",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/120B",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 183A",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/183A",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "framework-duaa-commencement-status",
+      "type": "card",
+      "topic": "framework",
+      "level": 1,
+      "q": "As at 13 December 2026, how much of the data protection and regulator reforms in Parts 5 and 6 of the Data (Use and Access) Act 2025 is in force?",
+      "a": "All of it. Sections 66 and 78: Royal Assent, 19 June 2025 (s 142(2)); ss 69, 82, 96 and 97: 19 August 2025 (s 142(3)). Then by regulations: 20 August 2025 (SI 2025/904); 5 September and 17 November 2025 (SI 2025/996); 5 February 2026 (SI 2026/82, reg 2); 31 March 2026 (SI 2026/317, reg 3); 19 June 2026 (SI 2026/82, reg 3); 30 September 2026 (SI 2026/1015, reg 2).",
+      "tip": "Commencement No. 10 and No. 11 (November and December 2026) dealt only with birth and death registers and digital verification services, not data protection.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Data (Use and Access) Act 2025, s 142(2) and (3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/142",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 1) Regulations 2025 (SI 2025/904), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2025/904/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 3 and Transitional and Saving Provisions) Regulations 2025 (SI 2025/996), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2025/996/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), regs 2 and 3",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 9 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/1015), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1015/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Victims and Prisoners Act 2024 (Commencement No. 10) and Data (Use and Access) Act 2025 (Commencement No. 8) Regulations 2026 (SI 2026/317), reg 3",
+          "url": "https://www.legislation.gov.uk/uksi/2026/317/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 10) Regulations 2026 (SI 2026/1167), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1167/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 11) Regulations 2026 (SI 2026/1272), reg 2 and the note as to earlier commencement regulations",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1272/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "framework-information-commission",
+      "type": "card",
+      "topic": "framework",
+      "level": 1,
+      "q": "Who is the UK data protection regulator as at 13 December 2026, and what happened to things the Information Commissioner had started?",
+      "a": "The **Information Commission**, a body corporate. On 30 September 2026 the office of Information Commissioner was abolished and its functions were transferred to the Commission: Data (Use and Access) Act 2025, ss 118 and 119(1); SI 2026/1015, reg 2. Anything done or in progress by or in relation to the Commissioner, including proceedings, is treated as done by or in relation to the Commission: SI 2026/1015, reg 3.",
+      "tip": "Old contracts and policies that refer to the Information Commissioner are, so far as appropriate, read as referring to the Commission: s 119(2).",
+      "tags": [
+        "live",
+        "deal-support"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Data (Use and Access) Act 2025, ss 117 to 119",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/part/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 9 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/1015), regs 2 and 3",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1015/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "framework-art3-overseas-supplier",
+      "type": "card",
+      "topic": "framework",
+      "level": 1,
+      "q": "A SaaS provider with no UK establishment sells subscriptions to individuals in the UK. Does the UK GDPR apply, and what must it appoint?",
+      "a": "Yes. The UK GDPR applies to a controller or processor not established in the UK where the processing relates to offering goods or services to people in the UK, or monitoring their behaviour there: UK GDPR, art 3(2). It must designate in writing a UK representative unless the processing is occasional, unlikely to be risky and not large-scale special category or criminal data: art 27(1) and (2).",
+      "nz": "The Privacy Act 2020 (NZ) reaches an overseas agency for action taken in the course of carrying on business in New Zealand, which does not need a place of business there or payment: s 4(1)(b) and (3).",
+      "tags": [
+        "nz-contrast",
+        "cippe"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 3(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 27(1) and (2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/27",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 4(1)(b) and (3)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS300952",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "framework-duaa-main-changes-date-mcq",
+      "type": "mcq",
+      "topic": "framework",
+      "level": 2,
+      "q": "On what date did most of the Data (Use and Access) Act 2025 amendments to the UK GDPR, such as recognised legitimate interests and the new automated decision-making rules, come into force?",
+      "options": [
+        "19 June 2025, when the Act received Royal Assent",
+        "20 August 2025",
+        "5 February 2026",
+        "19 June 2026"
+      ],
+      "answer": 2,
+      "explain": "Commencement No. 6 brought ss 70 (lawfulness), 71 (purpose limitation), 80 (automated decision-making) and Sch 4 into force on 5 February 2026: SI 2026/82, reg 2. Only a few provisions, such as s 78 (searches), took effect at Royal Assent: s 142(2). The controller complaints duty followed on 19 June 2026: SI 2026/82, reg 3.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), regs 2 and 3",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, s 142(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/142",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "lawful-bases-brief",
+      "type": "note",
+      "topic": "lawful-bases",
+      "level": 1,
+      "q": "Principles and lawful bases: the brief",
+      "points": [
+        "Six **principles**: lawfulness, fairness and transparency; purpose limitation; data minimisation; accuracy; storage limitation; integrity and confidentiality. The controller must be able to demonstrate compliance (accountability): UK GDPR, art 5(1) and (2).",
+        "Processing is lawful only if a **lawful basis** applies: consent, contract, legal obligation, vital interests, public task, recognised legitimate interest (new art 6(1)(ea)) or legitimate interests: art 6(1). Consent must be freely given, specific, informed and unambiguous: art 4(11).",
+        "**Recognised legitimate interests** apply only where an Annex 1 condition is met (such as crime, safeguarding, emergencies or national security), with no balancing test: art 6(1)(ea) and (5). In force from 5 February 2026: SI 2026/82, reg 2(c).",
+        "Direct marketing, intra-group transmission for internal administration and network security are now listed in art 6(11) as examples that may be legitimate interests under art 6(1)(f). The balancing test still applies.",
+        "**Purpose limitation**: art 8A lists factors for judging whether a new purpose is compatible and cases treated as compatible, including Annex 2 conditions. Compatibility alone does not make processing lawful: arts 5(3) and 8A(2) and (3).",
+        "**Special category data** (such as health, genetic and identifying biometric data) is prohibited unless an art 9(2) condition applies, plus an art 6 basis: art 9(1) and (2). Several conditions need a basis in the DPA 2018, s 10 and Sch 1: art 9(5).",
+        "The Secretary of State may now add new special categories by regulations: UK GDPR, art 11A, inserted by the Data (Use and Access) Act 2025, s 74.",
+        "**Children**: consent for an information society service offered directly to a child is valid from 13, though regulations may now set an age up to 16: art 8(1) and (2A). Services likely to be accessed by children must weigh children's higher protection matters: art 25(1A)."
+      ],
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 5",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 4(11)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 6(1), (5) and (11)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, Annex 1",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/annex/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 8A",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/8A",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 9(1), (2) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, s 74 (inserting UK GDPR, art 11A)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/74",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 8(1) and (2A)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/8",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 25(1A) and (1B)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "lawful-bases-recognised-legitimate-interests",
+      "type": "card",
+      "topic": "lawful-bases",
+      "level": 1,
+      "q": "What is a **recognised legitimate interest**, and how does it differ from ordinary legitimate interests?",
+      "a": "A lawful basis added as UK GDPR, art 6(1)(ea). It applies only where processing meets a condition in Annex 1: disclosure on request to a body performing a public task, national security, public security or defence, emergencies, crime, or safeguarding vulnerable individuals: art 6(5). Unlike art 6(1)(f), there is no balancing against the data subject's interests. Public authorities performing their tasks cannot rely on either.",
+      "nz": "The Privacy Act 2020 (NZ) has no list of lawful bases. Information privacy principle 1 requires collection for a lawful purpose connected with a function or activity of the agency, and the collection must be necessary for that purpose: s 22.",
+      "tags": [
+        "nz-contrast",
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 6(1)(ea), (f) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, Annex 1, paras 1 to 8",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/annex/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 22, information privacy principle 1",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23342",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "lawful-bases-art6-11-examples",
+      "type": "card",
+      "topic": "lawful-bases",
+      "level": 2,
+      "q": "The UK GDPR now names three examples of processing that may be necessary for legitimate interests. What are they, and do they remove the balancing test?",
+      "a": "Processing necessary for direct marketing; intra-group transmission of personal data for internal administrative purposes; and processing necessary to ensure the security of network and information systems: UK GDPR, art 6(11). They are examples for art 6(1)(f) only, so the controller must still show necessity and that the data subject's interests do not override its own, particularly where the data subject is a child: art 6(1)(f).",
+      "tip": "Contrast art 6(1)(ea), where an Annex 1 condition replaces the balancing test altogether.",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 6(1)(f), (11) and (12)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "lawful-bases-child-consent-age",
+      "type": "card",
+      "topic": "lawful-bases",
+      "level": 2,
+      "q": "From what age can a child consent to processing for an information society service offered directly to them, and can that age change?",
+      "a": "13. Below 13, consent must be given or authorised by a holder of parental responsibility, with reasonable efforts to verify it: UK GDPR, art 8(1) and (2). Since 29 April 2026 the Secretary of State may by regulations change the age, generally or for specified services, but not below 13 or above 16: art 8(2A), inserted by the Children's Wellbeing and Schools Act 2026, s 72.",
+      "tip": "Art 8 does not affect contract law rules on a child's capacity to contract: art 8(3).",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 8",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/8",
+          "kind": "primary"
+        },
+        {
+          "cite": "Children's Wellbeing and Schools Act 2026, s 72",
+          "url": "https://www.legislation.gov.uk/ukpga/2026/21/section/72",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "lawful-bases-compatible-purpose-mcq",
+      "type": "mcq",
+      "topic": "lawful-bases",
+      "level": 2,
+      "q": "Under the UK GDPR as amended by the Data (Use and Access) Act 2025, which further processing is expressly treated as compatible with the original purpose?",
+      "options": [
+        "Any further processing of data that has been pseudonymised",
+        "Processing to ensure, or demonstrate, that processing complies with the art 5(1) principles",
+        "Any further processing for direct marketing by the same controller",
+        "Any further processing within the same corporate group"
+      ],
+      "answer": 1,
+      "explain": "Art 8A(3)(c) treats processing to ensure or demonstrate compliance with art 5(1) as compatible. Pseudonymisation is only a safeguard to weigh in the art 8A(2) test. Direct marketing and intra-group transfers are art 6(11) examples of legitimate interests, not compatibility rules. Compatibility does not itself make processing lawful: art 5(3).",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 8A(2) and (3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/8A",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 5(3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 6(11)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "lawful-bases-scenario-saas-analytics",
+      "type": "scenario",
+      "topic": "lawful-bases",
+      "level": 2,
+      "q": "A UK SaaS supplier hosts a wellbeing app for employer customers under processor terms. It wants to reuse end users' usage logs, which include some self-reported health symptoms, to build and sell a new benchmarking analytics product. What issues arise?",
+      "points": [
+        "A processor that infringes the UK GDPR by determining its own purposes and means is treated as a controller for that processing: UK GDPR, art 28(10).",
+        "Purpose limitation: the new purpose must be compatible, weighing the link, context, the health data involved, consequences and safeguards such as pseudonymisation: arts 5(1)(b) and 8A(2).",
+        "Compatibility is not enough: a separate lawful basis is needed, most likely legitimate interests with its balancing test: arts 5(3) and 6(1)(f).",
+        "Health symptoms are special category data, so an art 9(2) condition is also needed, for example explicit consent: art 9(1) and (2)(a).",
+        "If the original data was collected on consent, further processing is compatible only in narrow cases, so fresh consent is likely needed: art 8A(4).",
+        "Data minimisation and storage limitation point towards aggregating or anonymising data before reuse: art 5(1)(c) and (e)."
+      ],
+      "a": "The supplier would become a controller for the new product (art 28(10)), so it needs its own compliance. It must show the reuse is compatible with the original purpose under art 8A, and also find a lawful basis (art 5(3)), probably legitimate interests. The health data needs an art 9(2) condition, realistically explicit consent. If the data was collected on consent, fresh consent is likely required (art 8A(4)). The safest course is to build the product from properly anonymised, aggregated data and to review the customer contracts.",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 28(10)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 5(1)(b), (c), (e) and (3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 8A(2) and (4)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/8A",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 6(1)(f)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 9(1) and (2)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/9",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "rights-brief",
+      "type": "note",
+      "topic": "rights",
+      "level": 1,
+      "q": "Individual rights: the brief",
+      "points": [
+        "Controllers must answer rights requests without undue delay and within the **applicable time period**: one month from the latest of receipt, receipt of identity information or payment of a fee, extendable by two months for complexity or number: UK GDPR, arts 12(3) and 12A.",
+        "For an access request, the controller may ask for information it reasonably needs to identify what is sought, and the clock stops until the reply arrives: art 12A(5). In force from 5 February 2026: SI 2026/82, regs 2(h) and 4.",
+        "**Access**: confirmation, a copy of the data and prescribed information, but only so far as a **reasonable and proportionate search** can find it: art 15(1), (1A) and (3). Section 78 of the 2025 Act treats this as in force from 1 January 2024.",
+        "Requests are free unless manifestly unfounded or excessive, when the controller may charge a reasonable fee or refuse, and must prove the point: art 12(5). Legally privileged material is exempt from the listed rights: DPA 2018, Sch 2, para 19.",
+        "**Erasure**: the grounds in art 17(1) now include data processed because of an allegation by a malicious person (a convicted stalker or harasser, or a person under a stalking protection order) that the controller investigated and dropped: art 17(1)(g) and (4), from 31 March 2026.",
+        "**Automated decisions**: art 22 has been replaced by arts 22A to 22D. A solely automated significant decision is restricted only if it uses special category data or relies on recognised legitimate interests; otherwise it is allowed with safeguards: arts 22B and 22C.",
+        "**Complaints**: since 19 June 2026 a data subject may complain to the controller, which must facilitate complaints, acknowledge them within 30 days and respond without undue delay: DPA 2018, s 164A. A complaint may also go to the Information Commission: s 165."
+      ],
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 12(3) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/12",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, s 76(3) (inserting UK GDPR, art 12A)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/76",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), regs 2(h), 3 and 4",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 15(1), (1A) and (3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, s 78(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/78",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, Sch 2, para 19",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/paragraph/19",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 17(1)(g), (4) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/17",
+          "kind": "primary"
+        },
+        {
+          "cite": "Victims and Prisoners Act 2024 (Commencement No. 10) and Data (Use and Access) Act 2025 (Commencement No. 8) Regulations 2026 (SI 2026/317), regs 2 and 3 (commencing Victims and Prisoners Act 2024, s 31)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/317/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, arts 22B and 22C",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22B",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 164A",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/164A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 165",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/165",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "rights-sar-reasonable-proportionate-search",
+      "type": "card",
+      "topic": "rights",
+      "level": 1,
+      "q": "How far must a controller search when answering a subject access request, and from when does that rule apply?",
+      "a": "The data subject is entitled only to the confirmation, personal data and information the controller can provide based on a **reasonable and proportionate search**: UK GDPR, art 15(1A). It was inserted by the Data (Use and Access) Act 2025, s 78, which came into force at Royal Assent on 19 June 2025 (s 142(2)(b)) and is treated as having come into force on 1 January 2024: s 78(5).",
+      "tags": [
+        "live",
+        "deal-support"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 15(1A)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, s 78(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/78",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, s 142(2)(b)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/142",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "rights-adm-significant-decisions",
+      "type": "card",
+      "topic": "rights",
+      "level": 1,
+      "q": "Under arts 22A to 22D of the UK GDPR, when is a solely automated significant decision prohibited, and what safeguards apply when it is allowed?",
+      "a": "A decision is solely automated if there is no meaningful human involvement, and significant if it has a legal or similarly significant effect: art 22A(1). It is prohibited if based on special category data, unless explicit consent or contract or law plus art 9(2)(g) applies, or if the processing relies on recognised legitimate interests: art 22B. Otherwise safeguards must allow information, representations, human intervention and contest: art 22C(2).",
+      "tip": "The old general prohibition in art 22(1) no longer applies to decisions taken on or after 5 February 2026: SI 2026/82, reg 5.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 22A",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22A",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 22B",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22B",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 22C",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22C",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), regs 2(j) and 5",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "rights-time-limit-relevant-time-mcq",
+      "type": "mcq",
+      "topic": "rights",
+      "level": 2,
+      "q": "A controller receives a subject access request on 1 March. Having reasonable doubts about identity, it asks for proof on 3 March and receives it on 10 March. No fee is charged. When does the one-month response period begin?",
+      "options": [
+        "1 March, when the request was received",
+        "3 March, when the controller asked for proof of identity",
+        "10 March, when the proof of identity was received",
+        "It does not begin: the controller has 20 working days from 1 March"
+      ],
+      "answer": 2,
+      "explain": "The applicable time period is one month from the relevant time, which is the latest of receipt of the request, receipt of information requested to confirm identity, and payment of any fee: UK GDPR, art 12A(1) and (2), inserted by the Data (Use and Access) Act 2025, s 76(3). The controller may delay until identity is confirmed: art 12(6)(b).",
+      "nz": "Under the Privacy Act 2020 (NZ) an agency must respond to an IPP 6 request as soon as reasonably practicable and no later than 20 working days after the day it is received: s 44(1).",
+      "tags": [
+        "nz-contrast",
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Data (Use and Access) Act 2025, s 76(3) (inserting UK GDPR, art 12A(1) and (2))",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/76",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 12(6)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/12",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 44(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS153150",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "rights-scenario-dsar-in-dispute",
+      "type": "scenario",
+      "topic": "rights",
+      "level": 2,
+      "q": "In December 2026 a dismissed employee of a UK software company, now threatening a claim, makes a broad subject access request for all emails mentioning them and also lodges a complaint with the company about how their data was handled. What should the company's adviser work through?",
+      "points": [
+        "Respond within one month of the relevant time; extend by two months by notice within the first month if the request is complex: UK GDPR, art 12A(1) to (4).",
+        "If it reasonably needs more information to identify what is sought, as with a large volume of data, it may ask, and the clock stops meanwhile: art 12A(5) and (6).",
+        "The search need only be reasonable and proportionate: art 15(1A).",
+        "Withhold legally privileged material, such as advice on the threatened claim: DPA 2018, Sch 2, para 19.",
+        "Protect third parties named in the emails: the copy must not adversely affect others' rights: art 15(4).",
+        "It may charge a fee or refuse only if the request is manifestly unfounded or excessive, and it bears the burden of showing that: art 12(5).",
+        "Acknowledge the complaint within 30 days and respond without undue delay: DPA 2018, s 164A(3) and (4).",
+        "The response must mention the right to complain to the controller and to the Information Commission: art 15(1)(ea) and (f)."
+      ],
+      "a": "Diarise one month from the relevant time and consider a two-month extension, given notice within the first month. If the volume of data means it reasonably needs more information to identify what is sought, ask the employee, which stops the clock. Run a reasonable and proportionate search, withhold privileged advice on the dispute and redact third-party data. Refuse only if the request is manifestly unfounded or excessive, which the company must prove. Separately, acknowledge the complaint within 30 days under s 164A and deal with it without undue delay, and tell the employee about both complaint routes.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Data (Use and Access) Act 2025, s 76(3) (inserting UK GDPR, art 12A)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/76",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 15(1), (1A) and (4)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 12(5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/12",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, Sch 2, para 19",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/2/paragraph/19",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 164A",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/164A",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "accountability-brief",
+      "type": "note",
+      "topic": "accountability",
+      "level": 1,
+      "q": "Accountability and security: the brief",
+      "points": [
+        "The controller is responsible for, and must be able to demonstrate, compliance with the principles: UK GDPR, art 5(2). It must implement appropriate, risk-based technical and organisational measures, including data protection policies where proportionate: art 24(1) and (2).",
+        "**Data protection by design and by default**: build the principles into processing, and by default process only the data necessary for each purpose: art 25(1) and (2). Services likely to be accessed by children must weigh children's higher protection matters: art 25(1A).",
+        "**Records of processing**: controllers and processors keep records, but organisations with fewer than 250 staff are exempt unless the processing is likely to be risky, is not occasional, or includes special category or criminal offence data: art 30(1), (2) and (5).",
+        "**Impact assessments** are required before processing likely to result in a high risk, in particular large-scale special category data, systematic monitoring of public areas, or significant automated evaluation: art 35(1) and (3).",
+        "**Data protection officers** are mandatory only for public bodies and where core activities involve large-scale regular and systematic monitoring, or large-scale special category or criminal offence data: art 37(1). The 2025 Act kept the duty, adding only tribunals to the judicial exception.",
+        "**Security**: controllers and processors must take measures appropriate to the risk, such as encryption, resilience, restoration and regular testing: art 32(1).",
+        "**Breaches**: notify the Information Commission without undue delay and, where feasible, within 72 hours, unless unlikely to result in risk; tell data subjects without undue delay if the risk is high: arts 33(1) and 34(1).",
+        "**Fee**: controllers pay an annual charge by tier: £52 (micro), £78 (small and medium) or £3,763 (large), less £5 by direct debit: Data Protection (Charges and Information) Regulations 2018, reg 3(1) and (5)."
+      ],
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 5(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 24",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/24",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 25",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 30(1) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/30",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 35(1) and (3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 37(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/37",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 32(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/32",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 34(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/34",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection (Charges and Information) Regulations 2018 (SI 2018/480), reg 3",
+          "url": "https://www.legislation.gov.uk/uksi/2018/480/regulation/3",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "accountability-dpo-when-mandatory",
+      "type": "card",
+      "topic": "accountability",
+      "level": 1,
+      "q": "When must a private sector controller or processor appoint a data protection officer under the UK GDPR?",
+      "a": "Only where its core activities consist of processing that requires regular and systematic monitoring of data subjects on a large scale, or large-scale processing of special category data or criminal offence data: UK GDPR, art 37(1)(b) and (c). Public authorities must appoint one, except courts and tribunals acting judicially: art 37(1)(a). The DPO's contact details must be published and given to the Information Commission: art 37(7).",
+      "nz": "The Privacy Act 2020 (NZ) requires every agency, other than an individual acting for personal or domestic affairs, to appoint one or more privacy officers: s 201(1) and (2).",
+      "tags": [
+        "nz-contrast",
+        "cippe",
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 37(1) and (7)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/37",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 201",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23683",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "accountability-dpia-when-required",
+      "type": "card",
+      "topic": "accountability",
+      "level": 1,
+      "q": "When must a controller carry out a data protection impact assessment, and what must it contain at minimum?",
+      "a": "Before processing, in particular using new technologies, that is likely to result in a high risk to individuals: UK GDPR, art 35(1). It is required in particular for significant automated evaluation including profiling, large-scale special category or criminal offence data, and large-scale systematic monitoring of public areas: art 35(3). It must describe the processing and purposes, assess necessity, proportionality and risks, and set out mitigating measures: art 35(7).",
+      "tip": "Seek the DPO's advice where one is designated: art 35(2).",
+      "tags": [
+        "cippe"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 35(1), (2), (3) and (7)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "accountability-fee-tiers-mcq",
+      "type": "mcq",
+      "topic": "accountability",
+      "level": 2,
+      "q": "In due diligence on a UK target with 600 staff and turnover of £80 million, you check its data protection fee. What annual charge applies before any direct debit discount?",
+      "options": [
+        "£2,900",
+        "£78",
+        "£3,763",
+        "None: the fee was abolished when the Information Commission replaced the Information Commissioner"
+      ],
+      "answer": 2,
+      "explain": "A controller above both tier 2 limits (turnover of £36 million and 250 staff) is in tier 3, and the tier 3 charge is £3,763, increased with effect from 17 February 2025: Data Protection (Charges and Information) Regulations 2018, reg 3(1)(c) and (2). Paying by direct debit reduces it by £5: reg 3(5).",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "Data Protection (Charges and Information) Regulations 2018 (SI 2018/480), reg 3(1), (2) and (5)",
+          "url": "https://www.legislation.gov.uk/uksi/2018/480/regulation/3",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "processors-brief",
+      "type": "note",
+      "topic": "processors",
+      "level": 1,
+      "q": "Controllers and processors: the brief",
+      "points": [
+        "A **controller** determines the purposes and means of processing, alone or jointly with others. A **processor** processes personal data on the controller's behalf: UK GDPR, art 4(7) and (8).",
+        "Where two or more controllers jointly determine purposes and means they are **joint controllers**. They must set their respective responsibilities in a transparent arrangement, make its essence available, and data subjects may enforce rights against each: art 26(1) to (3).",
+        "A controller may use only processors giving sufficient guarantees, and the processing must be governed by a binding written contract describing the subject-matter, duration, nature, purpose, types of data and categories of data subjects: art 28(1), (3) and (9).",
+        "The contract must require the processor to act only on documented instructions (including on transfers), ensure confidentiality, take art 32 security measures, follow the sub-processor rules, assist the controller, delete or return data at the end, and allow audits: art 28(3)(a) to (h).",
+        "Sub-processors need the controller's prior specific or general written authorisation, with notice of changes and a chance to object. The same obligations flow down, and the first processor stays fully liable to the controller: art 28(2) and (4).",
+        "A processor that itself determines the purposes and means of processing is treated as a controller for that processing: art 28(10).",
+        "To data subjects, a processor is liable only for breach of its processor obligations or acting outside lawful instructions. Where several parties are responsible, each is liable for the entire damage, with contribution between them: art 82(2), (4) and (5).",
+        "Processors are fined directly. In 2025 Capita Pension Solutions Ltd was fined £6,000,000 as a processor for art 32 security failures, and Advanced £3,076,320 for an art 32(1) infringement as a processor: Capita notice, para 241; Advanced notice, paras 7 and 17."
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 4(7) and (8)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 26",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/26",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 28",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 82",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/82",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, Penalty notice to Capita plc and Capita Pension Solutions Limited (15 October 2025), paras 1, 167 and 241",
+          "url": "https://ico.org.uk/media2/pv5nhks4/capita-plc-and-cpsl-monetary-penalty-notice.pdf",
+          "kind": "official"
+        },
+        {
+          "cite": "ICO, Penalty notice to Advanced Computer Software Group Ltd and others (26 March 2025), paras 1, 7, 17 and 32",
+          "url": "https://ico.org.uk/media2/gdlfddgc/advanced-penalty-notice-20250327.pdf",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "cippe"
+      ]
+    },
+    {
+      "id": "processors-art28-10-becomes-controller",
+      "type": "card",
+      "topic": "processors",
+      "level": 1,
+      "q": "What happens if a SaaS supplier engaged as a processor starts using customer personal data for its own purposes?",
+      "a": "If a processor infringes the UK GDPR by determining the purposes and means of processing, it is treated as a **controller** for that processing: UK GDPR, art 28(10). It then carries a controller's obligations and liability for that processing, and no longer has a processor's narrower liability under art 82(2). Fines and compensation claims remain open: art 28(10) is without prejudice to arts 82 to 84.",
+      "nz": "New Zealand has no controller and processor split. Information held by one agency for or on behalf of another is treated as held by the principal, but it is treated as held by the agent as well if the agent uses or discloses it for its own purposes: Privacy Act 2020, s 11(2) and (3).",
+      "tags": [
+        "nz-contrast",
+        "cippe"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 28(10)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 82(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/82",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"What responsibilities and liabilities do processors have in their own right?\" (guidance)",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/responsibilities-and-liabilities-for-processors-in-their-own-right/",
+          "kind": "official"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 11(1) to (3)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23318",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "processors-direct-fines",
+      "type": "card",
+      "topic": "processors",
+      "level": 2,
+      "q": "Can the UK regulator fine a processor directly for weak security, and up to what amount?",
+      "a": "Yes. The processor's own obligations under arts 25 to 39, which include art 32 security, carry fines up to £8,700,000 or 2% of worldwide annual turnover if higher: UK GDPR, art 83(4)(a). In October 2025 Capita Pension Solutions Ltd was fined £6,000,000 in its capacity as a processor for infringing art 32(1) and (2): Capita penalty notice, paras 1 and 241.",
+      "tip": "A processor's security failure is its own infringement, not only a breach of its contract with the controller.",
+      "tags": [
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 83(4)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, Penalty notice to Capita plc and Capita Pension Solutions Limited (15 October 2025), paras 1, 167 and 241",
+          "url": "https://ico.org.uk/media2/pv5nhks4/capita-plc-and-cpsl-monetary-penalty-notice.pdf",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "processors-scenario-saas-dpa",
+      "type": "scenario",
+      "topic": "processors",
+      "level": 2,
+      "q": "A UK retailer is buying an HR SaaS platform. The supplier's standard data processing terms allow it to appoint any sub-processor without notice, to use customer data to improve its products, to notify breaches \"within a reasonable time\", to refuse all audits, and to cap all liability at the annual fees. What does the retailer's adviser raise?",
+      "points": [
+        "The supplier processes employee data for the retailer, so it is a processor needing a binding written contract with the art 28(3) terms: UK GDPR, arts 4(8), 28(3) and (9).",
+        "Sub-processors need prior specific or general written authorisation; general authorisation requires notice of changes and a chance to object: art 28(2). The same obligations must flow down: art 28(4).",
+        "Using the data to improve its own products risks the supplier deciding purposes and means, making it a controller for that processing: art 28(10).",
+        "A processor must notify the controller of a breach without undue delay: art 33(2). Most controllers expect immediate notice and may require it in the contract: ICO processor guidance.",
+        "A complete refusal of audits does not work: the contract must make the processor allow for and contribute to audits, including inspections: art 28(3)(h).",
+        "Where both are responsible, each is liable to an employee for the entire damage and may recover the other's share: art 82(4) and (5). The cap allocates that.",
+        "The contract must provide for deletion or return of the data at the end, at the retailer's choice: art 28(3)(g)."
+      ],
+      "a": "Treat the supplier as a processor and insist on the art 28(3) terms in writing. Replace the free sub-processor right with general written authorisation, notice and a right to object, and flow-down. Delete or narrow the product improvement right, or the supplier becomes a controller for that use. Tighten breach notice to a short fixed period, keep a real audit right, and provide for deletion or return. Negotiate the cap knowing that art 82 lets employees claim the whole loss from either party, so the cap and indemnity decide who finally bears it.",
+      "tags": [
+        "cippe"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 4(8)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 28",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 82(4) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/82",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"What does it mean if you are a processor?\" (guidance), sections on obligations and sub-processors",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-does-it-mean-if-you-are-a-processor/",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "processors-interview-only-a-processor",
+      "type": "interview",
+      "topic": "processors",
+      "level": 2,
+      "q": "A SaaS supplier says it is \"only a processor\". How do you test that, and what follows if it is wrong?",
+      "testing": "Whether you can apply the controller and processor definitions to facts rather than labels, and explain the consequences for contract, lawful basis and liability.",
+      "points": [
+        "Start with the definitions: a controller determines purposes and means; a processor processes on the controller's behalf: UK GDPR, art 4(7) and (8).",
+        "Look at what the supplier does with the data, such as analytics or model training for itself. Deciding purposes and means makes it a controller for that processing: art 28(10).",
+        "If purposes and means are set together with the customer, consider joint controllership and the art 26 arrangement it requires.",
+        "For any processing done as a controller, the supplier needs its own lawful basis under art 6(1); the customer's processing contract does not supply one.",
+        "Liability changes: a controller is liable for damage caused by any infringing processing, while a processor is liable only for processor duties or acting outside instructions: art 82(2).",
+        "Even a genuine processor has direct duties, such as art 32 security, and can be fined up to £8,700,000 or 2% of turnover: art 83(4)(a); Capita penalty notice, para 241."
+      ],
+      "a": "Test facts, not labels: map each use of the data against art 4(7) and (8) and art 28(10). Then explain the consequences: own lawful basis, controller liability under art 82(2), and the processor's continuing direct duties and fines.",
+      "tags": [
+        "cippe"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 4(7) and (8)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 26(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/26",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 28(10)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 6(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 82(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/82",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 83(4)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, Penalty notice to Capita plc and Capita Pension Solutions Limited (15 October 2025), paras 1, 167 and 241",
+          "url": "https://ico.org.uk/media2/pv5nhks4/capita-plc-and-cpsl-monetary-penalty-notice.pdf",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "breach-brief",
+      "type": "note",
+      "topic": "breach",
+      "level": 1,
+      "q": "Personal data breaches: the brief",
+      "points": [
+        "A **personal data breach** is a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data: UK GDPR, art 4(12).",
+        "The controller must notify the regulator without undue delay and, where feasible, within 72 hours of becoming aware, unless the breach is unlikely to result in a risk to individuals. A late notification must give reasons: art 33(1).",
+        "The regulator is now the **Information Commission**, a body corporate created by the Data (Use and Access) Act 2025, s 117; the office of Information Commissioner was abolished and its functions transferred on 30 September 2026: SI 2026/1015, reg 2.",
+        "A processor must notify the controller without undue delay after becoming aware of a breach: art 33(2). It has no duty of its own to notify the regulator: Advanced penalty notice, para 32.",
+        "The notification must describe the breach, give a contact point, the likely consequences and the measures taken; information may be given in phases without undue further delay: art 33(3) and (4).",
+        "Every breach must be documented (facts, effects, remedial action), whether or not it is notified: art 33(5).",
+        "Where a breach is likely to result in a **high risk**, the controller must tell the individuals without undue delay, unless the data was unintelligible (such as encrypted), later measures removed the high risk, or disproportionate effort (then public communication instead): art 34(1) and (3).",
+        "Failing to notify can attract a fine up to £8,700,000 or 2% of worldwide turnover: art 83(4)(a); Data Protection Act 2018, s 157(6). Communications providers report under PECR within 72 hours where feasible: reg 5A(2)."
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 4(12)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 34",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/34",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 83(4)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157(5) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, s 117(2) (new Data Protection Act 2018, s 114A)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/117",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 9 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/1015), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1015/regulation/2/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, Penalty notice to Advanced Computer Software Group Ltd and others (26 March 2025), paras 1, 7, 17 and 32",
+          "url": "https://ico.org.uk/media2/gdlfddgc/advanced-penalty-notice-20250327.pdf",
+          "kind": "official"
+        },
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), reg 5A(2), (3) and (3A)",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/5A",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "cippe"
+      ]
+    },
+    {
+      "id": "breach-pecr-72-hours",
+      "type": "card",
+      "topic": "breach",
+      "level": 2,
+      "q": "What is the deadline for a communications service provider to report a personal data breach under PECR?",
+      "a": "Without undue delay and, where feasible, not later than 72 hours after becoming aware of it, with reasons if later: PECR, reg 5A(2) and (3A). Inserted from 20 August 2025 by the Data (Use and Access) Act 2025, s 111; regulator guidance says it was previously 24 hours. Subscribers or users must be told without undue delay if it is likely to adversely affect their data or privacy: reg 5A(3).",
+      "tip": "A 2024 textbook will say 24 hours for PECR breaches. It is now 72 hours, matching the UK GDPR.",
+      "sources": [
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), reg 5A(2), (3) and (3A)",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/5A",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Personal data breaches: a guide\", latest updates and section on other notification obligations",
+          "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "breach-mcq-risk-thresholds",
+      "type": "mcq",
+      "topic": "breach",
+      "level": 1,
+      "q": "A controller's breach is likely to result in some risk to individuals, but not a high risk. What does the UK GDPR require?",
+      "options": [
+        "Nothing beyond an internal record, because notification is needed only for a high risk",
+        "Notification only if it is reasonable to believe the breach has caused or is likely to cause serious harm",
+        "Notify the regulator without undue delay and, where feasible, within 72 hours, and record the breach; the individuals need not be told",
+        "Notify both the regulator and every affected individual within 72 hours"
+      ],
+      "answer": 2,
+      "explain": "The regulator must be notified unless the breach is unlikely to result in a risk: UK GDPR, art 33(1). Individuals must be told only where there is likely to be a high risk: art 34(1). All breaches are documented: art 33(5). The serious harm test is New Zealand's.",
+      "nz": "In New Zealand only a notifiable privacy breach must be reported: one it is reasonable to believe has caused or is likely to cause serious harm. The agency must then notify the Commissioner and, subject to exceptions, affected individuals as soon as practicable: Privacy Act 2020, ss 112, 114 and 115(1). There is no fixed hour limit.",
+      "tags": [
+        "nz-contrast",
+        "cippe"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 33",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 34(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/34",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 112(1), definition of notifiable privacy breach",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23502",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 114",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23503",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 115(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23504",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "breach-scenario-friday-bucket",
+      "type": "scenario",
+      "topic": "breach",
+      "level": 2,
+      "q": "At 7 pm on a Friday, a UK SaaS provider finds that a misconfigured cloud storage bucket has exposed one customer's user records to the internet for three weeks. The provider processes the records as that customer's processor. What happens next?",
+      "points": [
+        "An accidental exposure allowing unauthorised access to personal data is a personal data breach: UK GDPR, art 4(12).",
+        "The provider must notify its customer without undue delay after becoming aware: art 33(2). Nothing in art 33(2) pauses for a weekend, and the contract may set a shorter deadline.",
+        "The provider has no direct duty to notify the regulator itself: Advanced penalty notice, para 32.",
+        "The customer, as controller, notifies the Information Commission within 72 hours of its own awareness where feasible, unless no risk is likely; reasons if late: art 33(1).",
+        "Details still unknown can follow in phases without undue further delay: art 33(4).",
+        "If a high risk to users is likely, the customer must tell them without undue delay unless an art 34(3) exception, such as effective encryption, applies: art 34(1) and (3).",
+        "The customer records the facts, effects and remedial action whether or not it notifies: art 33(5).",
+        "The misconfiguration may itself be the processor's own art 32 infringement, fineable under art 83(4)(a), as with Capita Pension Solutions Ltd: Capita penalty notice, para 241."
+      ],
+      "a": "Close the bucket, preserve logs, and tell the customer that evening: art 33(2) requires notice without undue delay and the contract may be stricter. The customer then decides on notifying the Information Commission within 72 hours of its awareness, unless the breach is unlikely to cause risk, and on telling users if the risk is high: arts 33(1) and 34(1). Facts can be given in phases. Both should document the breach. The provider should expect scrutiny of its own security under art 32.",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 4(12)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 34",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/34",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 83(4)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, Penalty notice to Advanced Computer Software Group Ltd and others (26 March 2025), paras 1, 7, 17 and 32",
+          "url": "https://ico.org.uk/media2/gdlfddgc/advanced-penalty-notice-20250327.pdf",
+          "kind": "official"
+        },
+        {
+          "cite": "ICO, Penalty notice to Capita plc and Capita Pension Solutions Limited (15 October 2025), paras 1, 167 and 241",
+          "url": "https://ico.org.uk/media2/pv5nhks4/capita-plc-and-cpsl-monetary-penalty-notice.pdf",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "transfers-brief",
+      "type": "note",
+      "topic": "transfers",
+      "level": 1,
+      "q": "International transfers: the brief",
+      "points": [
+        "Since 5 February 2026 personal data may go abroad only if the transfer is approved by art 45A regulations, subject to appropriate safeguards (art 46) or within a derogation (art 49): UK GDPR, art 44A, inserted by the 2025 Act, Sch 7.",
+        "The Secretary of State approves transfers by regulations if the **data protection test** is met: protection, taken as a whole, is **not materially lower** than under the UK GDPR and the Data Protection Act 2018: arts 45A(2) and 45B(1) and (3).",
+        "Existing approvals continue: the EEA, Gibraltar and countries with pre-2021 EU adequacy decisions (New Zealand included) are treated as approved, and older UK adequacy regulations count as art 45A regulations: DPA 2018, Sch 21, paras 4 and 5; 2025 Act, Sch 9, para 26.",
+        "For safeguards such as the IDTA, Addendum or binding corporate rules, the exporter itself, acting reasonably and proportionately, must consider that the data protection test is met: art 46(1A), (2) and (6).",
+        "Transfers under arrangements made before 5 February 2026 with art 46 safeguards remain safeguarded if they would have met the old rules: 2025 Act, Sch 9, para 27.",
+        "The IDTA and the Addendum to the EU standard contractual clauses remain usable. Regulator guidance says it plans to update both in the course of 2026 and the current versions should be used meanwhile: ICO IDTA guidance.",
+        "Derogations are narrow: explicit informed consent, contract necessity, legal claims and a residual compelling legitimate interests route for non-repetitive transfers: art 49(1).",
+        "EU to UK flows: the EU's GDPR adequacy decision for the UK, Implementing Decision (EU) 2021/1772, now expires on 27 December 2031: Implementing Decision (EU) 2025/2574, art 2."
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, arts 44A, 45A, 45B, 46(1A), (2) and (6), and 49(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/chapter/V",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, Sch 21, paras 4(1) and 5(1)(a), (e) and (2)(k)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/21",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, Sch 9, para 26",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/schedule/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, Sch 9, para 27",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/schedule/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"What are standard data protection clauses (the UK IDTA and the Addendum)?\" (guidance), final question",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/appropriate-safeguards/what-are-standard-data-protection-clauses-the-uk-idta-and-the-addendum/",
+          "kind": "official"
+        },
+        {
+          "cite": "Commission Implementing Decision (EU) 2025/2574 of 19 December 2025 amending Implementing Decision (EU) 2021/1772, recital 5 and arts 1 and 2",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2025/2574/oj/eng",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "live",
+        "deal-support"
+      ],
+      "asAt": "2026-12-13"
+    },
+    {
+      "id": "transfers-data-protection-test",
+      "type": "card",
+      "topic": "transfers",
+      "level": 1,
+      "q": "Under the UK transfer rules in force since 5 February 2026, what standard must protection for transferred data meet?",
+      "a": "The **data protection test**: the standard of protection must be **not materially lower** than under the UK GDPR and Parts 2 and 5 to 7 of the Data Protection Act 2018, looking at the protection taken as a whole. The Secretary of State applies it to approval regulations (UK GDPR, arts 45A(2) and 45B(1) and (3)); an exporter applies it to its safeguards (art 46(1A) and (6)).",
+      "nz": "New Zealand sets no government approval step for most disclosures. Under IPP 12 the discloser may send information to a foreign person if, among other routes, it believes on reasonable grounds that the recipient is subject to laws or obligations that, overall, provide comparable safeguards: Privacy Act 2020, s 22, IPP 12(1).",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, arts 45A(2), 45B(1) and (3), 46(1A) and (6)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/chapter/V",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 22, IPPs 3A and 12",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/#LMS23342",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "transfers-pre-2026-arrangements",
+      "type": "card",
+      "topic": "transfers",
+      "level": 3,
+      "q": "A UK exporter signed the IDTA with a recipient in 2024. Must transfers made today under it satisfy the new art 46(1A) assessment?",
+      "a": "Not necessarily. A transfer under arrangements made before 5 February 2026, with art 46(2) or (3) safeguards, is treated as safeguarded if, made just before that day, it would have met the old art 46(1) condition on rights and remedies and the old art 44 rule that protection must not be undermined: Data (Use and Access) Act 2025, Sch 9, para 27. This is in addition to art 46(1A).",
+      "sources": [
+        {
+          "cite": "Data (Use and Access) Act 2025, Sch 9, para 27",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/schedule/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 46(1A)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/chapter/V",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "transfers-eu-adequacy-uk-2031",
+      "type": "card",
+      "topic": "transfers",
+      "level": 1,
+      "q": "Until when can EU exporters rely on the European Commission's GDPR adequacy decision for the United Kingdom?",
+      "a": "Until 27 December 2031, unless extended. Implementing Decision (EU) 2025/2574 of 19 December 2025 replaced art 4 of Implementing Decision (EU) 2021/1772 with that expiry date, and repealed art 1(2), which had excluded data transferred for United Kingdom immigration control: Decision 2025/2574, arts 1 and 2.",
+      "tip": "The 2021 decision had first been extended by six months, to 27 December 2025, by Implementing Decision (EU) 2025/1226, while the UK reforms passed: Decision 2025/2574, recital 5.",
+      "tags": [
+        "live",
+        "cippe",
+        "deal-support"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Commission Implementing Decision (EU) 2025/2574 of 19 December 2025 amending Implementing Decision (EU) 2021/1772, recital 5 and arts 1 and 2",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2025/2574/oj/eng",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "transfers-mcq-who-applies-test",
+      "type": "mcq",
+      "topic": "transfers",
+      "level": 2,
+      "q": "A UK controller sends customer data to a processor in a country with no UK approval regulations, relying on the IDTA. Who must consider whether the data protection test is met?",
+      "options": [
+        "The Secretary of State, by approving the transfer before it is made",
+        "The controller itself, acting reasonably and proportionately in the circumstances of the transfer",
+        "The Information Commission, which must authorise each IDTA",
+        "No one: an unamended IDTA is enough on its own"
+      ],
+      "answer": 1,
+      "explain": "A transfer is subject to appropriate safeguards only if safeguards are in place and the controller or processor, acting reasonably and proportionately, considers the test met: UK GDPR, art 46(1A)(a). What is reasonable depends on all the circumstances, including the nature and volume of the data: art 46(7). Section 119A clauses need no specific authorisation: art 46(2)(d).",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 46(1A), (2)(d) and (7)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/chapter/V",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Completing a transfer risk assessment\" (guidance), latest updates (15 January 2026)",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/completing-a-transfer-risk-assessment/",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "transfers-scenario-target-due-diligence",
+      "type": "scenario",
+      "topic": "transfers",
+      "level": 2,
+      "q": "In due diligence on a UK software target, the data room shows: HR data sent to a group company in New Zealand; product telemetry hosted by a US vendor; a support centre in a third country under an IDTA signed in 2023; and EU customers sending data to the target. What should the transfers review cover?",
+      "points": [
+        "New Zealand: transfers are treated as approved, as New Zealand had a pre-2021 EU adequacy decision listed in Data Protection Act 2018, Sch 21, para 5(2)(k).",
+        "US vendor: approved only if on the Data Privacy Framework List in the UK Extension and bound by the Principles: SI 2023/1028, reg 3(2); 2025 Act, Sch 9, para 26.",
+        "Support centre: check the 2023 IDTA. Pre-5 February 2026 arrangements remain safeguarded if they met the old rules: Data (Use and Access) Act 2025, Sch 9, para 27.",
+        "New safeguarded transfers need the exporter to consider, reasonably and proportionately, that protection is not materially lower: UK GDPR, art 46(1A) and (6).",
+        "Processor contracts must make transfers subject to the controller's documented instructions: art 28(3)(a).",
+        "EU inflows rely on the EU adequacy decision for the UK, which expires on 27 December 2031: Implementing Decision (EU) 2025/2574, art 2.",
+        "Exposure: transfer breaches fall in the higher fine band, up to £17,500,000 or 4% of turnover: art 83(5)(c)."
+      ],
+      "a": "Map each flow to an art 44A route. New Zealand is covered by carried-forward adequacy. The US vendor is covered only if certified to the UK Extension; otherwise an IDTA or Addendum and an assessment are needed. The 2023 IDTA is likely grandfathered under Sch 9, para 27, but any new arrangement needs the art 46(1A) assessment. Confirm processor terms cover transfers, note the 2031 EU expiry, and address any past non-compliance in the transaction documents, given the art 83(5)(c) fine band.",
+      "tags": [
+        "live",
+        "deal-support"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Data Protection Act 2018, Sch 21, paras 4(1) and 5(1)(a), (e) and (2)(k)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/21",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection (Adequacy) (United States of America) Regulations 2023 (SI 2023/1028), reg 3",
+          "url": "https://www.legislation.gov.uk/uksi/2023/1028/regulation/3/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, Sch 9, para 26",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/schedule/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, Sch 9, para 27",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/schedule/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 46(1A) and (6)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/chapter/V",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 28(3)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "Commission Implementing Decision (EU) 2025/2574 of 19 December 2025 amending Implementing Decision (EU) 2021/1772, recital 5 and arts 1 and 2",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2025/2574/oj/eng",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 83(5)(c)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "transfers-interview-us-india",
+      "type": "interview",
+      "topic": "transfers",
+      "level": 3,
+      "q": "A UK SaaS company uses a US hosting provider and an Indian support team. How do you make the transfers lawful today?",
+      "testing": "Whether you can apply the transfer rules as they stand after the 2025 Act step by step, including the data bridge, the exporter's own assessment and the limits of the derogations.",
+      "points": [
+        "Map the flows: who sends what to whom. The rules bind processors as well as controllers: UK GDPR, art 44A(1).",
+        "US hosting: the data bridge approves transfers only to organisations on the Data Privacy Framework List in the UK Extension: SI 2023/1028, reg 3(2); 2025 Act, Sch 9, para 26.",
+        "India: check the Secretary of State's published list of approved countries: art 45C(4). Absent approval, use safeguards.",
+        "Safeguards: the IDTA or the Addendum to the EU clauses, issued under Data Protection Act 2018, s 119A: art 46(2)(d).",
+        "With safeguards, the exporter must consider, reasonably and proportionately, that protection is not materially lower, scaled to the nature and volume of data: art 46(1A), (6) and (7).",
+        "Derogations such as explicit consent or contract necessity are narrow and not a basis for routine hosting or support: art 49(1).",
+        "Processor contracts must put transfers under documented instructions: art 28(3)(a). Watch for the updated IDTA and Addendum planned for 2026."
+      ],
+      "a": "Work through art 44A: approval, then safeguards, then derogations. Use the data bridge if the US host is certified; otherwise IDTA or Addendum plus a documented assessment. For India, confirm approval status, then safeguards and assessment. Keep derogations for exceptions and track the 2026 IDTA update.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, arts 44A(1), 45C(4), 46(1A), (2)(d), (6) and (7), and 49(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/chapter/V",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection (Adequacy) (United States of America) Regulations 2023 (SI 2023/1028), reg 3",
+          "url": "https://www.legislation.gov.uk/uksi/2023/1028/regulation/3/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025, Sch 9, para 26",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/schedule/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 119A(1) and (5)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/119A",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 28(3)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"What are standard data protection clauses (the UK IDTA and the Addendum)?\" (guidance), final question",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/appropriate-safeguards/what-are-standard-data-protection-clauses-the-uk-idta-and-the-addendum/",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "pecr-brief",
+      "type": "note",
+      "topic": "pecr",
+      "level": 1,
+      "q": "PECR: marketing and cookies: the brief",
+      "points": [
+        "**Storage and access**: a person must not store information, or gain access to information stored, in a subscriber's or user's terminal equipment, subject to Sch A1. This includes instigating it and collecting information the device automatically emits: PECR reg 6, substituted from 5 February 2026.",
+        "**Consent** is the main gateway: clear and comprehensive information about the purpose, and consent, which may be signified by browser settings or another application: Sch A1 para 2.",
+        "**No consent needed** for transmission of a communication (para 3) or storage strictly necessary for a service the user requested (para 4). Analytics to improve a service or website (para 5) and website appearance (para 6) need information and a free means to object instead.",
+        "**Marketing email** to individual subscribers needs prior consent: reg 22(2). The soft opt-in in reg 22(3) and, from 5 February 2026, a charity soft opt-in in reg 22(3A) are the exceptions.",
+        "Consent is judged objectively: the controller proves a clear affirmative indication that was freely given, specific, informed and unambiguous, not the individual's state of mind: RTM v Bonne Terre Ltd [2026] EWCA Civ 488 (Court of Appeal) at [9].",
+        "**Enforcement**: reg 31 and Sch 1 apply the Data Protection Act 2018 enforcement powers, exercised by the Information Commission from 30 September 2026. Breach of regs 5, 6, 19 to 23 and others now carries the higher maximum: £17.5 million or 4% of worldwide turnover.",
+        "Where a body breaches any of regs 19 to 24 (calls, faxes, email marketing), a penalty notice may also be given to an officer whose consent, connivance or neglect caused the failure: Sch 1 para 15, modifying s 155."
+      ],
+      "sources": [
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), reg 6",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), Sch A1 paras 2 to 7",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), reg 22",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22",
+          "kind": "primary"
+        },
+        {
+          "cite": "RTM v Bonne Terre Ltd [2026] EWCA Civ 488 (Court of Appeal) at [9]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/488",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), reg 31",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/31",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), Sch 1 paras 15 and 18",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/regulation/2",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13"
+    },
+    {
+      "id": "pecr-reg22-soft-opt-in",
+      "type": "card",
+      "topic": "pecr",
+      "level": 1,
+      "q": "When may a business send marketing emails to an individual subscriber without the recipient's prior consent?",
+      "a": "Under the **soft opt-in**: the sender obtained the details in the course of a sale or negotiations for a sale to the recipient, the marketing is for its own similar products and services, and the recipient was given a simple, free means of refusing at collection and in every later message: PECR reg 22(3). Apart from that and the charity rule in reg 22(3A), prior consent is required: reg 22(2).",
+      "nz": "The Unsolicited Electronic Messages Act 2007 (NZ) has no soft opt-in as such. Its consent includes express consent, consent reasonably inferred from conduct and business relationships, and deemed consent where a business address is conspicuously published: s 4. The sender bears the onus of proving consent: s 9(3).",
+      "tip": "From 5 February 2026 a charity has its own soft opt-in for supporters and people who expressed interest in its purposes: reg 22(3A).",
+      "tags": [
+        "nz-contrast",
+        "cippe"
+      ],
+      "sources": [
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), reg 22(2), (3) and (3A)",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unsolicited Electronic Messages Act 2007 (NZ), s 4 (definition of consented to receiving)",
+          "url": "https://www.legislation.govt.nz/act/public/2007/7/en/latest/DLM405141",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unsolicited Electronic Messages Act 2007 (NZ), s 9",
+          "url": "https://www.legislation.govt.nz/act/public/2007/7/en/latest/DLM405205",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "pecr-cookies-analytics-exception",
+      "type": "card",
+      "topic": "pecr",
+      "level": 2,
+      "q": "Since 5 February 2026, when may a website operator set analytics cookies without the user's consent?",
+      "a": "Where the sole purpose is to collect information for statistical purposes about how the service or website is used, with a view to improving it; the information is not shared except with someone helping make those improvements; the user gets clear and comprehensive information about the purpose; and the user is given a simple, free means of objecting and does not object: PECR Sch A1 para 5(1).",
+      "tip": "The exception is an objection model, not a free pass: the notice and the means to object are conditions. Advertising cookies still need consent under para 2.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), Sch A1 paras 2 and 5",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), reg 2(w) and (z13)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/regulation/2",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "pecr-consent-objective-test",
+      "type": "mcq",
+      "topic": "pecr",
+      "level": 2,
+      "q": "A gambling operator relies on a customer's ticked opt-in box as consent to cookies and marketing emails. The customer later proves he was a problem gambler who never read the notices. Following the Court of Appeal in 2026, how is consent assessed?",
+      "options": [
+        "Subjectively: consent fails if the individual did not actually understand and want the processing",
+        "Objectively: the controller must show a clear affirmative indication that was freely given, specific, informed and unambiguous, without proving the individual's state of mind",
+        "By a three-strand test of subjective consent, autonomous choice and minimum evidence",
+        "Objectively, but consent is always invalid in the gambling sector because of the imbalance of power"
+      ],
+      "answer": 1,
+      "explain": "In RTM v Bonne Terre Ltd [2026] EWCA Civ 488 at [9] the Court of Appeal held each element of consent is objective; the controller need not prove what was in the individual's mind, and vulnerability is not relevant to that. It overturned the High Court's three-strand test and remitted the case: [96].",
+      "sources": [
+        {
+          "cite": "RTM v Bonne Terre Ltd [2026] EWCA Civ 488 (Court of Appeal) at [6], [9] and [96]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/488",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13"
+    },
+    {
+      "id": "enforcement-brief",
+      "type": "note",
+      "topic": "enforcement",
+      "level": 1,
+      "q": "Enforcement and claims: the brief",
+      "points": [
+        "**Regulator**: the office of Information Commissioner was abolished on 30 September 2026 and its functions moved to the **Information Commission**, a body corporate: Data (Use and Access) Act 2025, s 118; Data Protection Act 2018 (DPA 2018), s 114A; SI 2026/1015, reg 2.",
+        "**Investigation**: information notices (s 142), assessment notices allowing inspection of premises and documents (s 146) and, from 5 February 2026, **interview notices** requiring a controller's current or former staff or managers to attend and answer questions: s 148A.",
+        "**Enforcement notices** require steps to be taken or stopped: s 149. **Penalty notices** require payment of a sum in sterling; for UK GDPR matters the factors in art 83(1) and (2) apply: s 155(1) and (2).",
+        "**Maxima**: £17.5 million or 4% of worldwide turnover for breach of the principles, lawful basis, consent, special category data, data subject rights and transfers (art 83(5)); £8.7 million or 2% for arts 8, 11 and 25 to 39 (art 83(4)); DPA 2018, s 157.",
+        "**Appeals** against information, assessment, interview, enforcement and penalty notices, and against a penalty's amount, go to the Tribunal: s 162.",
+        "**Recent penalties**: Capita, £14 million combined after a 2023 cyber attack (15 October 2025); Reddit, £14,472,500 for children's data failures (23 February 2026, appeal withdrawn December 2026); South Staffordshire, £963,900 for security failures (7 May 2026).",
+        "Under the 1998 Act, the security duty covers data that are personal data from the controller's perspective, even if a hacker could not identify anyone: DSG Retail Ltd v Information Commissioner [2026] EWCA Civ 140 (Court of Appeal) at [59].",
+        "**Compensation**: any person suffering material or non-material damage from an infringement may claim (UK GDPR art 82(1)); distress counts (DPA 2018, s 168(1)). There is no threshold of seriousness: Farley v Paymaster (1836) Ltd [2025] EWCA Civ 1117 at [6], now before the Supreme Court."
+      ],
+      "sources": [
+        {
+          "cite": "Data (Use and Access) Act 2025, s 118",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/18/section/118",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 114A",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/114A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 9 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/1015), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1015/regulation/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 142(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/142",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 146(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/146",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 148A",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/148A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 149(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/149",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 155(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/155",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 83(4) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 162(1) and (3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/162",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, Capita plc (monetary penalty, 15 October 2025)",
+          "url": "https://ico.org.uk/action-weve-taken/enforcement/2025/10/capita-plc/",
+          "kind": "official"
+        },
+        {
+          "cite": "ICO, Reddit, Inc. (monetary penalty, 23 February 2026)",
+          "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/02/reddit-inc/",
+          "kind": "official"
+        },
+        {
+          "cite": "ICO, \"Reddit withdraws appeal and accepts £14.47m fine for children's privacy failures\" (news, 4 December 2026)",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/",
+          "kind": "official"
+        },
+        {
+          "cite": "ICO, South Staffordshire Plc and South Staffordshire Water Plc (monetary penalty, 7 May 2026)",
+          "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/05/south-staffordshire-plc-and-south-staffordshire-water-plc/",
+          "kind": "official"
+        },
+        {
+          "cite": "DSG Retail Ltd v Information Commissioner [2026] EWCA Civ 140 (Court of Appeal) at [59]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/140",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 82(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/82",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 168(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/168",
+          "kind": "primary"
+        },
+        {
+          "cite": "Farley v Paymaster (1836) Ltd [2025] EWCA Civ 1117 (Court of Appeal) at [6]",
+          "url": "https://www.judiciary.uk/wp-content/uploads/2025/08/Farley-and-others-v-Paymaster-trading-as-Equiniti.pdf",
+          "kind": "primary"
+        },
+        {
+          "cite": "Supreme Court, case page UKSC/2025/0185 (Farley v Paymaster), status Awaiting Judgment",
+          "url": "https://www.supremecourt.uk/cases/uksc-2025-0185",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13"
+    },
+    {
+      "id": "enforcement-penalty-maxima",
+      "type": "card",
+      "topic": "enforcement",
+      "level": 1,
+      "q": "What are the two maximum penalties for infringing the UK GDPR, and which infringements attract the higher one?",
+      "a": "The **higher maximum** is £17.5 million or 4% of an undertaking's total worldwide annual turnover for the preceding financial year, whichever is higher. It covers the principles, lawful basis, consent, special category data (arts 5, 6, 7, 9), data subject rights and transfers: art 83(5). The **standard maximum**, £8.7 million or 2%, covers arts 8, 11 and 25 to 39: art 83(4); DPA 2018, s 157(5) and (6).",
+      "nz": "The Privacy Act 2020 (NZ) has no administrative fines of this kind. Its offences, such as obstructing the Commissioner or failing to comply with a lawful requirement, carry a fine not exceeding $10,000 on conviction: s 212.",
+      "tags": [
+        "nz-contrast",
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 83(4) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157(1), (5) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 212",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23701",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "enforcement-dsg-security-duty",
+      "type": "card",
+      "topic": "enforcement",
+      "level": 3,
+      "q": "Does a controller's security duty extend to stolen data from which the hacker cannot identify anyone?",
+      "a": "Yes. The security duty is owed for all data that are personal data from the **controller's** perspective, so it covers data relating to an individual identifiable to the controller even if not to the third party: DSG Retail Ltd v Information Commissioner [2026] EWCA Civ 140 (Court of Appeal) at [37] and [59]. The case was decided under the 1998 Act and remitted to the First-tier Tribunal: [8].",
+      "tip": "The proceedings later ended by agreement, with DSG paying £200,000 of the penalty (ICO update, 7 October 2026).",
+      "tags": [
+        "deal-support",
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "DSG Retail Ltd v Information Commissioner [2026] EWCA Civ 140 (Court of Appeal) at [8], [37] and [59]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/140",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"ICO wins Court of Appeal case in DSG Retail ruling\" (news, 19 February 2026, updated 7 October 2026)",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/02/ico-wins-court-of-appeal-case-in-dsg-retail-ruling/",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "enforcement-farley-no-threshold",
+      "type": "mcq",
+      "topic": "enforcement",
+      "level": 2,
+      "q": "Pension statements are posted to out-of-date addresses. Recipients sue under UK GDPR art 82 for fear that their data will be misused. According to the Court of Appeal in Farley v Paymaster (1836) Ltd (2025), which statement is correct?",
+      "options": [
+        "The claims fail unless the damage crosses a threshold of seriousness",
+        "Each claimant must plead distress, or the claim cannot proceed",
+        "There is no threshold of seriousness, but fear of misuse is compensable only if it is well-founded, which is decided case by case",
+        "Compensation is available only for material damage such as financial loss"
+      ],
+      "answer": 2,
+      "explain": "The Court of Appeal held there is no threshold of seriousness and distress is not an essential ingredient, but fears of third-party misuse must be well-founded to count as non-material damage: [2025] EWCA Civ 1117 at [6]. Non-material damage is recoverable: art 82(1). A Supreme Court appeal was heard in October 2026; judgment is awaited.",
+      "nz": "Under the Privacy Act 2020 (NZ) a breach of an IPP (other than a refusal of an access or correction request) is an interference with privacy only if it causes or may cause harm, such as loss or significant humiliation: s 69(2)(b). The Human Rights Review Tribunal may then award damages: s 103.",
+      "tags": [
+        "live",
+        "nz-contrast"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Farley v Paymaster (1836) Ltd [2025] EWCA Civ 1117 (Court of Appeal) at [6]",
+          "url": "https://www.judiciary.uk/wp-content/uploads/2025/08/Farley-and-others-v-Paymaster-trading-as-Equiniti.pdf",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 82(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/82",
+          "kind": "primary"
+        },
+        {
+          "cite": "Supreme Court, case page UKSC/2025/0185 (Farley v Paymaster), status Awaiting Judgment",
+          "url": "https://www.supremecourt.uk/cases/uksc-2025-0185",
+          "kind": "official"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 69",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23442",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 103",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23478",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ai-brief",
+      "type": "note",
+      "topic": "ai",
+      "level": 1,
+      "q": "AI and automated decisions: the brief",
+      "points": [
+        "There is no general UK AI statute. A title search of legislation.gov.uk for \"artificial intelligence\" shows only a 1985 EU decision and the 2026 code of practice regulations, so AI is regulated mainly through the UK GDPR and the Data Protection Act 2018.",
+        "**Automated decisions** (arts 22A to 22D, replacing art 22 fully from 5 February 2026): a decision is solely automated if there is no **meaningful human involvement**, and significant if it has a legal or similarly significant effect: art 22A(1).",
+        "Solely automated significant decisions are restricted only where they use special category data (explicit consent, or contract or law plus art 9(2)(g)) or rely on recognised legitimate interests: art 22B. Otherwise they are allowed with safeguards.",
+        "**Safeguards** for any solely automated significant decision: information about it, and the ability to make representations, obtain human intervention and contest it: art 22C(2).",
+        "**Training data**: the regulator's view is that legitimate interests is realistically the only lawful basis for training generative AI on web-scraped data, and only if the three-part test, including necessity, is passed (generative AI consultation response).",
+        "**Reuse** of data collected for one purpose to train a model must be compatible with the original purpose, weighing the link, context, nature of the data, consequences and safeguards: art 8A(2).",
+        "**Code of practice**: the regulator must prepare a code on developing and using AI and on automated decision-making, including children's data: SI 2026/425, reg 2 (in force 12 May 2026). In October 2026 it was still described as forthcoming.",
+        "**Reach**: \"behavioural monitoring\" in art 3(2)(b) is read broadly and covers a foreign facial recognition provider whose processing is related to clients' monitoring: Clearview [2025] UKUT 319 (AAC). The Court of Appeal heard Clearview's appeal in October 2026."
+      ],
+      "sources": [
+        {
+          "cite": "legislation.gov.uk, title search \"artificial intelligence\"",
+          "url": "https://www.legislation.gov.uk/all?title=artificial%20intelligence",
+          "kind": "official"
+        },
+        {
+          "cite": "UK GDPR, art 22A",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22A",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 22B",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22B",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 22C",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22C",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), reg 2(j)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/regulation/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Information Commissioner's Office response to the consultation series on generative AI\", section \"The lawful basis for web scraping to train generative AI models\"",
+          "url": "https://ico.org.uk/about-the-ico/what-we-do/our-work-on-artificial-intelligence/response-to-the-consultation-series-on-generative-ai/the-lawful-basis-for-web-scraping-to-train-generative-ai-models/",
+          "kind": "official"
+        },
+        {
+          "cite": "UK GDPR, art 8A",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/8A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018 (Code of Practice on Artificial Intelligence and Automated Decision-Making) Regulations 2026 (SI 2026/425), regs 1 and 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/425/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"ICO secures changes from leading AI developers as scrutiny extends to AI agents\" (news, 8 October 2026)",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/10/ico-secures-changes-from-leading-ai-developers-as-scrutiny-extends-to-ai-agents/",
+          "kind": "official"
+        },
+        {
+          "cite": "Information Commissioner v Clearview AI Inc [2025] UKUT 319 (AAC) (Upper Tribunal), headnote holdings (2) and (3)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ukut/aac/2025/319",
+          "kind": "primary"
+        },
+        {
+          "cite": "Judiciary, Court of Appeal live hearings, \"Clearview AI Inc v The Information Commissioner\" (19 to 21 October 2026)",
+          "url": "https://www.judiciary.uk/live-hearings/clearview-ai-inc-appellant-v-the-information-commissioner-respondent/",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13"
+    },
+    {
+      "id": "ai-meaningful-human-involvement",
+      "type": "card",
+      "topic": "ai",
+      "level": 1,
+      "q": "Under the UK GDPR as amended in 2026, when is a decision \"based solely on automated processing\", and what must be considered in deciding that?",
+      "a": "A decision is based solely on automated processing if there is no **meaningful human involvement** in taking it: art 22A(1)(a). In judging whether human involvement is meaningful, a person must consider, among other things, the extent to which the decision is reached by means of profiling: art 22A(2). A token human sign-off over an automated output is therefore unlikely to take a decision outside arts 22B and 22C.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 22A",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), reg 2(j)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/regulation/2",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ai-scenario-recruitment-screening",
+      "type": "scenario",
+      "topic": "ai",
+      "level": 2,
+      "q": "A UK recruitment business plans to license an AI tool that scores applicants from CVs and video interviews and automatically rejects the lowest-scoring 70% without any person reviewing them. The client asks whether it can go live. What issues arise?",
+      "points": [
+        "Rejection of a job application is likely a significant decision, and with no meaningful human involvement it is solely automated: art 22A(1).",
+        "If the score uses special category data (for example health inferred from video), it is barred unless explicit consent, or contract or law plus art 9(2)(g): art 22B(1) to (3).",
+        "The client cannot rely on recognised legitimate interests for the processing behind such a decision: art 22B(4).",
+        "Safeguards are mandatory: tell applicants about the decision, and let them make representations, obtain human intervention and contest it: art 22C(2).",
+        "A DPIA is required before processing for systematic automated evaluation on which significant decisions are based: art 35(1) and (3)(a).",
+        "The regulator must issue a statutory code covering AI and automated decision-making, so watch for it: SI 2026/425, reg 2."
+      ],
+      "a": "The tool makes solely automated significant decisions (art 22A). They are lawful under the 2026 regime only with the art 22C safeguards in place: notice, representations, human intervention and a route to contest. If any special category data feeds the score, art 22B(1) to (3) limits the basis to explicit consent or contract or law with art 9(2)(g), and art 22B(4) rules out recognised legitimate interests. A DPIA must come first (art 35(3)(a)). In practice, adding genuine human review of rejections, or removing special category inputs, reduces the risk most.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 22A",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22A",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 22B",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22B",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 22C",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22C",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 35(1) and (3)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018 (Code of Practice on Artificial Intelligence and Automated Decision-Making) Regulations 2026 (SI 2026/425), regs 1 and 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/425/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ai-interview-fine-tuning-transcripts",
+      "type": "interview",
+      "topic": "ai",
+      "level": 2,
+      "q": "A client wants to fine-tune a model on its customer support transcripts. What are the data protection issues?",
+      "testing": "Whether you can move from lawful basis to purpose limitation, transparency, special category data, risk assessment and rights, using the current UK GDPR.",
+      "points": [
+        "Purpose limitation: is training compatible with the original support purpose? Weigh the link, context, nature of data, consequences and safeguards such as pseudonymisation: art 8A(2).",
+        "Lawful basis: likely legitimate interests, as the regulator found for web-scraped training data, so run and record the three-part test (purpose, necessity, balancing): art 6(1)(f).",
+        "Transparency: customers must be told their data is used for model training and how to exercise rights, including objection: arts 13 and 14 (regulator's generative AI expectations).",
+        "Transcripts often contain health or other special category data: find it, remove it or identify an art 9 condition before training.",
+        "A DPIA is required where processing using new technologies is likely to result in high risk: art 35(1).",
+        "Check the vendor's role (processor or controller) and contract terms on reuse of the client's data, and minimise and pseudonymise before training."
+      ],
+      "a": "Start with purpose: is fine-tuning compatible with why the transcripts were collected (art 8A)? Then lawful basis, usually legitimate interests with a documented three-part test. Update privacy information and offer a way to object. Screen out special category data. Carry out a DPIA. Settle the vendor's role and contract terms, and minimise or pseudonymise the training set.",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 8A(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/8A",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 6(1)(f)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Information Commissioner's Office response to the consultation series on generative AI\", section \"The lawful basis for web scraping to train generative AI models\"",
+          "url": "https://ico.org.uk/about-the-ico/what-we-do/our-work-on-artificial-intelligence/response-to-the-consultation-series-on-generative-ai/the-lawful-basis-for-web-scraping-to-train-generative-ai-models/",
+          "kind": "official"
+        },
+        {
+          "cite": "ICO, \"Building trust and transparency into generative AI development\", section \"Data protection challenges and our expectations\" (transparency)",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/building-trust-and-transparency-into-generative-ai-development-our-work-to-create-regulatory-certainty/data-protection-challenges-and-our-expectations",
+          "kind": "official"
+        },
+        {
+          "cite": "UK GDPR, art 35(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "eu-brief",
+      "type": "note",
+      "topic": "eu",
+      "level": 1,
+      "q": "EU law compared: the brief",
+      "points": [
+        "**Lawful basis**: since 5 February 2026 the UK has a seventh basis, **recognised legitimate interests** (art 6(1)(ea)), limited to the conditions in Annex 1 with no balancing test. The EU GDPR keeps six bases: EU GDPR art 6(1).",
+        "**Automated decisions**: the EU bars solely automated decisions with legal or similar effects save for contract, law or explicit consent (EU art 22(1) and (2)). The UK permits them with safeguards, restricting only special category data and recognised legitimate interests (UK arts 22B and 22C).",
+        "**Transfers**: the UK test is whether protection is **not materially lower** than UK law (UK art 45B(1)); the EU looks for protection **essentially equivalent** to that in the Union (EU recital 104).",
+        "**Cookies**: the ePrivacy Directive allows only transmission and strictly necessary exceptions to consent (art 5(3)); the UK adds analytics, website appearance and emergency location exceptions (PECR Sch A1 paras 5 to 7).",
+        "**Fines and complaints**: EU maxima are EUR 20 million or 4% and EUR 10 million or 2% (EU art 83(4) and (5)); the UK uses £17.5 million and £8.7 million. UK controllers must handle complaints and acknowledge them within 30 days: DPA 2018, s 164A.",
+        "**One-stop-shop**: in the EU the authority of the main establishment leads on cross-border processing (EU art 56(1)); new procedural rules apply from 2 April 2027: Regulation (EU) 2025/2518, art 37(2). The UK has no part in it.",
+        "**Case law**: UK courts are not bound by Court of Justice decisions made on or after IP completion day, but may have regard to them: European Union (Withdrawal) Act 2018, s 6(1) and (2).",
+        "**Reform**: the AI Act omnibus, Regulation (EU) 2026/1744, delays high-risk rules to 2 December 2027 and 2 August 2028. The Digital Omnibus on the GDPR and cookies, tabled 19 November 2025, was still in negotiation in November 2026."
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 6(1)(ea) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 6(1)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 22(1) and (2)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, arts 22B and 22C",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22B",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 45B(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/45B",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), recital 104",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "Directive 2002/58/EC (ePrivacy Directive), art 5(3), consolidated text",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002L0058-20091219",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), Sch A1",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 83(4) and (5)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 164A",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/164A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 56(1)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2025/2518 (GDPR procedural rules), arts 36 and 37",
+          "url": "https://eur-lex.europa.eu/eli/reg/2025/2518/oj/eng",
+          "kind": "primary"
+        },
+        {
+          "cite": "European Union (Withdrawal) Act 2018, s 6(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/16/section/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2026/1744 of 8 July 2026 (Digital Omnibus on AI), OJ L 24 July 2026, replacing point (c) of art 113 of Regulation (EU) 2024/1689",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "European Parliament, Legislative Train, \"Digital Omnibus on AI\" (updated 20 November 2026)",
+          "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai",
+          "kind": "official"
+        },
+        {
+          "cite": "European Parliament, Legislative Train, \"The Digital Omnibus Regulation Proposal\" (updated 20 November 2026)",
+          "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "tags": [
+        "live",
+        "cippe"
+      ],
+      "asAt": "2026-12-13"
+    },
+    {
+      "id": "eu-adm-contrast",
+      "type": "card",
+      "topic": "eu",
+      "level": 2,
+      "q": "How does the EU GDPR's rule on solely automated decisions differ from the UK rule in force since 5 February 2026?",
+      "a": "The EU GDPR gives a right not to be subject to a solely automated decision with legal or similarly significant effects unless it is necessary for a contract, authorised by law or based on explicit consent: EU art 22(1) and (2). The UK permits such decisions generally, subject to safeguards (UK art 22C), and restricts them only where special category data or recognised legitimate interests are involved: UK art 22B.",
+      "tip": "Where one process serves both markets, test it against EU art 22 first, then check that the UK art 22C safeguards are in place.",
+      "tags": [
+        "cippe",
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 22(1) and (2)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 22B",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22B",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 22C",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22C",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/82), reg 2(j)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/82/regulation/2",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "eu-omnibus-status",
+      "type": "card",
+      "topic": "eu",
+      "level": 3,
+      "q": "As at December 2026, what is the status of the EU's Digital Omnibus reforms to the GDPR, the cookie rule and the AI Act?",
+      "a": "The **AI omnibus** is law: Regulation (EU) 2026/1744 was published on 24 July 2026 and fixes the delayed high-risk dates at 2 December 2027 (stand-alone) and 2 August 2028 (embedded in products). The **Digital Omnibus** on the GDPR and cookies, tabled on 19 November 2025, is still in negotiation: the Council adopted its mandate on 21 October 2026, and Parliament's tracker still listed it as tabled on 20 November 2026.",
+      "tags": [
+        "live",
+        "cippe"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Regulation (EU) 2026/1744 of 8 July 2026 (Digital Omnibus on AI), OJ L 24 July 2026, replacing point (c) of art 113 of Regulation (EU) 2024/1689",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "European Parliament, Legislative Train, \"Digital Omnibus on AI\" (updated 20 November 2026)",
+          "url": "https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai",
+          "kind": "official"
+        },
+        {
+          "cite": "European Parliament, Legislative Train, \"The Digital Omnibus Regulation Proposal\" (updated 20 November 2026)",
+          "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "eu-interview-selling-into-eu",
+      "type": "interview",
+      "topic": "eu",
+      "level": 2,
+      "q": "A UK company with no EU establishment also sells to customers in Germany and France. What does it have to do twice?",
+      "testing": "Whether you know that the EU GDPR applies alongside the UK GDPR, and where the two regimes now differ in practice.",
+      "points": [
+        "The EU GDPR applies to processing related to offering goods or services to people in the EU, even without an EU establishment: EU art 3(2)(a).",
+        "It must appoint a representative in a member state where those customers are, unless an exemption applies: EU art 27(1) to (3).",
+        "Without an EU main establishment it cannot use the one-stop-shop (EU art 56(1)), so it may face each national authority.",
+        "Cookie consent follows each member state's ePrivacy law, with only the transmission and strictly necessary exceptions: ePrivacy Directive art 5(3).",
+        "Automated decisions must meet EU art 22, not only the UK safeguards in arts 22B and 22C.",
+        "Lawful basis analysis cannot rely on UK recognised legitimate interests, which the EU GDPR lacks: EU art 6(1)."
+      ],
+      "a": "Map EU exposure under art 3(2), appoint an EU representative under art 27, and expect to deal with several authorities. Then run a divergence check: EU cookie rules, EU art 22 for automated decisions, and EU lawful bases without recognised legitimate interests. One set of records can often serve both regimes, but notices and cookie banners may need EU versions.",
+      "sources": [
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 3(2)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 27(1) to (3)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 56(1)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "Directive 2002/58/EC (ePrivacy Directive), art 5(3), consolidated text",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002L0058-20091219",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 22",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "Regulation (EU) 2016/679 (EU GDPR), art 6(1)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, arts 22B and 22C",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/22C",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "nz-brief",
+      "type": "note",
+      "topic": "nz",
+      "level": 1,
+      "q": "The Privacy Act 2020 compared: the brief",
+      "points": [
+        "Reach: the New Zealand Act applies to New Zealand agencies wherever they act and to overseas agencies doing business there: s 4(1) to (3). The UK GDPR reaches non-UK businesses offering goods or services to, or monitoring, people in the UK: art 3(2).",
+        "No lawful bases in New Zealand: the information privacy principles govern collection, use and disclosure (s 22). In the UK, processing is lawful only if an art 6(1) basis applies.",
+        "No controller and processor split in New Zealand: information held for another agency is treated as held by that agency: s 11(2). The UK requires a contract with the art 28(3) terms.",
+        "New IPP 3A requires notice to individuals when information is collected from someone else, but not for information collected before 1 May 2026: s 22, IPP 3A; s 25A.",
+        "Breach: New Zealand notifies the Commissioner as soon as practicable for breaches likely to cause **serious harm**: ss 112 and 114. The UK notifies within 72 hours where feasible unless a breach is unlikely to result in a risk: art 33(1).",
+        "Penalties: New Zealand offences carry fines up to $10,000: ss 118 and 212. UK fines reach £17,500,000 or 4% of worldwide turnover: Data Protection Act 2018, s 157(5).",
+        "Access requests: New Zealand responds within 20 working days: s 44(1). The UK requires action without undue delay and before the end of the applicable time period in art 12A: art 12(3).",
+        "Overseas disclosure: IPP 12 relies on the discloser's reasonable belief in comparable safeguards. The UK requires approval regulations, art 46 safeguards or a derogation: art 44A."
+      ],
+      "sources": [
+        {
+          "cite": "Privacy Act 2020 (NZ), s 4(1) to (3)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS300952",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 3(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 22, IPPs 3A and 12",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/#LMS23342",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 6(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 11(1) to (3)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23318",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 28(3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 25A",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS1595892",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 112(1), definition of notifiable privacy breach",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23502",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 114",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23503",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33(1)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 118(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23508",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 212(1) and (2)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23701",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157(5) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 44(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS153150",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 12(3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/12",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 44A",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/chapter/V",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "nz-penalty-scale",
+      "type": "card",
+      "topic": "nz",
+      "level": 1,
+      "q": "What is the maximum financial penalty for failing to notify a reportable breach in the UK, compared with New Zealand?",
+      "a": "In the UK, breach of the art 33 duty falls within art 83(4)(a): a fine up to £8,700,000 or, for an undertaking, 2% of total worldwide annual turnover if higher: UK GDPR, art 83(4); Data Protection Act 2018, s 157(6). Imposed by the regulator through a penalty notice, with no prosecution needed.",
+      "nz": "In New Zealand, failing without reasonable excuse to notify the Commissioner of a notifiable privacy breach is an offence with a fine on conviction not exceeding $10,000: Privacy Act 2020, s 118(1). A reasonable belief that the breach was not notifiable is a defence: s 118(3).",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 83(4)(a)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157(5) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 118(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23508",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "nz-scenario-nz-saas-uk-customers",
+      "type": "scenario",
+      "topic": "nz",
+      "level": 3,
+      "q": "A New Zealand SaaS business with no UK office signs its first UK customers. It hosts their staff data in New Zealand and uses a US analytics sub-processor. What changes for it under UK law?",
+      "points": [
+        "The UK GDPR can apply to a non-UK controller or processor whose processing relates to offering services to, or monitoring, people in the UK: art 3(2).",
+        "Where art 3(2) applies it must designate a UK representative in writing, unless processing is occasional, low risk and without large-scale special category data: art 27(1) and (2).",
+        "UK customers will require a contract with the art 28(3) terms. New Zealand has no equivalent; it treats the information as held by the customer: Privacy Act 2020, s 11(2).",
+        "Transfers from the UK to New Zealand are treated as approved, because New Zealand's EU adequacy decision is carried forward: Data Protection Act 2018, Sch 21, para 5(2)(k).",
+        "The US sub-processor needs the customer's authorisation and flowed-down terms: art 28(2) and (4). Onward transfers need their own art 44A route.",
+        "Breaches must be reported to each UK customer without undue delay: art 33(2). New Zealand duties continue, applying a serious harm test: ss 4(1)(a) and 114.",
+        "Exposure rises sharply: UK fines reach £17,500,000 or 4% of turnover, against New Zealand offences capped at $10,000: art 83(5); s 212."
+      ],
+      "a": "Check whether art 3(2) catches the business and, if so, appoint a UK representative. Offer an art 28 compliant processing agreement with a sub-processor mechanism and flow-down to the US vendor. Data can flow from the UK to New Zealand under carried-forward adequacy, but the onward US transfer needs its own route. Build a breach process that meets both the UK without-undue-delay duty to customers and the New Zealand serious harm test, and price in UK-scale fines.",
+      "nz": "The Privacy Act 2020 keeps applying to the New Zealand business for everything it does with the information, wherever it is collected or held: s 4(1)(a) and (2).",
+      "tags": [
+        "nz-contrast",
+        "deal-support"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 3(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 27(1) and (2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/27",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 28(2), (3) and (4)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33(2)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 83(5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 44A",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/chapter/V",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, Sch 21, paras 4(1) and 5(1)(a), (e) and (2)(k)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/schedule/21",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 11(1) to (3)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23318",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 4(1) to (3)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS300952",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 114",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23503",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 212(1) and (2)",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23701",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    }
+  ],
+  "sets": [
+    {
+      "id": "cippe",
+      "title": "CIPP/E revision",
+      "note": "The data protection items that also hold under the EU GDPR, and the items on EU law itself.",
+      "include": [
+        {
+          "pack": "data-protection",
+          "tags": [
+            "cippe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "title": "Fast-moving points",
+      "note": "Every item in the three public packs that is tagged as fast-moving. Check each against its source before relying on it.",
+      "include": [
+        {
+          "pack": "deals",
+          "tags": [
+            "live"
+          ]
+        },
+        {
+          "pack": "contracts",
+          "tags": [
+            "live"
+          ]
+        },
+        {
+          "pack": "data-protection",
+          "tags": [
+            "live"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dp-in-deals",
+      "title": "Data protection for deal support",
+      "note": "The data protection items tagged as useful in due diligence, with the data protection topic of the deals pack.",
+      "include": [
+        {
+          "pack": "data-protection",
+          "tags": [
+            "deal-support"
+          ]
+        },
+        {
+          "pack": "deals",
+          "topics": [
+            "data-dd"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -118,7 +118,17 @@
 
     ui.clear(app.main());
     app.actions(null);
-    screen.draw(parts);
+    try {
+      screen.draw(parts);
+    } catch (problem) {
+      // One broken screen must not take the whole app down.
+      app.frame({ title: 'Something went wrong' });
+      app.actions(null);
+      ui.clear(app.main()).appendChild(el('div', { class: 'notice caution' }, [
+        el('p', { text: 'This screen could not be shown (' + (problem && problem.message ? problem.message : 'unknown error') +
+          '). Your data is not affected. Try another screen, or reload the page.' })
+      ]));
+    }
 
     // A new address starts at the top of the page; a redraw of the same one stays put.
     if (hash !== lastHash) {
