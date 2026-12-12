@@ -1,0 +1,2719 @@
+{
+  "format": 1,
+  "id": "deals",
+  "title": "Tech, IP and data in deals",
+  "subtitle": "The technology, IP and data work on M&A, private equity and venture capital deals under English law",
+  "audience": "public",
+  "version": "2026.12.13",
+  "asAt": "2026-12-13",
+  "topics": [
+    {
+      "id": "role",
+      "title": "The team's role on a deal",
+      "summary": "What a specialist technology, IP and data team contributes to a transaction, from due diligence through the deal documents to post-completion recordals."
+    },
+    {
+      "id": "ip-title",
+      "title": "IP ownership and chain of title",
+      "summary": "Who first owns copyright, inventions and designs made by employees, contractors and founders, and how assignments and registrations complete the chain of title."
+    },
+    {
+      "id": "contracts-dd",
+      "title": "Commercial contracts in due diligence",
+      "summary": "What a reviewer checks in a target's key commercial contracts, and the English rules on assignment, consent, receivables, non-competes and insolvency termination that decide whether those contracts survive a deal."
+    },
+    {
+      "id": "data-dd",
+      "title": "Data protection and cyber in due diligence",
+      "summary": "What data protection and cyber diligence looks for, why it matters to price and risk, and the 2025 and 2026 changes to penalties, the regulator and cyber regulation."
+    },
+    {
+      "id": "spa",
+      "title": "The share purchase agreement",
+      "summary": "How warranties, disclosure, limitations, specific indemnities and warranty and indemnity insurance allocate risk in an English share purchase agreement, with the IP, IT and data points a technology team handles."
+    },
+    {
+      "id": "structure",
+      "title": "Share sale or asset sale, and TUPE",
+      "summary": "What moves on a share sale and on an asset sale, and how the TUPE Regulations 2006 carry employees and liabilities across on a business transfer."
+    },
+    {
+      "id": "carve-outs",
+      "title": "Carve-outs and transitional services",
+      "summary": "How a business carved out of a larger group is separated: transitional services from the seller, the split of shared IP, contracts and data, and the data protection roles while the seller still runs systems."
+    },
+    {
+      "id": "pe-vc",
+      "title": "Private equity and venture capital deals",
+      "summary": "The standard documents and market practice on venture capital rounds and private equity exits, and the Companies Act 2006 steps for issuing new investor shares."
+    },
+    {
+      "id": "life-sciences",
+      "title": "Life sciences licensing basics",
+      "summary": "The Patents Act 1977 rules on exclusive licences, sub-licences, co-owners and registration, the research exemptions that matter to medicines, and the 2026 technology transfer block exemption."
+    },
+    {
+      "id": "regulatory",
+      "title": "Investment screening and merger control",
+      "summary": "How the National Security and Investment Act 2021 and the UK merger control rules in the Enterprise Act 2002 affect the timing and conditions of a technology deal."
+    },
+    {
+      "id": "signing",
+      "title": "Signing: deeds, execution and electronic signatures",
+      "summary": "How individuals, English companies and overseas companies execute contracts and deeds, and how electronic and virtual signings fit within those rules."
+    },
+    {
+      "id": "us-uk",
+      "title": "US and UK deal terms compared",
+      "summary": "Where English private M&A practice differs from US practice on price mechanisms, conditions, warranties, disclosure, buyer knowledge, limitations and insurance."
+    }
+  ],
+  "items": [
+    {
+      "id": "role-brief",
+      "type": "note",
+      "topic": "role",
+      "level": 1,
+      "q": "The team's role on a deal: the brief",
+      "points": [
+        "**Ownership diligence** matters because English law gives a contractor the copyright in commissioned work unless an express or implied term says otherwise: Copyright, Designs and Patents Act 1988 (CDPA), s 11; R Griggs Group Ltd v Evans [2005] EWCA Civ 11 at [13].",
+        "**Data diligence**: the regulator's Data Sharing Code says a buyer must consider data sharing as part of due diligence, including what data is transferred, its original purposes and the lawful basis for sharing it.",
+        "**Breach history** is a standard request: a controller must document every personal data breach, its effects and the remedial action taken: UK GDPR, art 33(5).",
+        "**Open source**: in practice, licence problems found in diligence can delay a deal, increase holdbacks or reduce the valuation (Out-Law, 2016).",
+        "**Ancillary documents**: assignments of copyright, patents and registered trade marks must be in writing signed by or on behalf of the assignor: CDPA s 90(3); Patents Act 1977, s 30(6); Trade Marks Act 1994, s 24(3).",
+        "**Post-completion**: the IPO says an owner must notify it of any change in trade mark ownership, including by company merger, using its change of ownership form (TM16P for a partial transfer).",
+        "**Why record promptly**: an unregistered trade mark transaction is ineffective against a person who later acquires a conflicting interest in ignorance of it: Trade Marks Act 1994, s 25(3)(a). The patent rule is similar: Patents Act 1977, s 33(1).",
+        "**Costs**: a new owner or exclusive licensee who does not register within six months may lose costs in infringement proceedings for the gap: Patents Act 1977, s 68; Trade Marks Act 1994, s 25(4)."
+      ],
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "R Griggs Group Ltd v Evans [2005] EWCA Civ 11 (Court of Appeal) at [13], setting out Robin Ray v Classic FM [1998] FSR 622",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Data sharing: a code of practice\", section \"Due diligence when sharing data following mergers and acquisitions\"",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/due-diligence/",
+          "kind": "official"
+        },
+        {
+          "cite": "UK GDPR, art 33(5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"M&A deals imperilled by failure to manage open source software risk, says expert\" (Out-Law news, 14 December 2016)",
+          "url": "https://www.pinsentmasons.com/out-law/news/ma-deals-imperilled-by-failure-to-manage-open-source-software-risk-says-expert",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 30(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/30",
+          "kind": "primary"
+        },
+        {
+          "cite": "Trade Marks Act 1994, s 24(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1994/26/section/24",
+          "kind": "primary"
+        },
+        {
+          "cite": "IPO, \"License, mortgage, transfer, merge and market your trade mark\" (guidance), section \"Transfer ownership of a trade mark\"",
+          "url": "https://www.gov.uk/guidance/license-mortgage-transfer-merge-and-market-your-trade-mark",
+          "kind": "official"
+        },
+        {
+          "cite": "Trade Marks Act 1994, s 25(3) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1994/26/section/25",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 33(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 68",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/68",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "role-tm-recordal",
+      "type": "card",
+      "topic": "role",
+      "level": 1,
+      "q": "A buyer has just taken an assignment of the target's UK registered trade marks. Why should the change of ownership be recorded at the IPO promptly?",
+      "a": "Until an application to register the transaction is made, it is ineffective against a person who acquires a conflicting interest in the mark in ignorance of it: Trade Marks Act 1994, s 25(3)(a). If the mark is infringed before registration, the new owner will not be awarded costs unless it applied within six months of the assignment or, if that was not practicable, as soon as practicable afterwards: s 25(4).",
+      "tip": "Diarise the recordals at completion, with the six-month date for each registry.",
+      "sources": [
+        {
+          "cite": "Trade Marks Act 1994, s 25(3) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1994/26/section/25",
+          "kind": "primary"
+        },
+        {
+          "cite": "IPO, \"License, mortgage, transfer, merge and market your trade mark\" (guidance), section \"Transfer ownership of a trade mark\"",
+          "url": "https://www.gov.uk/guidance/license-mortgage-transfer-merge-and-market-your-trade-mark",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "role-junior-tasks",
+      "type": "card",
+      "topic": "role",
+      "level": 1,
+      "q": "What work is a junior lawyer in a technology transactions team typically given on an M&A deal?",
+      "a": "In practice: reviewing the data room for IP, IT, commercial contract and data protection documents; summarising key contracts; searching the IP registers and scheduling registered rights; drafting sections of the due diligence report; checking the seller's disclosures against the data room; preparing ancillary documents such as IP assignments; managing signing and completion checklists; and making post-completion filings.",
+      "tip": "Asked what you would do on a deal, answer in deal order: diligence, documents, signing, completion, filings.",
+      "sources": [
+        {
+          "cite": "IPO, \"License, mortgage, transfer, merge and market your trade mark\" (guidance), section \"Transfer ownership of a trade mark\"",
+          "url": "https://www.gov.uk/guidance/license-mortgage-transfer-merge-and-market-your-trade-mark",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "unverified",
+        "on": "2026-12-13",
+        "note": "Market practice stated from general knowledge; no secondary source describing a junior's tasks could be read in this environment. The cited guidance supports only the post-completion filing step."
+      }
+    },
+    {
+      "id": "role-interview-deal-contribution",
+      "type": "interview",
+      "topic": "role",
+      "level": 2,
+      "q": "What does a technology transactions team contribute to an M&A deal, from due diligence to completion?",
+      "testing": "Whether you can describe the specialist workstream in deal order and tie each step to the legal point that makes it matter.",
+      "points": [
+        "Diligence on ownership: check that employee and contractor IP sits with the target, since a contractor keeps copyright absent an express or implied term: CDPA s 11; Griggs at [13].",
+        "Data diligence: what data is held, its original purposes, the lawful basis for sharing it, processor contracts and breach records: ICO Data Sharing Code; UK GDPR arts 28(3) and 33(5).",
+        "Open source and other licence risk: in practice, problems found can lead to delay, larger holdbacks or a lower valuation.",
+        "Turn findings into protection in the purchase agreement, such as specific warranties, indemnities or a holdback, and report red flags early.",
+        "Ancillary documents: IP assignments in writing signed by or on behalf of the assignor: CDPA s 90(3); Patents Act 1977, s 30(6); Trade Marks Act 1994, s 24(3).",
+        "Post-completion: record changes of ownership at the IPO, within six months to protect costs in later infringement claims: Patents Act 1977, s 68; Trade Marks Act 1994, s 25(4)."
+      ],
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "R Griggs Group Ltd v Evans [2005] EWCA Civ 11 (Court of Appeal) at [13]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, \"Data sharing: a code of practice\", section \"Due diligence when sharing data following mergers and acquisitions\"",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/due-diligence/",
+          "kind": "official"
+        },
+        {
+          "cite": "UK GDPR, art 28(3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33(5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"M&A deals imperilled by failure to manage open source software risk, says expert\" (Out-Law news, 14 December 2016)",
+          "url": "https://www.pinsentmasons.com/out-law/news/ma-deals-imperilled-by-failure-to-manage-open-source-software-risk-says-expert",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 30(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/30",
+          "kind": "primary"
+        },
+        {
+          "cite": "Trade Marks Act 1994, ss 24(3) and 25(4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1994/26/section/25",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 68",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/68",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ip-title-brief",
+      "type": "note",
+      "topic": "ip-title",
+      "level": 1,
+      "q": "IP ownership and chain of title: the brief",
+      "points": [
+        "The author is the first owner of copyright: CDPA s 11(1). The employer is first owner of a literary, dramatic, musical or artistic work, or a film, made by an employee in the course of employment, subject to any agreement to the contrary: s 11(2).",
+        "There is no commissioner rule for copyright. A contractor keeps copyright unless an express or implied term says otherwise, and any implied term is the minimum necessary, a licence if that is enough: R Griggs Group Ltd v Evans [2005] EWCA Civ 11 at [13].",
+        "An employee's invention belongs to the employer if made in normal or specifically assigned duties where an invention might reasonably be expected, or under a special obligation to further the employer's interests: Patents Act 1977, s 39(1). Otherwise it is the employee's: s 39(2).",
+        "Registered designs: the author is the original proprietor, and the employer for designs created by an employee in the course of employment: Registered Designs Act 1949, s 2(1) and (1B). The commissioner rule was omitted from 1 October 2014.",
+        "Assignments must be in writing signed by or on behalf of the assignor: CDPA s 90(3); Patents Act 1977, s 30(6) (otherwise void); Trade Marks Act 1994, s 24(3). Future copyright can be assigned in advance: CDPA s 91(1).",
+        "An unregistered patent transaction loses to a later one if the later acquirer did not know of it: Patents Act 1977, s 33(1). An unregistered trade mark transaction is ineffective against a conflicting interest acquired in ignorance: Trade Marks Act 1994, s 25(3)(a).",
+        "Register within six months, or the new owner or exclusive licensee may not get costs for infringements before registration: Patents Act 1977, s 68; Trade Marks Act 1994, s 25(4).",
+        "One co-owner of a patent cannot grant a licence or assign a share without the consent of the others, subject to any agreement: Patents Act 1977, s 36(3)."
+      ],
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "R Griggs Group Ltd v Evans [2005] EWCA Civ 11 (Court of Appeal) at [13], setting out Robin Ray v Classic FM [1998] FSR 622",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 39",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/39",
+          "kind": "primary"
+        },
+        {
+          "cite": "Registered Designs Act 1949, s 2 (s 2(1A) omitted by Intellectual Property Act 2014, s 6(1)(a), from 1 October 2014)",
+          "url": "https://www.legislation.gov.uk/ukpga/1949/88/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, ss 90(3) and 91(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 91(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/91",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 30(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/30",
+          "kind": "primary"
+        },
+        {
+          "cite": "Trade Marks Act 1994, s 24(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1994/26/section/24",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 33(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Trade Marks Act 1994, s 25(3) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1994/26/section/25",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 68",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/68",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 36(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/36",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ip-title-contractor-copyright",
+      "type": "card",
+      "topic": "ip-title",
+      "level": 1,
+      "q": "A company pays a freelance developer to write software, with no written terms on IP. Who owns the copyright in the code under English law?",
+      "a": "The developer. The author is first owner, and the employer rule covers employees only: CDPA s 11(1) and (2). Commissioning alone does not give the client copyright. The client must show an express or implied term, and the court implies only what is necessary, a licence rather than an assignment if a licence is enough: R Griggs Group Ltd v Evans [2005] EWCA Civ 11 at [13].",
+      "nz": "New Zealand differs. A person who commissions and pays, or agrees to pay, for the making of a computer program is the first owner of the copyright, subject to any agreement to the contrary: Copyright Act 1994 (NZ), s 21(3) and (4).",
+      "tip": "Commissioned code is the classic chain of title gap on an English deal: ask for the contractor agreements early.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "R Griggs Group Ltd v Evans [2005] EWCA Civ 11 (Court of Appeal) at [13], setting out Robin Ray v Classic FM [1998] FSR 622",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright Act 1994 (NZ), s 21",
+          "url": "https://www.legislation.govt.nz/act/public/1994/143/en/latest/DLM345930",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ip-title-assignment-writing",
+      "type": "card",
+      "topic": "ip-title",
+      "level": 1,
+      "q": "What formality must an assignment of UK copyright, a UK patent or a UK registered trade mark meet?",
+      "a": "It must be in writing signed by or on behalf of the assignor. Copyright: an assignment is not effective otherwise: CDPA s 90(3). Patents: an assignment is void otherwise: Patents Act 1977, s 30(6). Registered trade marks: an assignment is not effective otherwise: Trade Marks Act 1994, s 24(3). A signed agreement can also assign future copyright, which then vests when it comes into existence: CDPA s 91(1).",
+      "tip": "Check that the assignor, not only the assignee, has signed.",
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 91(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/91",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 30(6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/30",
+          "kind": "primary"
+        },
+        {
+          "cite": "Trade Marks Act 1994, s 24(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1994/26/section/24",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ip-title-employee-inventions",
+      "type": "card",
+      "topic": "ip-title",
+      "level": 2,
+      "q": "When does an invention made by an employee belong to the employer under the Patents Act 1977?",
+      "a": "When it was made in the course of the employee's normal duties, or duties specifically assigned, in circumstances where an invention might reasonably be expected to result; or in the course of duties carrying a special obligation to further the interests of the employer's undertaking: s 39(1). Any other invention by an employee belongs to the employee: s 39(2).",
+      "tip": "For a target's key inventors, check their duties as well as their contracts.",
+      "sources": [
+        {
+          "cite": "Patents Act 1977, s 39",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/39",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ip-title-patent-registration",
+      "type": "card",
+      "topic": "ip-title",
+      "level": 2,
+      "q": "What are the risks if a buyer does not register an assignment of a UK patent?",
+      "a": "Priority: a later acquirer of the patent takes priority if, at that time, the earlier assignment was not registered and the later acquirer did not know of it: Patents Act 1977, s 33(1). Costs: if the patent is infringed before registration, the new proprietor is not awarded costs unless the assignment was registered within six months or, if that was not practicable, as soon as practicable afterwards: s 68.",
+      "sources": [
+        {
+          "cite": "Patents Act 1977, s 33",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 68",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/68",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ip-title-designs-commissioner",
+      "type": "mcq",
+      "topic": "ip-title",
+      "level": 2,
+      "q": "In 2025 a company commissioned and paid an independent designer to create a product design, with no written terms on ownership. Under the Registered Designs Act 1949, who is the original proprietor of the design?",
+      "options": [
+        "The company, because a person who commissions a design for money is its original proprietor",
+        "The designer, because the author is the original proprietor unless the design is created by an employee in the course of employment",
+        "The company and the designer jointly, in equal shares",
+        "The company, because it paid the full market rate for the work"
+      ],
+      "answer": 1,
+      "explain": "The author is the original proprietor: s 2(1). Only an employer takes in place of the author: s 2(1B). The old commissioner rule in s 2(1A) was omitted from 1 October 2014 by the Intellectual Property Act 2014, s 6(1)(a). The company needs an assignment from the designer.",
+      "sources": [
+        {
+          "cite": "Registered Designs Act 1949, s 2 (s 2(1A) omitted by Intellectual Property Act 2014, s 6(1)(a), from 1 October 2014)",
+          "url": "https://www.legislation.gov.uk/ukpga/1949/88/section/2",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "ip-title-scenario-freelancer-founder",
+      "type": "scenario",
+      "topic": "ip-title",
+      "level": 2,
+      "q": "Due diligence on an English software company shows that its core platform was written partly by a freelance developer paid by invoice, and partly by the founder before the company was incorporated. There are no written assignments. The code also uses open source libraries. What should the buyer's report say?",
+      "points": [
+        "The freelancer is the author and first owner of copyright in the code; the employer rule applies only to employees: CDPA s 11(1) and (2).",
+        "Commissioning and payment alone do not pass copyright. The company needs an express or implied term, and only the minimum is implied, a licence if enough: Griggs at [13].",
+        "An assignment may be implied where the client needs to exclude the contractor and enforce against third parties, but that depends on all the facts: Griggs at [13] and [14].",
+        "The founder was not an employee of a company that did not yet exist, so s 11(2) cannot apply: the founder still owns the pre-incorporation code.",
+        "Fix before completion: written assignments signed by the freelancer and the founder: CDPA s 90(3). Future work can be covered by an assignment of future copyright: s 91(1).",
+        "Open source: some licences, such as the GPL family, can require disclosure of proprietary code if improperly combined with it; in practice this can affect holdbacks and valuation."
+      ],
+      "a": "Title to the core code is defective. The freelancer and the founder each own the copyright in their parts, and the company has at best an implied licence of uncertain scope. The report should treat this as a red flag and require written assignments from both, signed by them, as a condition of completion, with a warranty on ownership. The open source use needs a licence review before the buyer relies on the code.",
+      "nz": "Under the Copyright Act 1994 (NZ), s 21(3), a person who commissions and pays for a computer program is its first owner, subject to any contrary agreement, so the freelancer gap would often not arise in New Zealand.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "R Griggs Group Ltd v Evans [2005] EWCA Civ 11 (Court of Appeal) at [13] and [14]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 91(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/91",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"M&A deals imperilled by failure to manage open source software risk, says expert\" (Out-Law news, 14 December 2016)",
+          "url": "https://www.pinsentmasons.com/out-law/news/ma-deals-imperilled-by-failure-to-manage-open-source-software-risk-says-expert",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Copyright Act 1994 (NZ), s 21",
+          "url": "https://www.legislation.govt.nz/act/public/1994/143/en/latest/DLM345930",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "contracts-dd-brief",
+      "type": "note",
+      "topic": "contracts-dd",
+      "level": 1,
+      "q": "Commercial contracts in due diligence: the brief",
+      "points": [
+        "**Legal assignment** of a debt or other legal thing in action needs an absolute signed written assignment and express written notice to the debtor. From notice, it passes the legal right, remedies and power to give a discharge: LPA 1925, s 136(1).",
+        "**Prohibitions on assignment** work: an assignee in breach has no direct contractual claim against the counterparty, and an unqualified prohibition can cover accrued rights such as payment: Barbados Trust v Bank of Zambia [2007] EWCA Civ 148 at [70] and [87], setting out Linden Gardens.",
+        "**Personal contracts.** Rights to performance of a personal contract cannot be assigned even without an express prohibition, but the fruits of performance (such as accrued debts) can be, unless expressly prohibited: Barbados Trust at [69].",
+        "**Receivables.** A term prohibiting or restricting assignment of a receivable has no effect: SI 2018/1254, reg 2(1). Exceptions include consumer contracts, contracts with no party in business in the UK, and share or business sale contracts that say so: reg 4(c), (d) and (i).",
+        "**Consent not to be unreasonably withheld.** The party asking for consent must show the refusal was unreasonable; the refusing party need only act reasonably, not rightly, and may consider its own interests: Porton Capital v 3M [2011] EWHC 2895 (Comm) at [223] and [228].",
+        "**Non-competes in vertical agreements.** A non-compete lasting more than five years, or indefinitely, is an excluded restriction outside the block exemption: SI 2022/516, art 10(2)(a). If severable, only that restriction loses the exemption: art 11. The Order expires on 1 June 2028: art 16.",
+        "**Insolvency termination.** A supplier's right to terminate because its customer enters a relevant insolvency procedure ceases to have effect: Insolvency Act 1986, s 233B(3). It may terminate only with consent or court permission for hardship, and cannot demand arrears for supply: s 233B(5) and (7)."
+      ],
+      "sources": [
+        {
+          "cite": "Law of Property Act 1925, s 136(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/136",
+          "kind": "primary"
+        },
+        {
+          "cite": "Barbados Trust Co Ltd v Bank of Zambia [2007] EWCA Civ 148 (Court of Appeal) at [69], [70] and [87], setting out Linden Gardens Trust Ltd v Lenesta Sludge Disposals Ltd [1994] 1 AC 85",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/148",
+          "kind": "primary"
+        },
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), reg 4",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "Porton Capital Technology Funds v 3M UK Holdings Ltd [2011] EWHC 2895 (Comm) (High Court) at [223] and [228]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2011/2895",
+          "kind": "primary"
+        },
+        {
+          "cite": "Competition Act 1998 (Vertical Agreements Block Exemption) Order 2022 (SI 2022/516), art 10",
+          "url": "https://www.legislation.gov.uk/uksi/2022/516/article/10",
+          "kind": "primary"
+        },
+        {
+          "cite": "Competition Act 1998 (Vertical Agreements Block Exemption) Order 2022 (SI 2022/516), art 11",
+          "url": "https://www.legislation.gov.uk/uksi/2022/516/article/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Competition Act 1998 (Vertical Agreements Block Exemption) Order 2022 (SI 2022/516), art 16",
+          "url": "https://www.legislation.gov.uk/uksi/2022/516/article/16",
+          "kind": "primary"
+        },
+        {
+          "cite": "Insolvency Act 1986, s 233B",
+          "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/233B",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "contracts-dd-assignment-ban-effect",
+      "type": "card",
+      "topic": "contracts-dd",
+      "level": 1,
+      "q": "A target assigned a customer contract to a group company in breach of an express prohibition on assignment. Can the group company sue the customer directly?",
+      "a": "No. An assignment in breach of a contractual prohibition does not give the would-be assignee a direct contractual claim against the counterparty. This was held in Linden Gardens, where the prohibition was also construed to cover accrued rights such as the right to payment: Barbados Trust Co Ltd v Bank of Zambia [2007] EWCA Civ 148 at [70] and [87].",
+      "tip": "In diligence, list every intra-group transfer of key contracts and check the assignment clause each time.",
+      "sources": [
+        {
+          "cite": "Barbados Trust Co Ltd v Bank of Zambia [2007] EWCA Civ 148 (Court of Appeal) at [70] and [87], setting out Linden Gardens Trust Ltd v Lenesta Sludge Disposals Ltd [1994] 1 AC 85",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/148",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "contracts-dd-receivables-regs",
+      "type": "card",
+      "topic": "contracts-dd",
+      "level": 3,
+      "q": "A software supplier's customer contract says the supplier may not assign any sums due to it without consent. Does that stop the supplier factoring its invoices?",
+      "a": "Usually not. A term that prohibits, or imposes a condition or restriction on, the assignment of a receivable has no effect: SI 2018/1254, reg 2(1). This does not apply if the supplier is a large enterprise or special purpose vehicle: reg 3. Listed contracts are also excluded, such as consumer contracts and share or business sale contracts that say so: reg 4(c) and (i).",
+      "sources": [
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), reg 2(1)",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), reg 3(1)",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), reg 4",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/4",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "contracts-dd-s136-notice",
+      "type": "mcq",
+      "topic": "contracts-dd",
+      "level": 2,
+      "tags": [
+        "nz-contrast"
+      ],
+      "q": "A seller assigns a licence fee debt to a buyer by a signed written assignment, but nobody tells the licensee. Under the Law of Property Act 1925, s 136, what is the position?",
+      "options": [
+        "The buyer holds the legal right to the debt from the date of signing",
+        "The assignment is not a legal assignment under s 136 until express written notice is given to the licensee",
+        "The assignment is void, because notice is a condition of any assignment",
+        "The buyer can sue in its own name once the licensee learns of the deal informally"
+      ],
+      "answer": 1,
+      "explain": "Section 136(1) makes an absolute written assignment effective in law only where express notice in writing has been given to the debtor, and passes the legal right from the date of that notice. Without notice there is no legal assignment under s 136.",
+      "nz": "Under the Property Law Act 2007 (NZ), s 50(1), a signed absolute written assignment passes the assignor's rights and remedies without any notice requirement. Notice matters for discharge: a debtor without actual notice who pays the assignor is discharged (s 51(2)).",
+      "sources": [
+        {
+          "cite": "Law of Property Act 1925, s 136(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/136",
+          "kind": "primary"
+        },
+        {
+          "cite": "Property Law Act 2007 (NZ), s 50",
+          "url": "https://www.legislation.govt.nz/act/public/2007/91/en/latest/DLM969198",
+          "kind": "primary"
+        },
+        {
+          "cite": "Property Law Act 2007 (NZ), s 51",
+          "url": "https://www.legislation.govt.nz/act/public/2007/91/en/latest/DLM969199",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "contracts-dd-scenario-administration-purchase",
+      "type": "scenario",
+      "topic": "contracts-dd",
+      "level": 3,
+      "q": "A buyer is acquiring the business and assets of a UK software company from its administrators. The key contracts are: customer licences with a ban on assignment without consent \"not to be unreasonably withheld\", a hosting contract that lets the host terminate if the company enters administration, and an exclusive reseller agreement imposing a seven year non-compete on the reseller. What should the buyer's team flag?",
+      "points": [
+        "Contracts transfer one by one. A legal assignment of rights needs a signed written assignment and express written notice to the counterparty: Law of Property Act 1925, s 136(1).",
+        "Section 136 passes rights, remedies and the power to give a discharge, not the seller's obligations, so the buyer needs counterparty agreement to take on the burden.",
+        "An assignment in breach of the licences' prohibition would give the buyer no direct claim against customers: Barbados Trust [2007] EWCA Civ 148 at [87].",
+        "Where consent cannot be unreasonably withheld, the burden is on the party seeking consent; the customer need only act reasonably: Porton Capital [2011] EWHC 2895 (Comm) at [223] and [228].",
+        "A ban on assigning the receivables themselves is likely to have no effect: SI 2018/1254, reg 2(1), except for large enterprise suppliers and listed contracts: regs 3 and 4.",
+        "The host's right to terminate because of the administration ceases to have effect, and it cannot demand arrears as a condition of supply: Insolvency Act 1986, s 233B(3) and (7).",
+        "That protection is for the insolvent company: it does not move the hosting contract to the buyer, who still needs an assignment or new contract.",
+        "A non-compete over five years is an excluded restriction outside the vertical block exemption: SI 2022/516, art 10(2)(a). If severable, only that clause loses the exemption: art 11."
+      ],
+      "a": "Plan for a contract-by-contract transfer. Seek customer consents early, relying on the reasonableness qualification but remembering that the buyer must show any refusal is unreasonable. Give written notice of each assignment and take novations where obligations must pass. Use s 233B to keep hosting in place while the company is in administration, but agree a new hosting contract for the buyer. Have the reseller non-compete reviewed under competition law before relying on it.",
+      "sources": [
+        {
+          "cite": "Law of Property Act 1925, s 136(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/136",
+          "kind": "primary"
+        },
+        {
+          "cite": "Barbados Trust Co Ltd v Bank of Zambia [2007] EWCA Civ 148 (Court of Appeal) at [87], setting out Linden Gardens Trust Ltd v Lenesta Sludge Disposals Ltd [1994] 1 AC 85",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/148",
+          "kind": "primary"
+        },
+        {
+          "cite": "Porton Capital Technology Funds v 3M UK Holdings Ltd [2011] EWHC 2895 (Comm) (High Court) at [223] and [228]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2011/2895",
+          "kind": "primary"
+        },
+        {
+          "cite": "Business Contract Terms (Assignment of Receivables) Regulations 2018 (SI 2018/1254), regs 2 to 4",
+          "url": "https://www.legislation.gov.uk/uksi/2018/1254/regulation/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Insolvency Act 1986, s 233B",
+          "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/233B",
+          "kind": "primary"
+        },
+        {
+          "cite": "Competition Act 1998 (Vertical Agreements Block Exemption) Order 2022 (SI 2022/516), arts 10 and 11",
+          "url": "https://www.legislation.gov.uk/uksi/2022/516/article/10",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "contracts-dd-interview-top-ten",
+      "type": "interview",
+      "topic": "contracts-dd",
+      "level": 1,
+      "q": "You are reviewing a target's top ten customer contracts. What are you looking for, and why?",
+      "testing": "Whether you can link contract terms to deal risk: what survives the transaction, what limits value, and what needs consent or a price adjustment.",
+      "points": [
+        "Start with the deal structure: on a share sale the target stays the contracting party, so focus on change of control triggers; on an asset sale, on assignment and novation.",
+        "Assignment clauses: an assignment in breach of a prohibition gives the assignee no direct claim: Barbados Trust [2007] EWCA Civ 148 at [87], setting out Linden Gardens.",
+        "Term, renewal and termination rights, especially termination for convenience, which caps the value a buyer can count on.",
+        "Exclusivity, non-compete and most favoured customer terms that would bind the buyer's wider group after completion; check long non-competes against SI 2022/516, art 10.",
+        "Liability caps, uncapped liabilities and indemnities the target has given.",
+        "IP ownership of deliverables and the scope of licences granted, plus data protection terms.",
+        "Report findings as risk, consequence and suggested fix: consent, condition, warranty, indemnity or price."
+      ],
+      "sources": [
+        {
+          "cite": "Barbados Trust Co Ltd v Bank of Zambia [2007] EWCA Civ 148 (Court of Appeal) at [87], setting out Linden Gardens Trust Ltd v Lenesta Sludge Disposals Ltd [1994] 1 AC 85",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/148",
+          "kind": "primary"
+        },
+        {
+          "cite": "Competition Act 1998 (Vertical Agreements Block Exemption) Order 2022 (SI 2022/516), art 10",
+          "url": "https://www.legislation.gov.uk/uksi/2022/516/article/10",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "data-dd-brief",
+      "type": "note",
+      "topic": "data-dd",
+      "level": 1,
+      "q": "Data protection and cyber in due diligence: the brief",
+      "points": [
+        "The regulator's Data Sharing Code says that on a merger or acquisition the data sharing must be part of due diligence: what data, its original purposes, the lawful basis, documentation, security and when to tell data subjects.",
+        "Check processor contracts for the terms that UK GDPR art 28(3) requires, and the breach record that every controller must keep: art 33(5). Breaches must be notified without undue delay and, where feasible, within 72 hours: art 33(1).",
+        "Maximum penalties: £17.5 million or 4% of an undertaking's total worldwide annual turnover, whichever is higher, for the most serious infringements; £8.7 million or 2% for others: UK GDPR art 83(4) and (5); Data Protection Act 2018, s 157(5) and (6).",
+        "From 5 February 2026, breaches of the PECR marketing rules (including regs 21 and 22) attract the higher maximum amount: PECR Sch 1, para 18, substituted by the Data (Use and Access) Act 2025, Sch 13.",
+        "Inherited risk: Marriott was fined £18.4 million for security failures from 25 May 2018 in Starwood systems acquired in 2016. The regulator said due diligence on data operations is not a one-off: penalty notice paras 1.2, 1.7, 6.64 and 6.68.",
+        "From 30 September 2026 the office of Information Commissioner was abolished and its functions transferred to the **Information Commission**: Data (Use and Access) Act 2025, ss 118 and 119; SI 2026/1015, reg 2.",
+        "Cloud providers that are relevant digital service providers must manage security risks and notify the Information Commission of substantial incidents within 72 hours: Network and Information Systems Regulations 2018, reg 12(1), (3) and (6).",
+        "The Cyber Security and Resilience Bill, introduced on 12 November 2025, will reform the NIS Regulations. As at 13 December 2026 no Act of that name appears on legislation.gov.uk."
+      ],
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "ICO, \"Data sharing: a code of practice\", section \"Due diligence when sharing data following mergers and acquisitions\"",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/due-diligence/",
+          "kind": "official"
+        },
+        {
+          "cite": "UK GDPR, art 28(3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33(1) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 83(4) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157(5) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), Sch 1, para 18 (substituted by Data (Use and Access) Act 2025, Sch 13, from 5 February 2026: SI 2026/82, reg 2(z14))",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, Penalty Notice to Marriott International Inc, 30 October 2020, paras 1.2, 1.7, 6.64 and 6.68",
+          "url": "https://ico.org.uk/media2/migrated/2618524/marriott-international-inc-mpn-20201030.pdf",
+          "kind": "official"
+        },
+        {
+          "cite": "Data (Use and Access) Act 2025 (Commencement No. 9 and Transitional and Saving Provisions) Regulations 2026 (SI 2026/1015), reg 2",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1015/made",
+          "kind": "primary"
+        },
+        {
+          "cite": "Network and Information Systems Regulations 2018 (SI 2018/506), reg 12",
+          "url": "https://www.legislation.gov.uk/uksi/2018/506/regulation/12",
+          "kind": "primary"
+        },
+        {
+          "cite": "DSIT, \"Cyber Security and Resilience Bill\" (GOV.UK collection page)",
+          "url": "https://www.gov.uk/government/collections/cyber-security-and-resilience-bill",
+          "kind": "official"
+        },
+        {
+          "cite": "legislation.gov.uk, title search for \"cyber security and resilience\" (no results)",
+          "url": "https://www.legislation.gov.uk/all?title=cyber%20security%20and%20resilience",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "data-dd-max-penalty",
+      "type": "card",
+      "topic": "data-dd",
+      "level": 1,
+      "q": "What is the highest maximum penalty for an infringement of the UK GDPR by a company?",
+      "a": "For the most serious infringements, such as of the basic principles, data subject rights or the transfer rules, the maximum is £17.5 million or, for an undertaking, 4% of total worldwide annual turnover in the preceding financial year, whichever is higher: UK GDPR art 83(5); Data Protection Act 2018, s 157(5). Other infringements, such as of arts 25 to 39, carry £8.7 million or 2%: art 83(4); s 157(6).",
+      "nz": "Privacy Act 2020 (NZ) offences carry far lower fines: for example, failing to notify a notifiable privacy breach is an offence with a fine not exceeding $10,000 on conviction: s 118. Other offences carry the same maximum: s 212.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 83(4) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157(5) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 118",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23508",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 212",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23701",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "data-dd-marriott-inherited",
+      "type": "card",
+      "topic": "data-dd",
+      "level": 2,
+      "q": "What does the Marriott penalty notice teach a buyer about data protection risk inherited through an acquisition?",
+      "a": "Starwood's systems were compromised in 2014; Marriott bought Starwood in 2016 and did not detect the attack: para 1.2. The regulator fined Marriott £18.4 million for security failures after 25 May 2018: paras 1.7 and 6.68. It said acquisition is a trigger for due diligence, but the duty is not time-limited or a one-off: para 6.64. A buyer must bring acquired systems up to standard.",
+      "sources": [
+        {
+          "cite": "ICO, Penalty Notice to Marriott International Inc, 30 October 2020, paras 1.2, 1.7, 3.3, 6.64 to 6.66 and 6.68",
+          "url": "https://ico.org.uk/media2/migrated/2618524/marriott-international-inc-mpn-20201030.pdf",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "data-dd-pecr-penalty",
+      "type": "mcq",
+      "topic": "data-dd",
+      "level": 2,
+      "q": "A target sent unsolicited marketing emails to individuals without consent in breach of PECR reg 22. As at 13 December 2026, what is the maximum penalty the regulator can impose on it?",
+      "options": [
+        "£17.5 million or 4% of the undertaking's total worldwide annual turnover, whichever is higher",
+        "£500,000",
+        "£8.7 million or 2% of the undertaking's total worldwide annual turnover, whichever is higher",
+        "None: PECR breaches can be dealt with only by enforcement notices"
+      ],
+      "answer": 0,
+      "explain": "Since 5 February 2026, PECR Sch 1 para 18 applies Data Protection Act 2018, s 157 so that breach of regs 21, 22 and others attracts the higher maximum amount in s 157(5).",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), Sch 1, para 18 (substituted by Data (Use and Access) Act 2025, Sch 13, from 5 February 2026: SI 2026/82, reg 2(z14))",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Data Protection Act 2018, s 157(2) and (5)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "data-dd-scenario-saas-target",
+      "type": "scenario",
+      "topic": "data-dd",
+      "level": 3,
+      "q": "A buyer is acquiring the shares of a UK cloud software company. The data room shows: a hosting subcontractor agreement with no data protection terms; a ransomware incident last year that was not reported to the regulator; and a marketing list of individuals' emails with no consent records. What issues should the diligence report raise?",
+      "points": [
+        "Processor contracts must contain the art 28(3) terms, such as acting only on documented instructions and security under art 32: UK GDPR art 28(3)(a) and (c).",
+        "Unreported incident: notify without undue delay and, where feasible, within 72 hours, unless unlikely to result in a risk: art 33(1). Ask for the breach record: art 33(5).",
+        "Breach of art 28 or 33 carries up to £8.7 million or 2% of turnover: art 83(4)(a). Breaching the basic principles carries up to £17.5 million or 4%: art 83(5)(a).",
+        "Marketing without consent: since 5 February 2026 PECR breaches such as reg 22 attract the higher maximum amount: PECR Sch 1, para 18.",
+        "If the company is a relevant digital service provider offering a cloud computing service, it must also notify substantial incidents within 72 hours: NIS Regulations 2018, reg 12(3) and (6).",
+        "After completion the buyer must bring the acquired systems up to standard: the duty is continuing, not a one-off: Marriott penalty notice paras 6.64 to 6.66."
+      ],
+      "a": "Each finding is a compliance gap with penalty exposure. The report should flag the missing processor terms, the unreported incident and the marketing list as red flags, ask for the breach record and incident documents, and recommend remediation before or soon after completion, with specific indemnities or price protection for the incident and the marketing practice.",
+      "nz": "New Zealand sets no fixed hours: an agency must notify the Privacy Commissioner as soon as practicable after becoming aware of a notifiable privacy breach: Privacy Act 2020 (NZ), s 114. Failing to notify without reasonable excuse is an offence with a fine of up to $10,000: s 118.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 28(3)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 33(1) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "UK GDPR, art 83(4) and (5)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy and Electronic Communications (EC Directive) Regulations 2003 (SI 2003/2426), Sch 1, para 18",
+          "url": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Network and Information Systems Regulations 2018 (SI 2018/506), reg 12",
+          "url": "https://www.legislation.gov.uk/uksi/2018/506/regulation/12",
+          "kind": "primary"
+        },
+        {
+          "cite": "ICO, Penalty Notice to Marriott International Inc, 30 October 2020, paras 6.64 to 6.66",
+          "url": "https://ico.org.uk/media2/migrated/2618524/marriott-international-inc-mpn-20201030.pdf",
+          "kind": "official"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 114",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23503",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 118",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23508",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "spa-brief",
+      "type": "note",
+      "topic": "spa",
+      "level": 1,
+      "q": "The share purchase agreement: the brief",
+      "points": [
+        "A **warranty** is a contractual promise. Damages for breach compare the value of the shares as warranted with their actual value: MDW Holdings Ltd v Norvill [2022] EWCA Civ 883 at [24].",
+        "Warranties in an SPA are not also **representations** unless the agreement says so: Sycamore Bidco Ltd v Breslin [2012] EWHC 3443 (Ch) at [203]; Idemitsu Kosan Co Ltd v Sumitomo Corp [2016] EWHC 1909 (Comm) at [21].",
+        "A misrepresentation claim would carry the tort measure (the position if the statement had never been made) and possible rescission: MDW Holdings at [25]; Misrepresentation Act 1967, s 2(1) and (2). That is why English sellers only warrant.",
+        "**Disclosure** qualifies warranties. Fair disclosure with sufficient detail is not met by merely pointing to a source where a diligent enquirer might find the problem: Triumph Controls UK Ltd v Primus International Holding Co [2019] EWHC 565 (TCC) at [330] to [332].",
+        "Knowledge clauses: in Infiniteland Ltd v Artisan Contracting Ltd [2005] EWCA Civ 758 a majority, obiter, read \"actual knowledge\" as excluding the accountants' imputed knowledge (at [82], [83], [87]). In Eurocopy v Teesdale a seller's buyer-knowledge defence survived strike-out: at [79].",
+        "**Notice of claim** clauses act as a contractual limitation period. Words such as \"in reasonable detail\" are read by their commercial purpose, not as a trap: Drax Smart Generation Holdco Ltd v Scottish Power Retail Holdings Ltd [2024] EWCA Civ 477 at [49] and [50].",
+        "In practice warranties are qualified by disclosure and indemnities are not, so a known risk such as a pending IP claim goes into a **specific indemnity** (Ashurst Perkins Coie, \"Tech M&A: Mind the Gap\", 2025; Harvard Law School Forum post, 2017).",
+        "With buyer-side **W&I insurance** the seller's cap is often £1 and the insurer stands in its place. Cover is for unknown risk; known tax issues, even those only flagged in diligence reports, are generally excluded (Out-Law, 2022; Ashurst Perkins Coie, 2025)."
+      ],
+      "sources": [
+        {
+          "cite": "MDW Holdings Ltd v Norvill [2022] EWCA Civ 883 (Court of Appeal) at [24] and [25]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/883",
+          "kind": "primary"
+        },
+        {
+          "cite": "Sycamore Bidco Ltd v Breslin [2012] EWHC 3443 (Ch) at [203]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2012/3443",
+          "kind": "primary"
+        },
+        {
+          "cite": "Idemitsu Kosan Co Ltd v Sumitomo Corp [2016] EWHC 1909 (Comm) at [19] to [21]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2016/1909",
+          "kind": "primary"
+        },
+        {
+          "cite": "Misrepresentation Act 1967, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Triumph Controls UK Ltd v Primus International Holding Co [2019] EWHC 565 (TCC) at [329] to [332]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2019/565",
+          "kind": "primary"
+        },
+        {
+          "cite": "Infiniteland Ltd v Artisan Contracting Ltd [2005] EWCA Civ 758 (Court of Appeal) at [79], [82], [83] and [87]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/758",
+          "kind": "primary"
+        },
+        {
+          "cite": "Drax Smart Generation Holdco Ltd v Scottish Power Retail Holdings Ltd [2024] EWCA Civ 477 (Court of Appeal) at [49] and [50]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/477",
+          "kind": "primary"
+        },
+        {
+          "cite": "Ashurst Perkins Coie, \"Tech M&A: Mind the Gap - Bridging UK and US market practice in M&A\" (29 May 2025), section on indemnities",
+          "url": "https://www.ashurstperkinscoie.com/en/insights/tech-ma-mind-the-gap-bridging-uk-and-us-market-practice-in-ma/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Pinsent Masons, \"Tax drawbacks of W&I transactions\" (Out-Law analysis, 20 September 2022)",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/tax-drawbacks-wi-transactions",
+          "kind": "secondary"
+        },
+        {
+          "cite": "C Geffen, \"Private M&A Deal Terms: UK vs. US Markets\", Harvard Law School Forum on Corporate Governance (19 May 2017), para 4",
+          "url": "https://corpgov.law.harvard.edu/2017/05/19/private-ma-deal-terms-uk-vs-us-markets/",
+          "kind": "secondary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "spa-warranty-not-representation",
+      "type": "card",
+      "topic": "spa",
+      "level": 1,
+      "q": "Does a warranty in an English share purchase agreement also take effect as a representation, so that the buyer can sue for misrepresentation?",
+      "a": "Not unless the agreement says so. Words of warranty are not words of representation, and agreeing warranties is not making a statement that induces the contract: Sycamore Bidco Ltd v Breslin [2012] EWHC 3443 (Ch) at [203]; Idemitsu Kosan Co Ltd v Sumitomo Corp [2016] EWHC 1909 (Comm) at [19] to [21]. The buyer then has contractual damages, not the Misrepresentation Act 1967, s 2 remedies.",
+      "nz": "In New Zealand the gap matters less: a party induced by a misrepresentation gets damages as if the representation were a term of the contract that has been breached, and cannot claim in deceit or negligence for it: Contract and Commercial Law Act 2017 (NZ), s 35(1).",
+      "tip": "Look for \"represents and warrants\" or a reliance acknowledgement: those are what turn a warranty into a representation.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "Sycamore Bidco Ltd v Breslin [2012] EWHC 3443 (Ch) at [200] to [203]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2012/3443",
+          "kind": "primary"
+        },
+        {
+          "cite": "Idemitsu Kosan Co Ltd v Sumitomo Corp [2016] EWHC 1909 (Comm) at [19] to [21]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2016/1909",
+          "kind": "primary"
+        },
+        {
+          "cite": "Misrepresentation Act 1967, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 35",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844098",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "spa-warranty-damages-measure",
+      "type": "card",
+      "topic": "spa",
+      "level": 1,
+      "q": "How are damages for breach of a warranty on a share sale measured, and how does that differ from damages for deceit?",
+      "a": "Warranty damages compare the actual value of the shares with their value had the warranty been true: MDW Holdings Ltd v Norvill [2022] EWCA Civ 883 at [24]. Deceit damages instead restore the position as if the representation had never been made: at [25]. In Ageas (UK) Ltd v Kwik-Fit (GB) Ltd [2014] EWHC 2178 (QB) at [14] the price paid was agreed to be the warranted value.",
+      "sources": [
+        {
+          "cite": "MDW Holdings Ltd v Norvill [2022] EWCA Civ 883 (Court of Appeal) at [24] and [25]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/883",
+          "kind": "primary"
+        },
+        {
+          "cite": "Ageas (UK) Ltd v Kwik-Fit (GB) Ltd [2014] EWHC 2178 (QB) at [14]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/qb/2014/2178",
+          "kind": "primary"
+        },
+        {
+          "cite": "Contract and Commercial Law Act 2017 (NZ), s 35",
+          "url": "https://www.legislation.govt.nz/act/public/2017/5/en/latest/DLM6844098",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      },
+      "nz": "In New Zealand a misrepresentation inducing a contract also attracts damages as if the representation were a term that has been breached, so the expectation measure applies there too: Contract and Commercial Law Act 2017 (NZ), s 35(1)(a). English law keeps the tort measure for misrepresentation.",
+      "tags": [
+        "nz-contrast"
+      ]
+    },
+    {
+      "id": "spa-notice-of-claim-drax",
+      "type": "card",
+      "topic": "spa",
+      "level": 2,
+      "q": "How does the Court of Appeal read a notice of claim clause requiring the buyer to state \"in reasonable detail the nature of the claim\"?",
+      "a": "Such clauses are a contractual limitation period and, in substance, exclusion clauses. Broad words like \"reasonable detail\" are read by their commercial purpose and should not become a technical minefield: Drax Smart Generation Holdco Ltd v Scottish Power Retail Holdings Ltd [2024] EWCA Civ 477 at [49] to [51]. The buyer did not have to say its loss would be measured as a difference in value: at [55].",
+      "tip": "Still diarise the deadline and follow the clause to the letter: the clause's language comes first (at [50]).",
+      "sources": [
+        {
+          "cite": "Drax Smart Generation Holdco Ltd v Scottish Power Retail Holdings Ltd [2024] EWCA Civ 477 (Court of Appeal) at [47] to [51] and [55]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/477",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "spa-infiniteland-knowledge",
+      "type": "mcq",
+      "topic": "spa",
+      "level": 2,
+      "q": "An SPA says the buyer's rights for breach of warranty are not affected by its investigation \"except to the extent that such investigation gives the Purchaser actual knowledge\". The buyer's reporting accountants spotted the problem but never told the buyer. On Infiniteland, how is the accountants' knowledge treated under that wording?",
+      "options": [
+        "It is the buyer's actual knowledge, because the accountants were its agents for the investigation",
+        "It is not actual knowledge: knowledge imputed from an agent is a distinct concept and the clause did not mention it",
+        "It is irrelevant, because a buyer's knowledge can never affect a warranty claim under English law",
+        "It bars the claim automatically, because English law has a statutory anti-sandbagging rule"
+      ],
+      "answer": 1,
+      "explain": "Chadwick LJ and Carnwath LJ (Pill LJ dissenting) said obiter that \"actual knowledge\" excluded imputed knowledge, as parties meaning to include it would have said so: Infiniteland [2005] EWCA Civ 758 at [82], [83] and [87]. The buyer still lost on fair disclosure, judged objectively by what reporting accountants could fairly be expected to learn from the documents: at [72].",
+      "sources": [
+        {
+          "cite": "Infiniteland Ltd v Artisan Contracting Ltd [2005] EWCA Civ 758 (Court of Appeal) at [72], [82], [83], [87] and [89]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/758",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "spa-scenario-saas-target",
+      "type": "scenario",
+      "topic": "spa",
+      "level": 2,
+      "q": "A private equity fund is buying an English SaaS company. Diligence finds a competitor's letter alleging that the core product infringes its copyright, and that a key module was written by an outside contractor with no written assignment. The seller proposes buyer-side W&I insurance with a £1 seller cap. What should the buyer's technology team flag?",
+      "points": [
+        "The competitor's letter is a known issue: W&I insurance mainly covers unknown risk, and known risks are covered only less commonly, by contingency insurance (Ashurst Perkins Coie, 2025).",
+        "Seek a specific indemnity from the seller outside the £1 cap, or a price chip: routes used for risks a W&I policy excludes (Out-Law analysis, 2022).",
+        "Disclosure of the letter will qualify the IP warranty; indemnities are not qualified in the same way (Ashurst Perkins Coie, 2025; Harvard Law School Forum, 2017).",
+        "The contractor, as author, is first owner of copyright in the module: Copyright, Designs and Patents Act 1988, s 11(1). The employer rule in s 11(2) does not apply.",
+        "An assignment is effective only if in writing signed by the assignor: CDPA 1988, s 90(3). Make a signed assignment a completion deliverable.",
+        "Diarise notice of claim deadlines and their content requirements; they act as a contractual limitation period: Drax [2024] EWCA Civ 477 at [49]."
+      ],
+      "a": "Treat the infringement allegation and the module ownership gap as known risks. Standard W&I cover is unlikely to respond to them, and disclosure will qualify the warranties, so the buyer needs a specific indemnity from the seller outside the £1 cap (or a price adjustment) for the infringement claim, and a signed written assignment from the contractor before completion, since the contractor owns the copyright until then. The general IP warranties then cover what is unknown, subject to the policy terms and the notice of claim clause.",
+      "sources": [
+        {
+          "cite": "Pinsent Masons, \"Tax drawbacks of W&I transactions\" (Out-Law analysis, 20 September 2022), passages on the £1 cap and specific indemnities outside it",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/tax-drawbacks-wi-transactions",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Ashurst Perkins Coie, \"Tech M&A: Mind the Gap - Bridging UK and US market practice in M&A\" (29 May 2025), sections on indemnities and insurance",
+          "url": "https://www.ashurstperkinscoie.com/en/insights/tech-ma-mind-the-gap-bridging-uk-and-us-market-practice-in-ma/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "C Geffen, \"Private M&A Deal Terms: UK vs. US Markets\", Harvard Law School Forum on Corporate Governance (19 May 2017), para 4",
+          "url": "https://corpgov.law.harvard.edu/2017/05/19/private-ma-deal-terms-uk-vs-us-markets/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Drax Smart Generation Holdco Ltd v Scottish Power Retail Holdings Ltd [2024] EWCA Civ 477 (Court of Appeal) at [49]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/477",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "spa-interview-ip-warranties",
+      "type": "interview",
+      "topic": "spa",
+      "level": 2,
+      "q": "Talk me through the IP and IT warranties you would expect in the purchase of a software company, and why each matters.",
+      "testing": "Whether you can link each warranty to a real legal or diligence risk, and explain how disclosure and indemnities interact with it.",
+      "points": [
+        "Ownership and sufficiency: the target owns or validly licenses all IP it uses. Employee code belongs to the employer: Copyright, Designs and Patents Act 1988, s 11(2).",
+        "Contractor and founder assignments: an outside author is first owner (CDPA 1988, s 11(1)), and an assignment needs signed writing (s 90(3)).",
+        "No infringement, and no claims threatened: any known claim should move to a specific indemnity, since disclosure qualifies the warranty.",
+        "Open source: a register of components and no copyleft code combined so as to require disclosure of proprietary source code; diligence findings can delay deals and move price.",
+        "IT systems, cyber incidents and data protection compliance: on a share sale the company keeps its own liabilities, so past breaches stay with the target.",
+        "Expect the seller to ask for knowledge and materiality qualifiers, and check what the W&I policy excludes."
+      ],
+      "a": "Group the answer by risk: title to the code (employees, contractors, founders), infringement, open source, IT and security, and data. For each, say what diligence would show, what the warranty should say, and whether a known problem needs a specific indemnity or a pre-completion fix such as a signed assignment.",
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"M&A deals imperilled by failure to manage open source software risk, says expert\" (Out-Law news, 14 December 2016)",
+          "url": "https://www.pinsentmasons.com/out-law/news/ma-deals-imperilled-by-failure-to-manage-open-source-software-risk-says-expert",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Ashurst Perkins Coie, \"Tech M&A: Mind the Gap - Bridging UK and US market practice in M&A\" (29 May 2025), section on indemnities",
+          "url": "https://www.ashurstperkinscoie.com/en/insights/tech-ma-mind-the-gap-bridging-uk-and-us-market-practice-in-ma/",
+          "kind": "secondary"
+        }
+      ],
+      "check": {
+        "status": "unverified",
+        "on": "2026-12-13",
+        "note": "Read today: CDPA 1988, s 11(1) and (2) and s 90(3) (points 1 and 2); the Out-Law 2016 news item on copyleft code forcing disclosure of proprietary code and diligence findings delaying deals and changing price (point 4, except the component register); Ashurst Perkins Coie 2025 on disclosure qualifying warranties and specific indemnities for identified risks (point 3). Not supported by a source read today: the list of usual IP and IT warranties, the open source register, the statement in point 5 that past liabilities stay with the target on a share sale, and point 6 on seller qualifiers and W&I exclusions. Market practice stated from general knowledge; no secondary source listing IP and IT warranties could be read in this environment."
+      }
+    },
+    {
+      "id": "structure-brief",
+      "type": "note",
+      "topic": "structure",
+      "level": 1,
+      "q": "Share sale or asset sale, and TUPE: the brief",
+      "points": [
+        "On a **share sale** the target company carries on, so the employer does not change and TUPE does not apply: reg 3(1)(a) needs a transfer \"to another person\", and GOV.UK says the employer's identity must change. Check the target's contracts for change of control clauses.",
+        "On an **asset sale** each asset must be transferred. A copyright assignment needs signed writing: Copyright, Designs and Patents Act 1988, s 90(3). Assigning a contract passes only the benefit; passing the burden needs a novation with all three parties' consent (Out-Law, 2023).",
+        "TUPE applies to a transfer of an undertaking or part of one, where an economic entity (an organised grouping of resources) retains its identity, and to service provision changes: reg 3(1) and (2).",
+        "On a relevant transfer, contracts of assigned employees, and the transferor's rights, duties and liabilities under them, pass automatically to the transferee: reg 4(1) and (2). An employee may object, which ends the contract without a dismissal: reg 4(7) and (8).",
+        "A dismissal whose sole or principal reason is the transfer is automatically unfair, unless there is an economic, technical or organisational reason entailing changes in the workforce: reg 7(1) to (3). Variations made because of the transfer are void: reg 4(4).",
+        "The transferor must give the transferee **employee liability information** at least 28 days before the transfer: reg 11(6). Affected employees' representatives must be informed, and consulted on any measures: reg 13(2) and (6).",
+        "For transfers from 1 July 2024, an employer with fewer than 50 employees, or transferring fewer than 10, may inform and consult employees directly where there are no representatives: reg 13A(1); SI 2023/1426, reg 8(1). Compensation: up to 13 weeks' pay: reg 16(3).",
+        "From 1 October 2026 the time limit for an inform or consult claim is **six months** (formerly three) from completion: reg 15(12); Employment Rights Act 2025, Sch 12 para 13(3). Stamp duty on share transfers is 0.5%: Finance Act 1999, Sch 13 para 3."
+      ],
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 3(1) and (2)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "GOV.UK, \"Business transfers, takeovers and TUPE\" (guidance), section \"When TUPE applies\"",
+          "url": "https://www.gov.uk/transfers-takeovers",
+          "kind": "official"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"Construction law terms: assignment and novation\" (Out-Law analysis, 14 July 2023), sections on assignment and novation",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/construction-law-terms-assignment-novation",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 4(1), (2), (4), (7) and (8)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 7(1) to (3)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/7",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 11(6)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 13(2) and (6)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 13A(1)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/13A",
+          "kind": "primary"
+        },
+        {
+          "cite": "Employment Rights (Amendment, Revocation and Transitional Provision) Regulations 2023 (SI 2023/1426), regs 8(1) and 9",
+          "url": "https://www.legislation.gov.uk/uksi/2023/1426/regulation/8",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 16(3)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/16",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 15(12)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/15",
+          "kind": "primary"
+        },
+        {
+          "cite": "Employment Rights Act 2025, Sch 12 para 13(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/12/paragraph/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "SI 2026/954, reg 3 (commencement on 1 October 2026)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/954/regulation/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Finance Act 1999, Sch 13 para 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1999/16/schedule/13/paragraph/3",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "structure-tupe-share-sale",
+      "type": "card",
+      "topic": "structure",
+      "level": 1,
+      "q": "Does TUPE apply when a buyer acquires all the shares in the company that employs the staff?",
+      "a": "No. TUPE applies to a transfer of an undertaking or business \"to another person\": Transfer of Undertakings (Protection of Employment) Regulations 2006, reg 3(1)(a). On a share sale the employing company is unchanged, and GOV.UK guidance states that the identity of the employer must change for TUPE to protect employees on a business transfer. Employment contracts simply continue with the same company.",
+      "sources": [
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 3(1)(a)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "GOV.UK, \"Business transfers, takeovers and TUPE\" (guidance), section \"When TUPE applies\"",
+          "url": "https://www.gov.uk/transfers-takeovers",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "structure-tupe-automatic-transfer",
+      "type": "card",
+      "topic": "structure",
+      "level": 1,
+      "q": "On an asset sale that is a relevant transfer under TUPE, what happens to the employees assigned to the business being sold?",
+      "a": "Their contracts transfer automatically and have effect as if made with the buyer, and the seller's rights, duties and liabilities under or in connection with them pass too, including past acts and omissions: Transfer of Undertakings (Protection of Employment) Regulations 2006, reg 4(1) and (2). Neither party can contract out of this, but an employee may object, which ends the contract without a dismissal: reg 4(7) and (8).",
+      "nz": "New Zealand has no general automatic transfer. Only employees in the categories in Schedule 1A (such as cleaning and food services) may elect to transfer on the same terms: Employment Relations Act 2000 (NZ), ss 69F and 69I. Others rely on the employee protection provision their agreement must contain: s 69OJ.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 4(1), (2), (7) and (8)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "Employment Relations Act 2000 (NZ), s 69F",
+          "url": "https://www.legislation.govt.nz/act/public/2000/24/en/latest/DLM59626",
+          "kind": "primary"
+        },
+        {
+          "cite": "Employment Relations Act 2000 (NZ), s 69I",
+          "url": "https://www.legislation.govt.nz/act/public/2000/24/en/latest/DLM59635",
+          "kind": "primary"
+        },
+        {
+          "cite": "Employment Relations Act 2000 (NZ), s 69OJ",
+          "url": "https://www.legislation.govt.nz/act/public/2000/24/en/latest/DLM59901",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "structure-tupe-claim-time-limit",
+      "type": "mcq",
+      "topic": "structure",
+      "level": 2,
+      "q": "A TUPE transfer completed on 2 November 2026. The transferor failed to inform and consult employee representatives. Within what period, as a rule, must the complaint be presented to an employment tribunal?",
+      "options": [
+        "Three months beginning with the date of completion",
+        "Six months beginning with the date of completion",
+        "Twelve months beginning with the date the employees learned of the failure",
+        "Two years beginning with the date of completion"
+      ],
+      "answer": 1,
+      "explain": "Regulation 15(12) now gives six months from completion, extendable where that was not reasonably practicable. Employment Rights Act 2025, Sch 12 para 13(3) replaced \"three\" with \"six\" from 1 October 2026, except where the relevant date (here, completion) fell before then: SI 2026/954, regs 3 and 4(1) and the Schedule.",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 15(12)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/15",
+          "kind": "primary"
+        },
+        {
+          "cite": "Employment Rights Act 2025, Sch 12 para 13(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/12/paragraph/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "SI 2026/954, reg 3 (commencement on 1 October 2026)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/954/regulation/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "SI 2026/954, reg 4(1) and (2)",
+          "url": "https://www.legislation.gov.uk/uksi/2026/954/regulation/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "SI 2026/954, Schedule, entry for reg 15(1) of the TUPE Regulations 2006",
+          "url": "https://www.legislation.gov.uk/uksi/2026/954/schedule",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "structure-scenario-product-line",
+      "type": "scenario",
+      "topic": "structure",
+      "level": 2,
+      "q": "A buyer wants only the analytics software product line of a UK seller, not the seller company. The product line has its own team of 12 developers, its own customer contracts and code written by staff and contractors. Advise on structure and what must be transferred.",
+      "points": [
+        "This is an asset (business) sale: the seller company stays with its owner, so each asset of the product line must be transferred under an asset purchase agreement.",
+        "Copyright in the code needs a written assignment signed by the seller: CDPA 1988, s 90(3). Check the seller owns contractor code, since the author is first owner: s 11(1).",
+        "Customer contracts: an assignment passes only the benefit; to pass the obligations the contract must be novated with each customer's consent (Out-Law, 2023). Check assignment restrictions.",
+        "A dedicated product line team is likely an organised grouping of resources, so the sale can be a relevant transfer of part of a business: TUPE reg 3(1)(a) and (2).",
+        "The assigned developers transfer automatically with the seller's liabilities to them: reg 4(1) and (2). Seek indemnities for pre-transfer liabilities and diligence on terms.",
+        "Employee liability information is due at least 28 days before completion (reg 11(6)); representatives must be informed and consulted (reg 13), and the buyer shares liability for compensation (reg 15(9)).",
+        "Dismissals by reason of the transfer are automatically unfair unless there is an economic, technical or organisational reason entailing changes in the workforce: reg 7(1) to (3)."
+      ],
+      "a": "Structure it as a sale of the product line's assets. The buyer needs a signed copyright assignment of the code (checking that contractor code was assigned to the seller first), novations of customer contracts where obligations are to move, and a TUPE plan: the dedicated developers will likely transfer automatically with their accrued liabilities, so the APA should allocate pre-completion employment liabilities, require timely employee liability information and compliance with the information and consultation duties.",
+      "sources": [
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 11(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"Construction law terms: assignment and novation\" (Out-Law analysis, 14 July 2023), sections on assignment and novation",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/construction-law-terms-assignment-novation",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 3(1)(a) and (2)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 4(1) and (2)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 11(6)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/11",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 13(2)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 15(9)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/15",
+          "kind": "primary"
+        },
+        {
+          "cite": "Transfer of Undertakings (Protection of Employment) Regulations 2006 (SI 2006/246), reg 7(1) to (3)",
+          "url": "https://www.legislation.gov.uk/uksi/2006/246/regulation/7",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "carve-outs-brief",
+      "type": "note",
+      "topic": "carve-outs",
+      "level": 1,
+      "q": "Carve-outs and transitional services: the brief",
+      "points": [
+        "In a **carve-out** the business sold relies on group systems, people and contracts that stay with the seller. A **transitional services agreement** (TSA) has the seller keep providing those services for a limited period while the buyer builds or buys its own.",
+        "In practice the TSA scope is the services the business received before completion, at the same standard, for a fixed term with limited extensions, priced at cost or cost plus, and with a separate exit and migration plan.",
+        "Third party software and services the seller uses may be licensed for its own group only; extending them to the buyer under the TSA can need the vendor's consent and a fee, so allocate that cost.",
+        "Where the seller processes the buyer's personal data under the TSA, it acts as processor and a written contract with the art 28(3) terms is needed: UK GDPR, art 28(3) and (9). Carve-out data separation can run for years (Harvard Law School Forum, 2019).",
+        "Shared IP is split by assigning it to one side with a licence to the other. A copyright assignment needs signed writing, and a licence binds the owner's successors except a purchaser without notice: Copyright, Designs and Patents Act 1988, s 90(3) and (4).",
+        "Shared contracts: assigning passes only the benefit; moving obligations needs a novation with the counterparty's consent (Out-Law, 2023). Where that is not obtained by completion, the parties commonly agree to hold the benefit and burden for each other.",
+        "A **wrong pockets** clause obliges each side to transfer assets, contracts or payments that end up with the wrong party after completion. Brand transition usually allows the buyer a short period to stop using the seller's marks.",
+        "Liability under a TSA is usually capped at or near the charges, because the seller is not a commercial supplier, while the buyer presses for step-in or migration help if services fail."
+      ],
+      "sources": [
+        {
+          "cite": "UK GDPR, art 28(2), (3) and (9)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "Harvard Law School Forum on Corporate Governance, \"Impact of the California Consumer Privacy Act on M&A\" (20 June 2019), passage on transitional services arrangements",
+          "url": "https://corpgov.law.harvard.edu/2019/06/20/impact-of-the-california-consumer-privacy-act-on-ma/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"Construction law terms: assignment and novation\" (Out-Law analysis, 14 July 2023), sections on assignment and novation",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/construction-law-terms-assignment-novation",
+          "kind": "secondary"
+        }
+      ],
+      "check": {
+        "status": "unverified",
+        "on": "2026-12-13",
+        "note": "Read today: UK GDPR, art 28(3) and (9) (point 4, first sentence); the Harvard Law School Forum 2019 post on carve-out data transfer lasting up to several years (point 4, second sentence); CDPA 1988, s 90(3) and (4) (point 5, second sentence); the Out-Law 2023 guide on assignment and novation (point 6, first sentence). Not supported by a source read today: points 1, 2, 3, 7 and 8, the split of shared IP by assignment with a licence back (point 5, first sentence) and the agreement to hold benefit and burden for each other (point 6, second sentence). Market practice stated from general knowledge; no secondary source on transitional services agreements could be read in this environment."
+      }
+    },
+    {
+      "id": "carve-outs-tsa-processor-terms",
+      "type": "card",
+      "topic": "carve-outs",
+      "level": 2,
+      "q": "After completion, the seller will keep hosting the carved-out business's customer database under a TSA, acting only on the buyer's instructions. What does UK data protection law require of the TSA?",
+      "a": "The seller processes on the buyer's behalf, so it is the buyer's processor. The processing must be governed by a written contract setting out its subject matter, duration, nature, purpose and data types, and requiring the art 28(3)(a) to (h) terms: documented instructions, confidentiality, security, sub-processor controls, assistance, deletion or return at the end, and audit: UK GDPR, art 28(3) and (9). Sub-processors need written authorisation: art 28(2).",
+      "nz": "New Zealand takes a different approach: information one agency holds for another, for example for safe custody or processing, is treated as held by the principal agency, and also by the holder if it uses or discloses it for its own purposes: Privacy Act 2020 (NZ), s 11(1) to (3).",
+      "tags": [
+        "nz-contrast"
+      ],
+      "tip": "Align art 28(3)(g) deletion or return with the TSA exit and migration plan.",
+      "sources": [
+        {
+          "cite": "UK GDPR, art 28(2), (3) and (9)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "Privacy Act 2020 (NZ), s 11",
+          "url": "https://www.legislation.govt.nz/act/public/2020/31/en/latest/LMS23318",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "carve-outs-scenario-saas-division",
+      "type": "scenario",
+      "topic": "carve-outs",
+      "level": 2,
+      "q": "A listed software group is selling its healthcare analytics division to a private equity buyer. The division runs on the group's shared cloud platform, uses group-owned code libraries also used by other divisions, and serves some customers under group-wide contracts. The buyer will need about a year to migrate. What are the main technology issues?",
+      "points": [
+        "A TSA is needed for hosting and support while the buyer migrates; carve-out data separation and transitional processing can run for a long period (Harvard Law School Forum, 2019).",
+        "Hosting the division's personal data on the buyer's instructions makes the seller a processor, so a written art 28(3) contract is required: UK GDPR, art 28(3) and (9).",
+        "The seller's own cloud vendors become sub-processors for the buyer and need the buyer's written authorisation: art 28(2).",
+        "Exit: the deletion or return obligation in art 28(3)(g) should dovetail with a migration plan and data handover at the end of the TSA.",
+        "Shared code libraries: decide who takes ownership. An assignment must be in signed writing (CDPA 1988, s 90(3)); a licence back or out binds later owners with notice (s 90(4)).",
+        "Group-wide customer contracts cannot simply be moved: assignment passes only the benefit, and moving obligations needs a novation with each customer's consent (Out-Law, 2023)."
+      ],
+      "a": "Put a TSA in place for hosting and support with a clear term and exit, and within it an art 28 processor contract because the seller will process the division's data on the buyer's instructions, including authorisation of the seller's cloud vendors as sub-processors and deletion or return at exit. Allocate the shared libraries by written assignment with a licence to the other side. Separate or novate the group-wide customer contracts with each customer's consent.",
+      "sources": [
+        {
+          "cite": "Harvard Law School Forum on Corporate Governance, \"Impact of the California Consumer Privacy Act on M&A\" (20 June 2019), passage on transitional services arrangements",
+          "url": "https://corpgov.law.harvard.edu/2019/06/20/impact-of-the-california-consumer-privacy-act-on-ma/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "UK GDPR, art 28(2), (3) and (9)",
+          "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+          "kind": "primary"
+        },
+        {
+          "cite": "Copyright, Designs and Patents Act 1988, s 90(3) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+          "kind": "primary"
+        },
+        {
+          "cite": "Pinsent Masons, \"Construction law terms: assignment and novation\" (Out-Law analysis, 14 July 2023), sections on assignment and novation",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/construction-law-terms-assignment-novation",
+          "kind": "secondary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "pe-vc-brief",
+      "type": "note",
+      "topic": "pe-vc",
+      "level": 1,
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "q": "Private equity and venture capital deals: the brief",
+      "points": [
+        "**Model documents.** UK Private Capital (formerly the BVCA) publishes model documents for early stage investment: subscription agreement, shareholders' agreement, articles and a summary of terms. They are drafted for a Series A round and are not suitable for seed rounds.",
+        "**Latest edition.** The current versions were published on 26 February 2025, replacing the February 2023 editions. Changes include revised IP, business systems and data protection warranties, new AI and insolvency warranties, and an optional undertaking to assist with a National Security and Investment Act call-in.",
+        "**Investor share terms** in the model articles include a liquidation preference and anti-dilution protection; the 2025 edition makes clear that the Investor Majority may waive the anti-dilution protection in whole or in part. The 2025 edition removed resignation from the bracketed Bad Leaver definition.",
+        "**W&I insurance** is increasingly used, particularly in competitive and private equity backed deals. The seller's liability is typically capped, often at £1, and the buyer usually takes the policy, so the insurer in effect steps into the seller's shoes.",
+        "**Tax cover on exits.** It is increasingly common for no tax deed to be given where the sellers are private equity houses, or for a limited tax deed to be given by management alone.",
+        "**Allotment.** Directors need authority from the articles or a resolution to allot shares, stating a maximum and an expiry of no more than five years: Companies Act 2006, s 551. A private company with one class of shares is exempt for that class: s 550.",
+        "**Pre-emption.** New equity securities must first be offered to ordinary shareholders pro rata: s 561. The articles or a special resolution can disapply this: ss 569 and 570.",
+        "**Articles and class rights.** Articles are amended by special resolution: s 21. Class rights are varied under the articles or, failing that, with consent of three quarters of the class in writing or a class special resolution: s 630(2) and (4)."
+      ],
+      "sources": [
+        {
+          "cite": "UK Private Capital, \"Model Documents For Early Stage Investments\" (web page)",
+          "url": "https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html",
+          "kind": "secondary"
+        },
+        {
+          "cite": "UK Private Capital, \"Model Documents for Early Stage Investments: key changes to February 2025 edition\" (26 February 2025)",
+          "url": "https://www.ukprivatecapital.co.uk/resource/bvca-model-documents-for-early-stage-investments-key-changes-to-february-2025-edition.html",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Pinsent Masons, \"The tax drawbacks of W&I insurance-backed transactions\" (Out-Law analysis, 20 September 2022)",
+          "url": "https://www.pinsentmasons.com/out-law/analysis/tax-drawbacks-wi-transactions",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Pinsent Masons, \"Tax deed and tax warranties\" (Out-Law guide)",
+          "url": "https://www.pinsentmasons.com/out-law/guides/tax-deed-and-tax-warranties",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Companies Act 2006, s 550",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/550",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 551",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/551",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 561",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/561",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 569",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/569",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 570",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/570",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 21",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/21",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 630",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/630",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "pe-vc-model-documents-2025",
+      "type": "card",
+      "topic": "pe-vc",
+      "level": 2,
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "q": "Which industry body publishes the standard UK venture capital documents, what does the suite contain, and when was it last updated?",
+      "a": "UK Private Capital, formerly the BVCA. Its model documents for early stage investments comprise a subscription agreement, shareholders' agreement, articles of association and a summary of terms (term sheet). They are drafted for a Series A round, not seed. The current edition was published on 26 February 2025, replacing the February 2023 versions.",
+      "tip": "Older material calls them the BVCA model documents: same suite, new name for the body.",
+      "sources": [
+        {
+          "cite": "UK Private Capital, \"Model Documents For Early Stage Investments\" (web page)",
+          "url": "https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html",
+          "kind": "secondary"
+        },
+        {
+          "cite": "UK Private Capital, \"Model Documents for Early Stage Investments: key changes to February 2025 edition\" (26 February 2025)",
+          "url": "https://www.ukprivatecapital.co.uk/resource/bvca-model-documents-for-early-stage-investments-key-changes-to-february-2025-edition.html",
+          "kind": "secondary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "pe-vc-series-a-share-approvals",
+      "type": "card",
+      "topic": "pe-vc",
+      "level": 1,
+      "tags": [
+        "nz-contrast"
+      ],
+      "q": "A private English company with only ordinary shares will issue a new class of Series A preferred shares. Which Companies Act 2006 approvals are needed?",
+      "a": "The s 550 exemption covers only shares of the existing single class, so the directors need authority to allot under s 551 (articles or resolution, with a maximum and expiry). Pre-emption under s 561 must be disapplied, by the articles or special resolution: s 570. Creating the new class with its rights means amending the articles by special resolution: s 21.",
+      "nz": "Under the Companies Act 1993 (NZ), the board may issue shares without shareholder authority, subject to the Act and the constitution: s 42. Pre-emptive rights in s 45 can be negated or modified by the constitution: s 45(3).",
+      "sources": [
+        {
+          "cite": "Companies Act 2006, s 550",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/550",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 551",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/551",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 561",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/561",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 570",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/570",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 21",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/21",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 1993 (NZ), s 42",
+          "url": "https://www.legislation.govt.nz/act/public/1993/105/en/latest/DLM320156",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 1993 (NZ), s 45",
+          "url": "https://www.legislation.govt.nz/act/public/1993/105/en/latest/DLM320160",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "life-sciences-brief",
+      "type": "note",
+      "topic": "life-sciences",
+      "level": 1,
+      "q": "Life sciences licensing basics: the brief",
+      "points": [
+        "An **exclusive licence** excludes all other persons, including the proprietor: Patents Act 1977, s 130(1). A licence that leaves the proprietor free to work the invention is not exclusive in that sense.",
+        "An exclusive licensee has the same right as the proprietor to sue for infringements after the date of the licence, and the proprietor must be made a party: s 67(1) and (3).",
+        "A licensee may grant sub-licences only to the extent that the licence so provides: s 30(4)(a). An assignment or mortgage of a patent is void unless in writing signed by or on behalf of the assignor: s 30(6).",
+        "One co-owner cannot grant a licence or assign a share without the consent of the others, subject to any agreement: s 36(3).",
+        "The grant of a licence is a registrable transaction for priority purposes: s 33(3)(c). An exclusive licensee who does not register within six months may lose costs for earlier infringements: s 68.",
+        "Acts done for experimental purposes relating to the subject-matter of the invention do not infringe: s 60(5)(b). Medicinal product assessment, such as testing to obtain a marketing authorisation, is treated as experimental: s 60(6D) and (6E).",
+        "From 1 May 2026 the Competition Act 1998 (Technology Transfer Agreements Block Exemption) Order 2026 replaced the assimilated TTBER, which expired at the end of 30 April 2026: art 1(1) and Explanatory Note.",
+        "The Order applies market share thresholds of 20% combined for competitors and 30% each for non-competitors: art 5. It ceases to have effect at the end of 31 December 2038: art 16."
+      ],
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Patents Act 1977, s 130(1), definition of \"exclusive licence\"",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/130",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 67",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/67",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 30(4) and (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/30",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 36(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/36",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 33(3)(c)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/33",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 68",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/68",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 60(5)(b) and (6D) to (6G)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/60",
+          "kind": "primary"
+        },
+        {
+          "cite": "Competition Act 1998 (Technology Transfer Agreements Block Exemption) Order 2026 (SI 2026/369), arts 1(1), 5 and 16, and Explanatory Note",
+          "url": "https://www.legislation.gov.uk/uksi/2026/369/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "life-sciences-exclusive-licence",
+      "type": "card",
+      "topic": "life-sciences",
+      "level": 1,
+      "q": "Under the Patents Act 1977, what makes a patent licence \"exclusive\", and what right does that give the licensee?",
+      "a": "An exclusive licence confers rights on the licensee, or the licensee and persons it authorises, to the exclusion of all other persons, including the proprietor: s 130(1). The exclusive licensee has the same right as the proprietor to sue for infringements committed after the date of the licence, with the proprietor made a party: s 67(1) and (3).",
+      "tip": "If the licensor keeps the right to work the invention itself, the licence is not exclusive within s 130(1), whatever the parties call it.",
+      "sources": [
+        {
+          "cite": "Patents Act 1977, s 130(1), definition of \"exclusive licence\"",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/130",
+          "kind": "primary"
+        },
+        {
+          "cite": "Patents Act 1977, s 67",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/67",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "life-sciences-medicinal-assessment",
+      "type": "card",
+      "topic": "life-sciences",
+      "level": 2,
+      "q": "Does testing a patented compound to generate data for a marketing authorisation infringe a UK patent?",
+      "a": "No, if it is a medicinal product assessment. Acts done for experimental purposes relating to the invention do not infringe: Patents Act 1977, s 60(5)(b). A medicinal product assessment is treated as experimental: s 60(6D). That covers testing to provide data for obtaining or varying an authorisation, in the UK or elsewhere, or for a public health body's assessment of the product: s 60(6E).",
+      "sources": [
+        {
+          "cite": "Patents Act 1977, s 60(5)(b) and (6D) to (6G)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/60",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "life-sciences-licence-economics",
+      "type": "card",
+      "topic": "life-sciences",
+      "level": 2,
+      "q": "How is the money in a typical life sciences patent licence structured, and what does the licensor ask for to protect its income?",
+      "a": "In practice: an upfront fee, milestone payments tied to development, regulatory and sales events, and royalties on net sales. Because royalties depend on the licensee's efforts, the licensor asks for diligence obligations, reporting and audit rights, and a share of sub-licence income. A licensee may sub-license only so far as the licence provides: Patents Act 1977, s 30(4)(a).",
+      "tip": "Read the definition of net sales first: it decides what the royalty is really worth.",
+      "sources": [
+        {
+          "cite": "Patents Act 1977, s 30(4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/37/section/30",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "unverified",
+        "on": "2026-12-13",
+        "note": "Market practice stated from general knowledge; no secondary source on licence payment structures could be read in this environment. Only the sub-licensing rule rests on the cited section."
+      }
+    },
+    {
+      "id": "life-sciences-ttbeo-2026",
+      "type": "mcq",
+      "topic": "life-sciences",
+      "level": 3,
+      "q": "Two competing biotech companies sign a UK patent licence in June 2026. Which instrument may give it a block exemption from the Chapter I prohibition, and on what market share condition for the contract products?",
+      "options": [
+        "The assimilated Technology Transfer Block Exemption Regulation (EU) No 316/2014, if the parties' combined share does not exceed 20%",
+        "The Competition Act 1998 (Technology Transfer Agreements Block Exemption) Order 2026, if each party's share does not exceed 30%",
+        "The Competition Act 1998 (Technology Transfer Agreements Block Exemption) Order 2026, if the parties' combined share does not exceed 20%",
+        "None: since 2026 a technology transfer agreement must be notified to the CMA for an individual exemption"
+      ],
+      "answer": 2,
+      "explain": "The 2026 Order applies from 1 May 2026, replacing the assimilated TTBER, which expired at the end of 30 April 2026: art 1(1). For competitors the combined share of any relevant market for the contract products must not exceed 20%, with a technology market test as well: art 5(1) and (2). The 30% test is for non-competitors: art 5(4).",
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "sources": [
+        {
+          "cite": "Competition Act 1998 (Technology Transfer Agreements Block Exemption) Order 2026 (SI 2026/369), arts 1(1) and 5, and Explanatory Note",
+          "url": "https://www.legislation.gov.uk/uksi/2026/369/made",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "regulatory-brief",
+      "type": "note",
+      "topic": "regulatory",
+      "level": 1,
+      "q": "Investment screening and merger control: the brief",
+      "points": [
+        "**Call-in.** The Secretary of State may call in a trigger event that may give rise to a national security risk: NSI Act 2021, s 1(1). Limits: 6 months from awareness, 5 years from the event (none for a void notifiable acquisition): s 2(2), (3).",
+        "**Control of an entity** is gained when shares or votes pass more than 25%, more than 50% or 75% or more, on acquiring votes able to pass or block any class of resolution, or on gaining material influence: s 8(2), (5), (6) and (8).",
+        "**Assets count too.** Qualifying assets include ideas, information or techniques with economic value, such as trade secrets, databases, source code, algorithms and software: s 7(4)(c) and (5). Control means a new or greater ability to use or direct the use of the asset: s 9.",
+        "**Mandatory notification** applies where control of a qualifying entity active in one of 17 specified areas (such as artificial intelligence, data infrastructure and computing hardware) is gained under s 8(2), (5) or (6): ss 6(2) and 14(1). Asset acquisitions are not covered (GOV.UK guidance).",
+        "**Consequences.** A notifiable acquisition completed without approval is void: s 13(1). Completing it without reasonable excuse is an offence: s 32. The maximum fixed penalty for a business is the higher of 5% of worldwide turnover and £10 million: s 41(1).",
+        "**Timetable.** Once a mandatory notice is accepted, the government has a review period of 30 working days to call in or clear: s 14(8) and (9). A call-in starts an assessment period of 30 working days, extendable by 45 and then by agreement: s 23.",
+        "**Merger control.** Jurisdiction needs target UK turnover over £100 million, a 25% share of supply where a party has UK turnover over £10 million, or the hybrid test (33% share plus £350 million UK turnover): Enterprise Act 2002, s 23(1), (2) and (4C) to (4F).",
+        "**Timing tools.** The CMA can refer a completed merger within four months of completion, or of material facts being notified to it or made public: Enterprise Act 2002, s 24. It can make an initial enforcement order to prevent pre-emptive action: s 72."
+      ],
+      "sources": [
+        {
+          "cite": "National Security and Investment Act 2021, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 7",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/7",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 8",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/8",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 9",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 6",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 13",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 14",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/14",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 23",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/23",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 32",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/32",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 41",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/41",
+          "kind": "primary"
+        },
+        {
+          "cite": "Cabinet Office, \"National Security and Investment Act: guidance on acquisitions\", section \"Check if you need to tell the government about your acquisition\"",
+          "url": "https://www.gov.uk/guidance/national-security-and-investment-act-guidance-on-acquisitions",
+          "kind": "official"
+        },
+        {
+          "cite": "Enterprise Act 2002, s 23",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/23",
+          "kind": "primary"
+        },
+        {
+          "cite": "Enterprise Act 2002, s 24",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/24",
+          "kind": "primary"
+        },
+        {
+          "cite": "Enterprise Act 2002, s 72",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/72",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "regulatory-nsi-source-code-asset",
+      "type": "card",
+      "topic": "regulatory",
+      "level": 2,
+      "q": "A buyer acquires only a UK company's source code and related trade secrets, not its shares. Can the National Security and Investment Act 2021 apply?",
+      "a": "Yes. Qualifying assets include ideas, information or techniques with economic value, such as trade secrets, source code, algorithms and software, if used in connection with UK activities or supplies: s 7(4)(c), (5) and (6). Control is gained if the buyer can use, or direct the use of, the asset: s 9. Asset deals are not subject to mandatory notification, but they can be notified voluntarily or called in: s 1.",
+      "tip": "In an IP-only carve-out, ask whether a voluntary notification is worth making to remove call-in risk.",
+      "sources": [
+        {
+          "cite": "National Security and Investment Act 2021, s 7(4) to (6)",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/7",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 9",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/9",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 1(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Cabinet Office, \"National Security and Investment Act: guidance on acquisitions\", section \"When you will be legally required to tell the government about your acquisition\"",
+          "url": "https://www.gov.uk/guidance/national-security-and-investment-act-guidance-on-acquisitions",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "regulatory-ea-s23-jurisdiction",
+      "type": "card",
+      "topic": "regulatory",
+      "level": 1,
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "q": "What are the three jurisdictional tests for a UK relevant merger situation under the Enterprise Act 2002, s 23, as amended from 1 January 2025?",
+      "a": "(1) The target's UK turnover exceeds £100 million: s 23(1). (2) The merger creates or increases a 25% share of supply, and the target or another party has UK turnover over £10 million: s 23(2) to (4). (3) The hybrid test: one party has a 33% share of supply and UK turnover over £350 million, and the other has a UK nexus: s 23(4C) to (4G).",
+      "tip": "A government consultation of 20 January 2026 proposed closed lists of factors for the share of supply and material influence tests. As at 13 December 2026 the outcome had not been published.",
+      "sources": [
+        {
+          "cite": "Enterprise Act 2002, s 23(1), (2) and (4C) to (4G), as amended by the Digital Markets, Competition and Consumers Act 2024, Sch 4 para 2",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/23",
+          "kind": "primary"
+        },
+        {
+          "cite": "Department for Business and Trade, \"Refining our competition regime\" (consultation, 20 January 2026), consultation page",
+          "url": "https://www.gov.uk/government/consultations/refining-our-competition-regime",
+          "kind": "official"
+        },
+        {
+          "cite": "Department for Business and Trade, \"Refining our competition regime\" (consultation document), paras 81 to 88",
+          "url": "https://assets.publishing.service.gov.uk/media/696e4aa4bbcea094189e23b7/refining-our-competition-regime.pdf",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "regulatory-nsi-2026-sector-reforms",
+      "type": "card",
+      "topic": "regulatory",
+      "level": 3,
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "q": "What changes to the 17 mandatory notification areas did the government announce on 12 March 2026, and are they in force?",
+      "a": "After consultation, the government announced that off-the-shelf AI would leave mandatory notification, semiconductors and critical minerals would get their own schedules, and major water companies would be added. The current rules stay in force until new regulations come into force. As at 13 December 2026, legislation.gov.uk showed no instrument making these changes to SI 2021/1264.",
+      "sources": [
+        {
+          "cite": "Cabinet Office, \"Greater certainty for British businesses as national security investment rules refined\" (press release, 12 March 2026), body and notes to editors",
+          "url": "https://www.gov.uk/government/news/greater-certainty-for-british-businesses-as-national-security-investment-rules-refined",
+          "kind": "official"
+        },
+        {
+          "cite": "legislation.gov.uk, changes affecting the National Security and Investment Act 2021 (Notifiable Acquisition) (Specification of Qualifying Entities) Regulations 2021 (SI 2021/1264)",
+          "url": "https://www.legislation.gov.uk/changes/affected/uksi/2021/1264",
+          "kind": "official"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "regulatory-nsi-void-any-acquirer",
+      "type": "mcq",
+      "topic": "regulatory",
+      "level": 1,
+      "tags": [
+        "nz-contrast"
+      ],
+      "q": "A UK-owned investor buys 40% of the shares in a UK company that develops artificial intelligence of a kind specified for mandatory notification under the National Security and Investment Act 2021. It completes without approval. What is the effect on the acquisition?",
+      "options": [
+        "Nothing, because the Act screens only overseas acquirers",
+        "It is valid, but the Secretary of State may call it in within 6 months",
+        "It is void",
+        "It is voidable at the option of the target company"
+      ],
+      "answer": 2,
+      "explain": "A notifiable acquisition completed without the Secretary of State's approval is void: s 13(1). The duty to notify in s 14(1) applies to \"a person\" gaining control, with no test of nationality, so UK acquirers are caught. Completing without reasonable excuse is also an offence: s 32.",
+      "nz": "The Overseas Investment Act 2005 (NZ) requires consent only for an overseas investment in sensitive land or significant business assets: s 10(1). A New Zealand buyer is outside it, whereas the UK Act applies to any acquirer.",
+      "sources": [
+        {
+          "cite": "National Security and Investment Act 2021, s 13(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 14(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/14",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 32",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/32",
+          "kind": "primary"
+        },
+        {
+          "cite": "Overseas Investment Act 2005 (NZ), s 10(1)",
+          "url": "https://www.legislation.govt.nz/act/public/2005/82/en/latest/DLM358014",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "regulatory-scenario-us-fund-ai-cyber",
+      "type": "scenario",
+      "topic": "regulatory",
+      "level": 2,
+      "tags": [
+        "live"
+      ],
+      "asAt": "2026-12-13",
+      "q": "A US private equity fund will buy 30% of the shares in a UK company that develops artificial intelligence for cybersecurity products. Signing is next week and the parties want to complete the same day. What regulatory points should the buyer's team raise?",
+      "points": [
+        "Going from 25% or less to more than 25% of shares is a trigger event: National Security and Investment Act 2021, s 8(2)(a).",
+        "If the target's UK activities fall within a specified area (artificial intelligence, and possibly cryptographic authentication or defence), a mandatory notice is needed before completion: ss 6(2) and 14(1).",
+        "Simultaneous signing and completion will not work for a notifiable acquisition: completion without approval is void and an offence: ss 13(1) and 32.",
+        "Make clearance a condition. The review period is 30 working days after acceptance; a call-in adds an assessment period of 30 plus 45 working days: ss 14(9) and 23.",
+        "The fund's US ownership is not what triggers the Act: the duty applies to any person gaining control: s 14(1).",
+        "Planned reforms announced on 12 March 2026 would take off-the-shelf AI out of mandatory notification, but the current rules apply until new regulations are in force.",
+        "Check UK merger control: target UK turnover over £100 million or a 25% share of supply test: Enterprise Act 2002, s 23(1) and (2)."
+      ],
+      "a": "Treat the deal as potentially notifiable. A 30% stake crosses the 25% threshold, and an AI developer is likely to fall within a specified area, so the fund must notify and obtain approval before completing, or the acquisition is void. Split signing and completion, make NSI clearance a condition precedent, and allow for the review period and a possible call-in. Run the Enterprise Act thresholds in parallel.",
+      "sources": [
+        {
+          "cite": "National Security and Investment Act 2021, s 8(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/8",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 6(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/6",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 13(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/13",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 14",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/14",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 23",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/23",
+          "kind": "primary"
+        },
+        {
+          "cite": "National Security and Investment Act 2021, s 32",
+          "url": "https://www.legislation.gov.uk/ukpga/2021/25/section/32",
+          "kind": "primary"
+        },
+        {
+          "cite": "Cabinet Office, \"National Security and Investment Act: guidance on acquisitions\", list of the 17 areas",
+          "url": "https://www.gov.uk/guidance/national-security-and-investment-act-guidance-on-acquisitions",
+          "kind": "official"
+        },
+        {
+          "cite": "Cabinet Office, \"Greater certainty for British businesses as national security investment rules refined\" (press release, 12 March 2026)",
+          "url": "https://www.gov.uk/government/news/greater-certainty-for-british-businesses-as-national-security-investment-rules-refined",
+          "kind": "official"
+        },
+        {
+          "cite": "Enterprise Act 2002, s 23",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/23",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "signing-brief",
+      "type": "note",
+      "topic": "signing",
+      "level": 1,
+      "q": "Signing: deeds, execution and electronic signatures: the brief",
+      "points": [
+        "**A deed** must make clear on its face that it is intended to be a deed, and be validly executed as one: Law of Property (Miscellaneous Provisions) Act 1989, s 1(2). Being under seal is not enough to show that intention: s 1(2A).",
+        "**Individuals** execute a deed by signing in the presence of a witness who attests the signature (or by signing at their direction before two witnesses), and by delivering it as a deed: s 1(3).",
+        "**Company contracts** may be made under the common seal or by a person acting under the company's express or implied authority: Companies Act 2006, s 43(1).",
+        "**Company documents** are executed by the seal, by two authorised signatories (directors, and any secretary), or by one director in the presence of an attesting witness: s 44(1) to (3). A good faith purchaser may rely on apparent due execution: s 44(5).",
+        "**Company deeds** must be duly executed and delivered as a deed; delivery is presumed on execution unless a contrary intention is proved: s 46. Overseas companies may instead use any method allowed by the law of their place of incorporation: SI 2009/1917, reg 4.",
+        "**Why use a deed.** A power of attorney must be executed as a deed: Powers of Attorney Act 1971, s 1(1). An action on a specialty, such as a deed, has a 12 year limitation period: Limitation Act 1980, s 8(1).",
+        "**Electronic signatures** are admissible in evidence on authenticity and integrity: Electronic Communications Act 2000, s 7(1). The 2019 Law Commission report, endorsed by the government, confirmed they can validly execute documents. For certainty a witness should be physically present (Law Society Q&A, para 1.2).",
+        "**Virtual signings.** For a deed, the signature and attestation must form part of the same physical document, so a signature page signed on a draft cannot simply be moved to the final version: Mercury, [2008] EWHC 2721 (Admin) at [40]."
+      ],
+      "sources": [
+        {
+          "cite": "Law of Property (Miscellaneous Provisions) Act 1989, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1989/34/section/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 43",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/43",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 44",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/44",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 46",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/46",
+          "kind": "primary"
+        },
+        {
+          "cite": "Overseas Companies (Execution of Documents and Registration of Charges) Regulations 2009 (SI 2009/1917), reg 4",
+          "url": "https://www.legislation.gov.uk/uksi/2009/1917/regulation/4",
+          "kind": "primary"
+        },
+        {
+          "cite": "Powers of Attorney Act 1971, s 1(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1971/27/section/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Limitation Act 1980, s 8(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/8",
+          "kind": "primary"
+        },
+        {
+          "cite": "Electronic Communications Act 2000, s 7",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/7/section/7",
+          "kind": "primary"
+        },
+        {
+          "cite": "Law Society, \"Q&A on how to use electronic signatures and complete virtual executions\" (6 January 2021), paras 1.1, 1.2 and 6.2",
+          "url": "https://www.lawsociety.org.uk/Topics/Business-management/Guides/QA-on-how-to-use-electronic-signatures-and-complete-virtual-executions",
+          "kind": "secondary"
+        },
+        {
+          "cite": "R (on the application of Mercury Tax Group Ltd) v HM Commissioners of Revenue and Customs [2008] EWHC 2721 (Admin) (High Court) at [39] and [40]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2008/2721",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "signing-ca-s44-sole-director",
+      "type": "card",
+      "topic": "signing",
+      "level": 1,
+      "tags": [
+        "nz-contrast"
+      ],
+      "q": "A private English company has one director and no secretary. How can it execute a document without a common seal?",
+      "a": "By the director signing in the presence of a witness who attests the signature: Companies Act 2006, s 44(2)(b). The two authorised signatories route in s 44(2)(a) is not available, because authorised signatories are the directors and, where the company has one, the secretary: s 44(3).",
+      "nz": "Under the Companies Act 1993 (NZ), s 180(1)(a), a deed-type obligation is signed by two or more directors, or by a sole director whose signature is witnessed. There is no NZ equivalent of the unwitnessed director and secretary route.",
+      "sources": [
+        {
+          "cite": "Companies Act 2006, s 44(1) to (3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/44",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 1993 (NZ), s 180(1)(a)",
+          "url": "https://www.legislation.govt.nz/act/public/1993/105/en/latest/DLM320845",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "signing-remote-witness",
+      "type": "card",
+      "topic": "signing",
+      "level": 2,
+      "tags": [
+        "nz-contrast"
+      ],
+      "q": "Can a director sign a deed electronically while the attesting witness watches by video call?",
+      "a": "The electronic signature is not the problem: electronic signatures are admissible and can validly execute documents (Electronic Communications Act 2000, s 7; Law Society Q&A, para 6.2). The difficulty is witnessing. The statutes require signature \"in the presence of\" a witness: Companies Act 2006, s 44(2)(b). The Law Society's view is that, to be certain, the witness must be physically present (Q&A, para 1.2).",
+      "nz": "For a New Zealand deed, the Property Law Act 2007 (NZ), s 9(7), requires that the witness not be a party, sign the deed, and (if signing in New Zealand) add their locality and occupation.",
+      "tip": "If witnessing is awkward, have two authorised signatories sign instead: no witness is needed under s 44(2)(a).",
+      "sources": [
+        {
+          "cite": "Electronic Communications Act 2000, s 7(1) and (2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/7/section/7",
+          "kind": "primary"
+        },
+        {
+          "cite": "Companies Act 2006, s 44(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/44",
+          "kind": "primary"
+        },
+        {
+          "cite": "Law Society, \"Q&A on how to use electronic signatures and complete virtual executions\" (6 January 2021), paras 1.1, 1.2 and 6.2",
+          "url": "https://www.lawsociety.org.uk/Topics/Business-management/Guides/QA-on-how-to-use-electronic-signatures-and-complete-virtual-executions",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Property Law Act 2007 (NZ), s 9(7)",
+          "url": "https://www.legislation.govt.nz/act/public/2007/91/en/latest/DLM969116",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "signing-mercury-signature-pages",
+      "type": "mcq",
+      "topic": "signing",
+      "level": 2,
+      "q": "Before a deed is finalised, an individual signs the signature page of a draft in front of a witness. Later the page is detached and attached to the amended final version. Is the deed validly executed?",
+      "options": [
+        "Yes, if the individual authorised the later changes",
+        "Yes, because delivery happens only when the final version is released",
+        "No, because the signature and attestation must form part of the same physical document that is the deed",
+        "Yes, provided the signature page was scanned and emailed rather than posted"
+      ],
+      "answer": 2,
+      "explain": "In Mercury the court held that the wording of the Law of Property (Miscellaneous Provisions) Act 1989, s 1(3), requires the signature and attestation to form part of the same physical document that constitutes the deed, and declined to accept recycling of a signature page from one document into another: [2008] EWHC 2721 (Admin) at [39] and [40].",
+      "tip": "The Law Society's 2010 virtual signings practice note sets out signing protocols developed to stay consistent with Mercury.",
+      "sources": [
+        {
+          "cite": "R (on the application of Mercury Tax Group Ltd) v HM Commissioners of Revenue and Customs [2008] EWHC 2721 (Admin) (High Court) at [39] and [40]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2008/2721",
+          "kind": "primary"
+        },
+        {
+          "cite": "Law of Property (Miscellaneous Provisions) Act 1989, s 1(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1989/34/section/1",
+          "kind": "primary"
+        },
+        {
+          "cite": "Law Society, \"Q&A on how to use electronic signatures and complete virtual executions\" (6 January 2021), introduction and para 10.1",
+          "url": "https://www.lawsociety.org.uk/Topics/Business-management/Guides/QA-on-how-to-use-electronic-signatures-and-complete-virtual-executions",
+          "kind": "secondary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "us-uk-brief",
+      "type": "note",
+      "topic": "us-uk",
+      "level": 1,
+      "q": "US and UK deal terms compared: the brief",
+      "points": [
+        "The English contract is a share purchase agreement between the buyer and the selling shareholders; US deals often use a merger or stock purchase agreement, frequently with the target as a party (Ashurst Perkins Coie, 2025).",
+        "Price: **locked box** pricing, fixed on a historic balance sheet with a promise to repay leakage, is common in the UK; the US more often uses **closing accounts** with a post-closing adjustment (Ashurst Perkins Coie, 2025; Harvard Law School Forum, 2017).",
+        "Deal certainty: a UK seller expects the buyer to be on risk from signing, with conditions mostly regulatory (the National Security and Investment Act 2021 is particularly relevant for technology deals). Material adverse change and financing conditions are rare and resisted (Ashurst Perkins Coie, 2025).",
+        "English sellers **warrant** but resist **representing**, to avoid misrepresentation remedies; in the US the terms are used interchangeably, and a general indemnity for breach is common there but adds little in England (Ashurst Perkins Coie, 2025; Harvard, 2017).",
+        "Disclosure: the UK uses a disclosure letter and sellers seek general disclosure of the data room; US practice uses specific disclosure schedules (Ashurst Perkins Coie, 2025).",
+        "Buyer knowledge: a UK seller seeks an anti-sandbagging clause; a US buyer seeks a pro-sandbagging clause, and Delaware courts have allowed claims despite knowledge even where the contract is silent (Ashurst Perkins Coie, 2025).",
+        "Limitations: UK deals use de minimis, basket and cap, with **tipping baskets** common; US deals more often use a **deductible** (Ashurst Perkins Coie, 2025).",
+        "W&I insurance is entrenched in the UK, often with a nominal £1 seller cap and so broader warranties and fewer escrows; it is growing but less prevalent in the US (Ashurst Perkins Coie, 2025)."
+      ],
+      "sources": [
+        {
+          "cite": "Ashurst Perkins Coie, \"Tech M&A: Mind the Gap - Bridging UK and US market practice in M&A\" (29 May 2025)",
+          "url": "https://www.ashurstperkinscoie.com/en/insights/tech-ma-mind-the-gap-bridging-uk-and-us-market-practice-in-ma/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "C Geffen, \"Private M&A Deal Terms: UK vs. US Markets\", Harvard Law School Forum on Corporate Governance (19 May 2017), paras 1 to 5",
+          "url": "https://corpgov.law.harvard.edu/2017/05/19/private-ma-deal-terms-uk-vs-us-markets/",
+          "kind": "secondary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "us-uk-locked-box",
+      "type": "card",
+      "topic": "us-uk",
+      "level": 1,
+      "q": "What is a locked box price mechanism, and how does it differ from completion (closing) accounts?",
+      "a": "A locked box fixes the price on an agreed historic balance sheet; economic risk passes from the locked box date, and the seller promises to repay leakage other than agreed permitted leakage. Completion accounts set a provisional price, adjusted after completion to actual debt, cash and working capital. Locked boxes are common in the UK, closing accounts in the US (Ashurst Perkins Coie, 2025; Harvard Law School Forum, 2017).",
+      "tip": "For a locked box, the buyer's diligence focus moves to the locked box accounts and the leakage definition.",
+      "sources": [
+        {
+          "cite": "Ashurst Perkins Coie, \"Tech M&A: Mind the Gap - Bridging UK and US market practice in M&A\" (29 May 2025)",
+          "url": "https://www.ashurstperkinscoie.com/en/insights/tech-ma-mind-the-gap-bridging-uk-and-us-market-practice-in-ma/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "C Geffen, \"Private M&A Deal Terms: UK vs. US Markets\", Harvard Law School Forum on Corporate Governance (19 May 2017), paras 1 to 5",
+          "url": "https://corpgov.law.harvard.edu/2017/05/19/private-ma-deal-terms-uk-vs-us-markets/",
+          "kind": "secondary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "us-uk-sandbagging",
+      "type": "card",
+      "topic": "us-uk",
+      "level": 2,
+      "q": "A US buyer asks for a \"pro-sandbagging\" clause in an English SPA. What is the issue, and what does Infiniteland add?",
+      "a": "In practice UK sellers seek an anti-sandbagging clause; US buyers seek to claim even for known breaches (Ashurst Perkins Coie, 2025). In Infiniteland Ltd v Artisan Contracting Ltd [2005] EWCA Civ 758 at [79], the court noted Eurocopy v Teesdale: a defence that a knowing buyer had not overpaid survived strike-out despite a pro-buyer clause. Under the Infiniteland clause actual knowledge barred reliance on the saving provision: at [81].",
+      "sources": [
+        {
+          "cite": "Ashurst Perkins Coie, \"Tech M&A: Mind the Gap - Bridging UK and US market practice in M&A\" (29 May 2025)",
+          "url": "https://www.ashurstperkinscoie.com/en/insights/tech-ma-mind-the-gap-bridging-uk-and-us-market-practice-in-ma/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Infiniteland Ltd v Artisan Contracting Ltd [2005] EWCA Civ 758 (Court of Appeal) at [79] and [81]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/758",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "us-uk-interview-us-client",
+      "type": "interview",
+      "topic": "us-uk",
+      "level": 2,
+      "q": "A US client is buying an English technology company. What will surprise them about the English purchase agreement?",
+      "testing": "Whether you know the main differences in English private M&A practice and can explain why they exist.",
+      "points": [
+        "Locked box pricing with leakage protection rather than closing accounts (Ashurst Perkins Coie, 2025).",
+        "Few conditions: no financing condition, rarely a MAC, limited bring-down; regulatory conditions such as the National Security and Investment Act 2021 do feature.",
+        "Warranties are not representations, so no rescission or tort measure, and no general indemnity for breach; specific indemnities only for known risks.",
+        "Disclosure letter with general disclosure of the data room, against US-style specific schedules.",
+        "Anti-sandbagging pressure from sellers, and Infiniteland ([2005] EWCA Civ 758) as the English reference point on buyer knowledge.",
+        "Tipping baskets, contractual time limits and notice of claim clauses acting as a contractual limitation period (Drax [2024] EWCA Civ 477).",
+        "W&I insurance with a £1 seller cap, and fewer escrows or holdbacks."
+      ],
+      "a": "Frame it as risk allocation: in England the buyer is on risk from signing and relies on diligence, warranties qualified by disclosure, specific indemnities and W&I insurance, rather than conditions, representations and general indemnities. Then walk through price, conditions, warranties, disclosure, knowledge, limitations and insurance.",
+      "sources": [
+        {
+          "cite": "Ashurst Perkins Coie, \"Tech M&A: Mind the Gap - Bridging UK and US market practice in M&A\" (29 May 2025)",
+          "url": "https://www.ashurstperkinscoie.com/en/insights/tech-ma-mind-the-gap-bridging-uk-and-us-market-practice-in-ma/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "C Geffen, \"Private M&A Deal Terms: UK vs. US Markets\", Harvard Law School Forum on Corporate Governance (19 May 2017), paras 1 to 5",
+          "url": "https://corpgov.law.harvard.edu/2017/05/19/private-ma-deal-terms-uk-vs-us-markets/",
+          "kind": "secondary"
+        },
+        {
+          "cite": "Infiniteland Ltd v Artisan Contracting Ltd [2005] EWCA Civ 758 (Court of Appeal) at [79] and [81]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/758",
+          "kind": "primary"
+        },
+        {
+          "cite": "Drax Smart Generation Holdco Ltd v Scottish Power Retail Holdings Ltd [2024] EWCA Civ 477 (Court of Appeal) at [47] and [49]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/477",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    }
+  ],
+  "sets": [
+    {
+      "id": "deal-support",
+      "title": "Deal support: everything",
+      "note": "The whole deals pack, plus the items in the contracts and data protection packs that are tagged as useful for deal support.",
+      "include": [
+        {
+          "pack": "deals"
+        },
+        {
+          "pack": "contracts",
+          "tags": [
+            "deal-support"
+          ]
+        },
+        {
+          "pack": "data-protection",
+          "tags": [
+            "deal-support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "due-diligence",
+      "title": "Due diligence",
+      "note": "The team's role, IP ownership, commercial contracts and data protection in due diligence.",
+      "include": [
+        {
+          "pack": "deals",
+          "topics": [
+            "role",
+            "ip-title",
+            "contracts-dd",
+            "data-dd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "must-know",
+      "title": "Must know cold",
+      "note": "Every level 1 item in the three public packs.",
+      "include": [
+        {
+          "pack": "deals",
+          "levelMax": 1
+        },
+        {
+          "pack": "contracts",
+          "levelMax": 1
+        },
+        {
+          "pack": "data-protection",
+          "levelMax": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "format": 1,
+  "id": "example-pack",
+  "title": "Example pack",
+  "subtitle": "One item of each type, to show the format",
+  "audience": "public",
+  "version": "2026.12.13",
+  "asAt": "2026-12-13",
+  "topics": [
+    {
+      "id": "liability",
+      "title": "Limiting liability",
+      "summary": "How the Unfair Contract Terms Act 1977 controls exclusion and limitation clauses between businesses."
+    }
+  ],
+  "items": [
+    {
+      "id": "liability-brief",
+      "type": "note",
+      "topic": "liability",
+      "level": 1,
+      "q": "Limiting liability between businesses: the brief",
+      "points": [
+        "The **Unfair Contract Terms Act 1977** (UCTA) controls exclusion and limitation clauses between businesses. Sections 2 and 3 do not apply to consumer contracts, which are dealt with by the Consumer Rights Act 2015: ss 2(4) and 3(3).",
+        "Liability for death or personal injury resulting from negligence cannot be excluded or restricted at all: s 2(1).",
+        "Liability for other loss or damage caused by negligence can be excluded or restricted only so far as the term satisfies the requirement of reasonableness: s 2(2).",
+        "Where one party deals on the other's **written standard terms of business**, the other cannot exclude or restrict liability for its own breach of contract unless the term is reasonable: s 3.",
+        "Reasonableness is judged as at the time the contract was made, and the party relying on the term must show that it is reasonable: s 11(1) and (5)."
+      ],
+      "sources": [
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-ucta-s2-death",
+      "type": "card",
+      "topic": "liability",
+      "level": 1,
+      "q": "Can a business use a contract term to exclude liability for death or personal injury caused by its negligence?",
+      "a": "No. A contract term or notice cannot exclude or restrict liability for death or personal injury resulting from negligence: Unfair Contract Terms Act 1977, s 2(1). For other loss or damage caused by negligence, an exclusion or restriction works only so far as it satisfies the requirement of reasonableness: s 2(2).",
+      "nz": "The Fair Trading Act 1986 (NZ) works differently. A court may declare a term unfair only in a standard form consumer contract or a standard form trade contract and, grocery supply contracts aside, only on the Commerce Commission's application: s 46I.",
+      "tip": "When reviewing a liability clause, check that the cap expressly carves out death and personal injury caused by negligence.",
+      "tags": [
+        "nz-contrast"
+      ],
+      "sources": [
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Fair Trading Act 1986 (NZ), s 46I",
+          "url": "https://www.legislation.govt.nz/act/public/1986/121/en/latest/DLM6410738",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-ucta-s11-burden",
+      "type": "mcq",
+      "topic": "liability",
+      "level": 2,
+      "q": "A supplier relies on a limitation clause that is subject to the reasonableness requirement in the Unfair Contract Terms Act 1977. Who must show whether the clause is reasonable?",
+      "options": [
+        "The supplier, because it is the party claiming that the clause is reasonable",
+        "The customer, because it is the party attacking the clause",
+        "Neither party, because the court decides the point of its own motion"
+      ],
+      "answer": 0,
+      "explain": "Section 11(5) puts the burden on those claiming that a term satisfies the requirement of reasonableness. The test is whether the term was fair and reasonable to include, given the circumstances the parties knew of, or ought reasonably to have known of, when the contract was made: s 11(1).",
+      "sources": [
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-scenario-standard-terms",
+      "type": "scenario",
+      "topic": "liability",
+      "level": 2,
+      "q": "A software supplier contracts on its own written standard terms. Clause 12 excludes all liability for loss of data and caps any other liability at £10,000. The supplier's engineer negligently wipes the customer's database, and the loss is far above the cap. What does the customer's adviser need to work through?",
+      "points": [
+        "The loss is not death or personal injury, so s 2(1) does not strike the clause down outright.",
+        "Liability for negligence causing other loss can be excluded or restricted only so far as the term is reasonable: s 2(2).",
+        "The customer dealt on the supplier's written standard terms, so s 3 also applies the reasonableness requirement to the exclusion of liability for breach of contract.",
+        "Reasonableness is tested as at the time the contract was made, not in the light of what later happened: s 11(1).",
+        "For the cap, the court looks in particular at the resources the supplier could expect to have and how far it could cover itself by insurance: s 11(4).",
+        "The supplier has to show that the clause is reasonable: s 11(5)."
+      ],
+      "a": "Both parts of clause 12 are subject to the reasonableness requirement: under s 2(2) for negligence, and under s 3 because the customer dealt on the supplier's written standard terms. The supplier carries the burden. The adviser should gather evidence of the position when the contract was made, including the supplier's resources and the insurance that was available to it.",
+      "sources": [
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+          "kind": "primary"
+        },
+        {
+          "cite": "Unfair Contract Terms Act 1977, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+          "kind": "primary"
+        }
+      ],
+      "check": {
+        "status": "verified",
+        "on": "2026-12-13"
+      }
+    },
+    {
+      "id": "liability-interview-cap",
+      "type": "interview",
+      "topic": "liability",
+      "level": 2,
+      "q": "A client asks why the liability cap in its standard terms might not hold up under English law. How would you explain it?",
+      "testing": "Whether you can explain a statutory control in plain terms, in a sensible order, and turn it into practical drafting advice.",
+      "points": [
+        "Start with what can never be limited: liability for death or personal injury caused by negligence.",
+        "Explain that a cap in written standard terms must satisfy the reasonableness requirement, and that the client carries the burden of showing that it does.",
+        "Say what makes a cap easier to defend: a figure linked to the client's resources and available insurance, judged when the contract is made.",
+        "Finish with practical advice, such as recording why the figure was chosen."
+      ]
+    }
+  ],
+  "sets": [
+    {
+      "id": "must-know",
+      "title": "Must know cold",
+      "note": "Every level 1 item in this pack, plus the level 1 liability items of the contracts pack when that pack is loaded.",
+      "include": [
+        {
+          "pack": "example-pack",
+          "levelMax": 1
+        },
+        {
+          "pack": "contracts",
+          "topics": [
+            "liability"
+          ],
+          "levelMax": 1
+        }
+      ]
+    }
+  ]
+}
